@@ -321,6 +321,18 @@
     return { grams: r4(g), kilograms: r4(g / 1000), troyOunces: r4(g / TROY_OUNCE_G), avoirdupoisOunces: r4(g / AVOIRDUPOIS_OUNCE_G) };
   }
 
+  /** Gold carat <-> fineness. mode 'karat': amount is carat (0-24]; mode 'fineness': parts per thousand (0-1000]. */
+  function karatConvert(mode, amount) {
+    var a = parseNumber(amount);
+    if (!(a > 0)) return null;
+    var fine;
+    if (mode === 'karat') { if (a > 24) return null; fine = a / 24 * 1000; }
+    else if (mode === 'fineness') { if (a > 1000) return null; fine = a; }
+    else return null;
+    var r1 = function (x) { return Math.round(x * 10) / 10; };
+    return { karat: r1(fine / 1000 * 24), fineness: r1(fine), percent: r1(fine / 10), fineFactor: fine / 1000 };
+  }
+
   function formatEUR(x) {
     return new Intl.NumberFormat('de-DE', { style: 'currency', currency: 'EUR' }).format(x);
   }
@@ -349,6 +361,7 @@
     MASS_UNITS: MASS_UNITS,
     density: density,
     convertMass: convertMass,
+    karatConvert: karatConvert,
     formatEUR: formatEUR,
     parseNumber: parseNumber
   };

@@ -111,6 +111,7 @@
       return bad || (filled ? null : 'mixempty');
     }
     if (type === 'unit') return C.convertMass(val(form, 'amount'), val(form, 'unit')) ? null : 'amount';
+    if (type === 'karat') return C.karatConvert(val(form, 'mode'), val(form, 'amount')) ? null : 'karatamount';
     if (type === 'density') {
       var mat = matOf(form);
       if (!mat || !(price[mat.metal] > 0)) return 'pgmprice';
@@ -131,6 +132,7 @@
   function compute(form) {
     var type = form.getAttribute('data-calc');
     if (type === 'unit') return C.convertMass(val(form, 'amount'), val(form, 'unit'));
+    if (type === 'karat') return C.karatConvert(val(form, 'mode'), val(form, 'amount'));
     if (type === 'density') return C.density(val(form, 'mode'), val(form, 'amount'), val(form, 'material'), price[matOf(form).metal]);
     if (type === 'gold') return C.goldScrap(val(form, 'weight'), val(form, 'fineness'), price.gold);
     if (type === 'silver') return C.silverScrap(val(form, 'weight'), val(form, 'fineness'), price.silver);
@@ -156,6 +158,7 @@
 
   var MESSAGES = {
     amount: function () { return 'Bitte eine Zahl größer 0 eingeben, z. B. 10 oder 31,1.'; },
+    karatamount: function () { return 'Bitte Karat (1 bis 24) oder Feingehalt (1 bis 1.000) eingeben, z. B. 14 oder 585.'; },
     count: function () { return 'Bitte eine ganze Anzahl zwischen 1 und ' + C.MAX_COUNT.toLocaleString('de-DE') + ' eingeben.'; },
     ceramic: function () { return 'Bitte beim Keramikanteil eine Zahl zwischen 0 und 90 eingeben.'; },
     pgmprice: function () { return 'Der Kurs für dieses Metall ist gerade nicht verfügbar. Bitte versuchen Sie es später erneut.'; },
@@ -181,7 +184,14 @@
   function renderPlain(form, type, r, out, sticky) {
     var s = priceStamp(), html, big;
     var stamp = '<p class="note">Kursstand: ' + (s.stale ? '<span class="stale">' + s.txt + (price.demo ? '' : ' (veraltet)') + '</span>' : s.txt) + '. Rechenwert, kein Angebot.</p>';
-    if (type === 'unit') {
+    if (type === 'karat') {
+      big = nf(r.karat, 1) + ' K';
+      html = '<div class="label">Entspricht</div><div class="big">' + (val(form, 'mode') === 'karat' ? nf(r.fineness, 1) + ' ‰' : nf(r.karat, 1) + ' Karat') + '</div>' +
+        '<div class="row"><span>Goldanteil</span><span>' + nf(r.percent, 1) + ' %</span></div>' +
+        '<div class="row"><span>Feingold in 10 g</span><span>' + nf(r.fineFactor * 10, 2) + ' g</span></div>' +
+        '<div class="row"><span>Materialwert je Gramm</span><span>' + eur(price.gold * r.fineFactor) + '</span></div>' +
+        '<p class="note">Karat bezeichnet bei Gold den Feingehalt in 24 Teilen (24 K = reines Gold). Der Stempel nennt meist die gerundete Tausendstel-Zahl, z. B. 585 für 14 K. Das Diamantgewicht „Karat“ (0,2 g) ist etwas anderes.</p>' + stamp;
+    } else if (type === 'unit') {
       var a = C.parseNumber(val(form, 'amount')), u = form.elements.unit;
       big = nf(r.grams, 2) + ' g';
       html = '<div class="label">' + nf(a, 4).replace(/,?0+$/, '') + ' ' + u.options[u.selectedIndex].text.replace(/ [(].*$/, '').replace(/</g, '&lt;') + ' entsprechen</div><div class="big">' + big + '</div>' +
@@ -221,7 +231,7 @@
       if (sticky) sticky.hidden = true;
       return;
     }
-    if (type === 'unit' || type === 'density') { renderPlain(form, type, r, out, sticky); return; }
+    if (type === 'unit' || type === 'density' || type === 'karat') { renderPlain(form, type, r, out, sticky); return; }
     var s = priceStamp();
     var range = eur(r.payoutMin) + ' – ' + eur(r.payoutMax);
     var isSilver = type === 'silver' || type === 'silvercoins';
@@ -248,7 +258,7 @@
     }
     html += '<div class="row"><span>Börsenkurs Fein' + metal.toLowerCase() + '</span><span>' +
       eur(unitPrice) + '/g</span></div>' +
-      '<div class="row"><span>entspricht je Feinunze (31,1 g)</span><span>' + eur(unitPrice * OZ) + '</span></div>' +
+      '<div class="row"><span>je Feinunze (31,1 g)</span><span>' + eur(unitPrice * OZ) + '</span></div>' +
       '<p class="note"><strong>Annahme:</strong> Ankäufer zahlen ' + pct(r.payoutShare.min) + ' bis ' + pct(r.payoutShare.max) +
       ' des Materialwerts. Das ist eine Schätzung, kein belegter Marktpreis – Angebote können darunter oder darüber liegen.' +
       (type === 'dental' && val(form, 'alloy') === 'unbekannt' ? ' Wenn Sie die Legierung kennen, wird die Spanne deutlich enger.' : '') + '</p>' +

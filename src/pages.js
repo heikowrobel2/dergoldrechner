@@ -10,7 +10,9 @@ const howText = {
   '585': ['ein 585er Goldring mit 4 g', 'Für die meisten Eheringe, Ketten und Ohrringe in Deutschland ist das die passende Rechnung.',
     'Wie viel Händler für 585er Schmuck tatsächlich auszahlen und wie Sie Angebote vergleichen, erklärt der <a href="/goldankauf-rechner/">Goldankauf-Rechner</a>.'],
   '750': ['ein 750er Armband mit 15 g', 'Durch den hohen Goldanteil steigt der Wert von 750er Gold mit jedem Gramm deutlich schneller als bei <a href="/333-gold-wert/">333er</a> oder <a href="/585-gold-wert/">585er Gold</a>.',
-    'Was Ankäufer für 750er Schmuck auszahlen und worauf Sie beim Verkauf achten sollten, erklärt der <a href="/goldankauf-rechner/">Goldankauf-Rechner</a>.']
+    'Was Ankäufer für 750er Schmuck auszahlen und worauf Sie beim Verkauf achten sollten, erklärt der <a href="/goldankauf-rechner/">Goldankauf-Rechner</a>.'],
+  '900': ['ein Goldstück mit 8 g', 'Bei 900er Gold sind neun Zehntel des Gewichts Feingold – typisch für ältere Goldmünzen.',
+    'Wie Ankäufer ihren Preis für Altgold kalkulieren und wie Sie Angebote vergleichen, zeigt der <a href="/goldankauf-rechner/">Goldankauf-Rechner</a>.']
 };
 const how = (fin) => {
   const [ex, note, buyer] = howText[fin];
@@ -1532,6 +1534,83 @@ module.exports = [
       ['Wie viel ist eine Unze Silber wert?', 'Eine Feinunze Silber ist so viel wert wie der aktuelle Silberpreis pro Unze. Beim Verkauf einer Münze oder eines Barrens zahlen Händler meist etwas weniger als diesen Börsenwert.'],
       ['Warum kostet eine Silbermünze mehr als der Silberpreis?', 'Beim Kauf kommen Prägekosten, Händlermarge und in der Regel Mehrwertsteuer zum Börsenwert des Silbers hinzu.'],
       ['Was kostet ein Kilo Silber in Euro?', 'Ein Kilogramm Feinsilber entspricht rund 32,15 Feinunzen. Den aktuellen Wert sehen Sie in der Zeile „1 kg“ der Tabelle.']
+    ]
+  },
+  {
+    slug: '900-gold-wert',
+    nav: '900er Gold',
+    inNav: false,
+    tile: '21,6 Karat · 90 % Gold',
+    keywords: '900 gold preis 720 (KD 8–26) · gold 900 preis 590 · 900 gold 210 · 900er gold wert · 21,6 karat gold',
+    title: '900 Gold Wert: Preis pro Gramm heute – 21,6 Karat',
+    description: 'Was ist 900er Gold wert? Gewicht eingeben und den Wert mit aktuellem Goldpreis sehen – für Goldmünzen, Zahngold und Altgold mit 900-Stempel.',
+    h1: '900 Gold Wert: Was ist 900er Gold heute wert?',
+    intro: '900er Gold enthält 90 % reines Gold, das sind 21,6 Karat. Geben Sie das Gewicht ein und Sie sehen sofort den Materialwert nach aktuellem Goldkurs.',
+    calc: { type: 'gold', preset: '900', weight: 10 },
+    example: { fineness: '900', metal: 'gold' },
+    sections: [
+      { h: 'So berechnen Sie den Wert von 900er Gold', html: how('900') },
+      {
+        h: 'Goldpreis 900 pro Gramm',
+        html: `<p>Aktuell ist ein Gramm 900er Gold als Material <strong data-price="g900">–</strong> wert. Das ist der Goldpreis pro Gramm Feingold multipliziert mit 0,9. Ankäufer zahlen davon nur einen Teil – die Tabelle oben zeigt Materialwert und Ankaufs-Richtwert für verschiedene Gewichte. Alle Feingehalte im Vergleich finden Sie unter <a href="/goldpreis-pro-gramm/">Goldpreis pro Gramm</a>.</p>`,
+      },
+      {
+        h: 'Wo kommt 900er Gold vor?',
+        html: `<p>900er Gold besteht zu 90 % aus Gold, der Rest ist meist Kupfer. Diese Legierung ist hart und wurde deshalb lange für Umlaufmünzen aus Gold verwendet. Typische Beispiele sind die <a href="/20-mark-gold-wert/">20-Mark-Stücke des Kaiserreichs</a> und das <a href="/vreneli-wert/">Schweizer Vreneli</a>. Zahngold hat dagegen sehr unterschiedliche Feingehalte, oft unter 900 – Näheres im <a href="/zahngold-wert/">Zahngold-Rechner</a>.</p>
+<p>Bei Schmuck ist 900er Gold dagegen selten. Dort sind <a href="/333-gold-wert/">333</a>, <a href="/585-gold-wert/">585</a> und <a href="/750-gold-wert/">750</a> üblich. Weitere Münzen finden Sie im <a href="/goldmuenzen-wert/">Goldmünzen-Rechner</a>.</p>`
+      },
+      {
+        h: 'Lohnt sich der Verkauf von 900er Gold?',
+        html: `<p>Bei 900er Gold ist der Goldanteil hoch, der Materialwert liegt also nah am Wert von Feingold. Bei Goldmünzen kann zusätzlich ein Sammlerwert über dem Materialwert liegen, vor allem bei seltenen Jahrgängen und gutem Zustand. Lassen Sie Münzen deshalb vor dem Verkauf von einem Münzhändler einschätzen. Wie Sie Angebote für Altgold vergleichen, zeigt der <a href="/goldankauf-rechner/">Goldankauf-Rechner</a>.</p>`
+      }
+    ],
+    faq: [
+      ['Wie viel ist 1 Gramm 900er Gold wert?', 'Ein Gramm 900er Gold enthält 0,9 g Feingold. Sein Materialwert ist also 90 % des aktuellen Goldpreises pro Gramm. Den genauen Betrag zeigt die Tabelle oben mit dem aktuellen Kurs.'],
+      ['Wie viel Karat hat 900er Gold?', '900er Gold entspricht 21,6 Karat. Der Wert ergibt sich aus 900 / 1.000 × 24.'],
+      ['Ist 900er Gold echtes Gold?', 'Ja. 900er Gold ist eine Goldlegierung mit 90 % Feingold, meist mit Kupfer. Vergoldeter Schmuck hat dagegen nur eine dünne Goldschicht und kaum Materialwert.']
+    ]
+  },
+  {
+    slug: 'karat-umrechnen',
+    nav: 'Karat umrechnen',
+    inNav: false,
+    tile: 'Karat ↔ Feingehalt',
+    keywords: 'karat in gramm 1.000 · 1 karat in gramm 590 · umrechnung karat in gramm 110 · karat gold feingehalt · karat in promille',
+    title: 'Karat umrechnen: Gold-Karat in Feingehalt und Gramm',
+    description: 'Gold-Karat in Feingehalt umrechnen (14 K = 585) und umgekehrt, mit Tabelle von 8 bis 24 Karat und Preis pro Gramm. Plus: Diamant-Karat in Gramm.',
+    h1: 'Karat umrechnen: Karat und Feingehalt bei Gold',
+    intro: 'Wählen Sie Karat oder Feingehalt und geben Sie den Wert ein. Der Rechner zeigt die Umrechnung, den Goldanteil und den Materialwert je Gramm.',
+    calc: { type: 'karat', mode: 'karat', amount: 14 },
+    sections: [
+      {
+        h: 'Karat und Feingehalt im Vergleich',
+        html: `<p><strong>Kurz gesagt:</strong> Bei Gold zeigt Karat, wie viele von 24 Teilen reines Gold sind. Die Formel lautet <strong>Karat ÷ 24 × 1.000 = Feingehalt</strong>. 18 Karat sind also 18 ÷ 24 × 1.000 = 750. Umgekehrt gilt: Feingehalt ÷ 1.000 × 24 = Karat.</p>
+<div class="table-wrap"><table><thead><tr><th>Karat</th><th class="num">Feingehalt exakt</th><th class="num">üblicher Stempel</th><th class="num">Wert je Gramm</th></tr></thead><tbody>
+<tr><td>8 K</td><td class="num">333,3</td><td class="num"><a href="/333-gold-wert/">333</a></td><td class="num"><span data-price="g333">–</span></td></tr>
+<tr><td>9 K</td><td class="num">375,0</td><td class="num">375</td><td class="num"><span data-price="g375">–</span></td></tr>
+<tr><td>10 K</td><td class="num">416,7</td><td class="num">417</td><td class="num"><span data-price="g417">–</span></td></tr>
+<tr><td>14 K</td><td class="num">583,3</td><td class="num"><a href="/585-gold-wert/">585</a></td><td class="num"><span data-price="g585">–</span></td></tr>
+<tr><td>18 K</td><td class="num">750,0</td><td class="num"><a href="/750-gold-wert/">750</a></td><td class="num"><span data-price="g750">–</span></td></tr>
+<tr><td>21 K</td><td class="num">875,0</td><td class="num"><a href="/21-karat-gold-preis/">875</a></td><td class="num"><span data-price="g875">–</span></td></tr>
+<tr><td>22 K</td><td class="num">916,7</td><td class="num"><a href="/22-karat-gold-preis/">916</a></td><td class="num"><span data-price="g916">–</span></td></tr>
+<tr><td>24 K</td><td class="num">1.000</td><td class="num">999</td><td class="num"><span data-price="g999">–</span></td></tr>
+</tbody></table></div>
+<p>Der Stempel nennt meist eine gerundete Zahl: 14 Karat sind rechnerisch 583,3, gestempelt wird 585. Der Wert je Gramm ist der Materialwert nach aktuellem Goldkurs, kein Ankaufspreis.</p>`
+      },
+      {
+        h: 'Karat in Gramm: Gold oder Diamant?',
+        html: `<p>Das Wort Karat hat zwei Bedeutungen. Beim <strong>Gold</strong> bezeichnet es den Feingehalt und hat kein Gewicht. 14 Karat sagt also nichts darüber, wie schwer ein Ring ist. Beim <strong>Diamanten</strong> und anderen Edelsteinen ist das Karat dagegen eine Gewichtseinheit: 1 Karat entspricht 0,2 Gramm, 5 Karat sind 1 Gramm.</p>
+<p>Wer wissen will, wie viel Gold in einem Schmuckstück steckt, wiegt es in Gramm und rechnet mit dem Feingehalt, zum Beispiel im <a href="/goldankauf-rechner/">Goldankauf-Rechner</a>. Wie schwer ein Stück aus reinem Gold bei bekanntem Volumen ist, zeigt die Seite <a href="/gold-dichte/">Gold Dichte</a>.</p>`
+      },
+      {
+        h: 'Welches Karat ist üblich?',
+        html: `<p>In Deutschland sind Schmuck und Altgold meist <a href="/333-gold-wert/">333er</a> (8 Karat), <a href="/585-gold-wert/">585er</a> (14 Karat) oder <a href="/750-gold-wert/">750er Gold</a> (18 Karat). Höhere Karatzahlen wie 21 und 22 Karat sind vor allem bei Schmuck aus dem Nahen Osten, Indien und der Türkei verbreitet. 24 Karat ist reines Gold, das für Barren und Anlagemünzen verwendet wird, für Schmuck aber sehr weich ist.</p>`
+      }
+    ],
+    faq: [
+      ['Wie rechne ich Karat in Feingehalt um?', 'Teilen Sie die Karatzahl durch 24 und multiplizieren Sie mit 1.000. 14 Karat ergeben 14 ÷ 24 × 1.000 = 583,3, gestempelt wird 585.'],
+      ['Wie viel Gold ist in 14 Karat?', '14 Karat Gold enthält rund 58,3 % reines Gold. Gestempelt als 585 sind es 58,5 %.'],
+      ['Wie viel Gramm ist ein Karat?', 'Bei Diamanten und Edelsteinen ist 1 Karat 0,2 Gramm. Bei Gold ist Karat dagegen keine Gewichtseinheit, sondern gibt den Goldanteil in 24 Teilen an.']
     ]
   },
   {

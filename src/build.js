@@ -61,6 +61,9 @@ function form(calc) {
     fields = `<div class="field"><label for="metal">Metall</label><select id="metal" name="metal">${calc.only !== 'palladium' ? `<option value="platinum"${calc.preset !== 'palladium' ? ' selected' : ''}>Platin</option>` : ''}${calc.only !== 'platinum' ? `<option value="palladium"${calc.preset === 'palladium' ? ' selected' : ''}>Palladium</option>` : ''}</select></div>` +
       weight(calc.weight, 'Gesamtgewicht der Stücke, Steine möglichst abziehen.') +
       `<div class="field"><label for="fineness">Feingehalt (Stempel)</label><select id="fineness" name="fineness">${options(C.PGM_FINENESS, calc.fineness || '950')}</select></div>`;
+  } else if (calc.type === 'karat') {
+    fields = `<div class="field"><label for="mode">Ich weiß</label><select id="mode" name="mode"><option value="karat"${calc.mode !== 'fineness' ? ' selected' : ''}>die Karatzahl (z. B. 14 K)</option><option value="fineness"${calc.mode === 'fineness' ? ' selected' : ''}>den Feingehalt (Stempel, z. B. 585)</option></select></div>
+<div class="field"><label for="amount">Wert</label><input id="amount" name="amount" type="text" inputmode="decimal" value="${calc.amount || 14}" autocomplete="off"><small>Karat von 1 bis 24 oder Feingehalt von 1 bis 1.000, je nach Auswahl.</small></div>`;
   } else if (calc.type === 'unit') {
     fields = `<div class="field"><label for="amount">Menge</label><input id="amount" name="amount" type="text" inputmode="decimal" value="${calc.amount || 1}" autocomplete="off"></div>
 <div class="field"><label for="unit">Einheit</label><select id="unit" name="unit">${options(C.MASS_UNITS, calc.preset || 'oz')}</select></div>`;

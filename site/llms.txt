@@ -35,6 +35,8 @@
 - [Unze in Gramm](https://dergoldrechner.de/unze-in-gramm/): Unze in Gramm und Gramm in Unze umrechnen: 1 Feinunze Gold oder Silber wiegt 31,1035 g. Rechner mit Umrechnungstabelle und dem Unterschied zur Haushaltsunze.
 - [Palladiumpreis](https://dergoldrechner.de/palladiumpreis-pro-gramm/): Aktueller Palladiumpreis pro Gramm und Feinunze in Euro, stündlich aktualisiert. Mit Rechner für Palladiumschmuck und Barren.
 - [Silberpreis pro Unze](https://dergoldrechner.de/silberpreis-pro-unze/): Was kostet eine Feinunze Silber heute? Aktueller Silberpreis pro Unze in Euro, dazu Werte für 1/10 bis 10 Unzen und 1 kg – stündlich aktualisiert.
+- [900er Gold](https://dergoldrechner.de/900-gold-wert/): Was ist 900er Gold wert? Gewicht eingeben und den Wert mit aktuellem Goldpreis sehen – für Goldmünzen, Zahngold und Altgold mit 900-Stempel.
+- [Karat umrechnen](https://dergoldrechner.de/karat-umrechnen/): Gold-Karat in Feingehalt umrechnen (14 K = 585) und umgekehrt, mit Tabelle von 8 bis 24 Karat und Preis pro Gramm. Plus: Diamant-Karat in Gramm.
 - [Goldpreis-Widget](https://dergoldrechner.de/goldpreis-widget/): Kostenloses Goldpreis-Widget: aktueller Gold- und Silberpreis in Euro für Ihre Website oder Ihren Blog. Ohne Cookies, ohne Tracking, Code einfach kopieren.
 
 ## Goldmünzen

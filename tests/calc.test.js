@@ -211,3 +211,15 @@ test('mass converter: troy ounce, gram, kilogram, avoirdupois ounce', () => {
   assert.equal(C.convertMass('0', 'oz'), null);
   assert.equal(C.convertMass('1', 'lb'), null);
 });
+
+test('karat conversion both ways', () => {
+  assert.equal(C.karatConvert('karat', '14').fineness, 583.3);
+  assert.equal(C.karatConvert('karat', '18').fineness, 750);
+  assert.equal(C.karatConvert('fineness', '585').karat, 14);
+  assert.equal(C.karatConvert('fineness', '900').karat, 21.6);
+  assert.equal(C.karatConvert('fineness', '999,9').karat, 24);
+  assert.equal(C.karatConvert('karat', '25'), null);
+  assert.equal(C.karatConvert('fineness', '1001'), null);
+  assert.equal(C.karatConvert('karat', '0'), null);
+  assert.equal(C.karatConvert('karat', 'abc'), null);
+});
