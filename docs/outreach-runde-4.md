@@ -113,11 +113,11 @@ Ohne Anmeldung, ohne Cookies, und wir kaufen selbst kein Gold an. Vielleicht ist
 ## Status
 | # | Ziel | Versendet | Antwort |
 |---|---|---|---|
-| 1 | essenmakler.de | – | – |
-| 2 | akademie-kroeswang.de | – | – |
-| 3 | immoportal.com | – | – |
-| 4 | immoverkauf24.de | – | – |
-| 5 | hopkins.law | – | – |
-| 6 | advocado.de | – | – |
-| 7 | studysmarter.de | – | – |
-| 8 | haendlerbund.de | – | – |
+| 1 | essenmakler.de | 03.12.2026 | – |
+| 2 | akademie-kroeswang.de | 03.12.2026 | – |
+| 3 | immoportal.com | 03.12.2026 | – |
+| 4 | immoverkauf24.de | 03.12.2026 | – |
+| 5 | hopkins.law | 03.12.2026 | – |
+| 6 | advocado.de | 03.12.2026 | – |
+| 7 | studysmarter.de | 03.12.2026 | – |
+| 8 | haendlerbund.de | 03.12.2026 | – |

@@ -67,3 +67,9 @@ Interesse? Dann schicke ich Ihnen gern eine Gliederung.
 
 Viele Grüße
 Heiko Wrobel, dergoldrechner.de
+
+## Stand 03.12.2026 (Runde 4)
+- Neue linkfähige Inhalte: `/gold-stempel-bedeutung/` (Stempel-Entschlüssler), `/gold-geerbt-ohne-nachweis/` (Erben-Ratgeber mit Checkliste), Goldrechner-Widget `/widget/rechner/` (Einbaucode mit Quellenlink auf `/goldpreis-widget/`).
+- Runde 4 (8 Mails, Erben/Nachlass/Stempel) am 03.12.2026 versendet, Heiko hat selbstständige Umsetzung erlaubt.
+- Semrush-Konto hatte am 03.12. keine API-Einheiten mehr: Backlink-Gap der Konkurrenz (Referring Domains von gold.de/rechner, goldpreis.de, goldsilbershop.de) steht aus, sobald Einheiten da sind.
+- Offen ohne Adresse: dasfinanzen.de (3 passende Artikel), numismatikforum.de (Linkbereich), smart-rechner.de, finanz-tools.de – Kontakt im Edge-Browser nachsehen (`docs/outreach-runde-4-ziele.md`).
