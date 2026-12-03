@@ -1771,6 +1771,35 @@ module.exports = [
     ]
   },
   {
+    slug: 'empfehlungen',
+    nav: 'Empfehlungen',
+    inNav: false,
+    keywords: 'linktausch · empfehlungen gold ratgeber · weiterführende seiten gold schmuck erbe',
+    title: 'Empfehlungen: Nützliche Seiten rund um Gold, Schmuck und Erbe',
+    description: 'Unsere Empfehlungen: unabhängige Ratgeber und Seiten rund um Altgold, geerbten Schmuck, Münzen und Edelmetalle. Ohne Werbung, ohne Ankäufer.',
+    h1: 'Empfehlungen: Nützliche Seiten rund um Gold, Schmuck und Erbe',
+    intro: 'Nicht jede Frage beantwortet ein Rechner. Hier stehen unabhängige Seiten, die wir Besucherinnen und Besuchern guten Gewissens weiterempfehlen.',
+    sections: [
+      {
+        h: 'Ratgeber zu Schmuck und Erbe',
+        html: `<ul>
+<li><a href="https://zeigdeinekunst.de/alten-goldschmuck-geerbt-was-damit-tun/" rel="noopener" target="_blank">Alten Goldschmuck geerbt: Was damit tun?</a> (zeigdeinekunst.de): Ratgeber für alle, die Goldschmuck geerbt haben und nicht wissen, wie es weitergeht. Den Materialwert ermitteln Sie vorab mit unserem <a href="/gold-geerbt-ohne-nachweis/">Rechner für geerbtes Gold</a>.</li>
+</ul>`
+      },
+      {
+        h: 'Nach welchen Kriterien wir empfehlen',
+        html: `<p>Wir verlinken nur Seiten, die thematisch zu unseren Rechnern passen und Besuchern wirklich weiterhelfen. Sie kaufen kein Gold an, zeigen keine versteckte Werbung für Ankäufer, und die Links stehen ohne Bezahlung. Wir nehmen keine bezahlten Links an und verkaufen selbst keine.</p>`
+      },
+      {
+        h: 'Ihre Seite passt dazu?',
+        html: `<p>Betreiben Sie einen unabhängigen Ratgeber zu Gold, Schmuck, Münzen, Zahngold, Nachlass oder Haushaltsauflösung und möchten sich gegenseitig verlinken? Schreiben Sie uns an <a href="mailto:kontakt@dergoldrechner.de">kontakt@dergoldrechner.de</a> mit dem passenden Artikel. Zum Tausch gehört immer ein thematisch passender Link in Ihrem Beitrag auf einen unserer Rechner, zum Beispiel <a href="/gold-stempel-bedeutung/">Gold-Stempel</a>, <a href="/altgold-verkaufen/">Altgold</a> oder <a href="/zahngold-wert/">Zahngold</a>.</p>`
+      }
+    ],
+    faq: [
+      ['Kann ich gegen Bezahlung hier verlinkt werden?', 'Nein. Wir nehmen keine bezahlten Links an, Empfehlungen entstehen nur durch einen inhaltlich passenden Linktausch.']
+    ]
+  },
+  {
     slug: 'so-rechnen-wir',
     nav: 'So rechnen wir',
     inNav: false,
