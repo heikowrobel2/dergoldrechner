@@ -210,7 +210,7 @@ module.exports = [
       },
       {
         h: 'Nicht alles einschmelzen lassen',
-        html: `<p>Markenschmuck, Antikes, Schmuck mit größeren Steinen und seltene Münzen können mehr wert sein als ihr Gold. Lassen Sie solche Stücke vorher von einem Juwelier oder Münzhändler einschätzen. Mehr dazu unter <a href="/schmuck-verkaufen/">Schmuck verkaufen</a> und <a href="/goldmuenzen-wert/">Goldmünzen Wert</a>. Für Zahngold gibt es einen eigenen <a href="/zahngold-wert/">Zahngold-Rechner</a>, für Silber die Seite <a href="/silber-verkaufen/">Silber verkaufen</a>.</p>`
+        html: `<p>Markenschmuck, Antikes, Schmuck mit größeren Steinen und seltene Münzen können mehr wert sein als ihr Gold. Lassen Sie solche Stücke vorher von einem Juwelier oder Münzhändler einschätzen. Mehr dazu unter <a href="/schmuck-verkaufen/">Schmuck verkaufen</a> und <a href="/goldmuenzen-wert/">Goldmünzen Wert</a>. Für Zahngold gibt es einen eigenen <a href="/zahngold-wert/">Zahngold-Rechner</a>, für Silber die Seite <a href="/silber-verkaufen/">Silber verkaufen</a>. Wer Gold aus einem Nachlass verkauft, findet Checkliste und Steuerhinweise unter <a href="/gold-geerbt-ohne-nachweis/">Gold geerbt</a>.</p>`
       }
     ],
     faq: [
@@ -244,7 +244,7 @@ module.exports = [
       },
       {
         h: 'Goldring verkaufen',
-        html: `<p>Bei Ringen steht der Stempel innen in der Schiene. Ein schmaler Ring wiegt oft 2 bis 4 g, ein breiter Ehering 5 bis 10 g und mehr. Was ein Ring mit 585er Gold wert ist, zeigt auch die Seite <a href="/585-gold-wert/">585 Gold Wert</a>. Sitzen Steine im Ring, ziehen Sie deren Gewicht grob ab.</p>`
+        html: `<p>Bei Ringen steht der Stempel innen in der Schiene. Ein schmaler Ring wiegt oft 2 bis 4 g, ein breiter Ehering 5 bis 10 g und mehr. Was ein Ring mit 585er Gold wert ist, zeigt auch die Seite <a href="/585-gold-wert/">585 Gold Wert</a>. Sitzen Steine im Ring, ziehen Sie deren Gewicht grob ab. Ist der Stempel unklar, hilft der <a href="/gold-stempel-bedeutung/">Stempel-Entschlüssler</a>.</p>`
       },
       {
         h: 'Schmuck mit Steinen',
@@ -1394,7 +1394,7 @@ module.exports = [
       },
       {
         h: 'Gold mit der Dichte prüfen: was der Test zeigt und was nicht',
-        html: `<p>Eine Dichtemessung (Wiegen in Luft und in Wasser, das Archimedische Prinzip) kann auf Fälschungen hinweisen: Vergoldetes Messing oder Kupfer ist deutlich leichter, als es für Gold sein müsste. Beweisen kann der Test die Echtheit nicht. Wolfram hat mit 19,25 g/cm³ fast dieselbe Dichte wie Gold, und bei Schmuck stören Steine, Hohlräume und Lötstellen die Messung. Zuverlässig sind nur Prüfverfahren des Fachmanns. Was die Stempel bedeuten, steht unter <a href="/333-gold-wert/">333er</a>, <a href="/585-gold-wert/">585er</a> und <a href="/750-gold-wert/">750er Gold</a>.</p>`
+        html: `<p>Eine Dichtemessung (Wiegen in Luft und in Wasser, das Archimedische Prinzip) kann auf Fälschungen hinweisen: Vergoldetes Messing oder Kupfer ist deutlich leichter, als es für Gold sein müsste. Beweisen kann der Test die Echtheit nicht. Wolfram hat mit 19,25 g/cm³ fast dieselbe Dichte wie Gold, und bei Schmuck stören Steine, Hohlräume und Lötstellen die Messung. Zuverlässig sind nur Prüfverfahren des Fachmanns. Was die Stempel bedeuten, entschlüsselt die Seite <a href="/gold-stempel-bedeutung/">Gold-Stempel</a>.</p>`
       }
     ],
     faq: [
@@ -1614,12 +1614,133 @@ module.exports = [
     ]
   },
   {
+    slug: 'gold-stempel-bedeutung',
+    nav: 'Gold-Stempel',
+    inNav: false,
+    tile: 'Stempel entschlüsseln',
+    keywords: 'gold stempel 480 · gold stempelungen 260 · gold ohne stempel erkennen 170 · stempel 750 gold 140 · gold echt erkennen · punze gold',
+    title: 'Gold-Stempel Bedeutung: Punzen entschlüsseln (585, 750, 14K)',
+    description: 'Was bedeutet der Stempel im Schmuck? 333, 585, 750, 14K, 925 oder GP eingeben: Feingehalt, Metall und Wert je Gramm sehen. Mit Punzen-Tabelle.',
+    h1: 'Gold-Stempel entschlüsseln: was die Punze bedeutet',
+    intro: 'Geben Sie den Stempel so ein, wie er im Ring, in der Kette oder auf dem Anhänger steht. Der Rechner zeigt Metall, Feingehalt, Karat und den Materialwert nach aktuellem Kurs.',
+    calc: { type: 'stamp', stamp: '585', weight: 5 },
+    sections: [
+      {
+        h: 'Gold-Stempel: Tabelle aller üblichen Punzen',
+        html: `<p><strong>Kurz gesagt:</strong> Die Zahl im Stempel nennt den Goldanteil in Tausendsteln. 585 heißt: 585 von 1.000 Teilen sind reines Gold, also 58,5 %. Steht dort eine Karatzahl wie 14K, ist der Anteil in 24 Teilen angegeben.</p>
+<div class="table-wrap"><table><thead><tr><th>Stempel</th><th class="num">Karat</th><th>Wo üblich</th><th class="num">Wert je Gramm</th></tr></thead><tbody>
+<tr><td><a href="/333-gold-wert/">333</a></td><td class="num">8 K</td><td>Deutschland, günstiger Schmuck</td><td class="num"><span data-price="g333">–</span></td></tr>
+<tr><td>375</td><td class="num">9 K</td><td>Großbritannien, Irland</td><td class="num"><span data-price="g375">–</span></td></tr>
+<tr><td>417</td><td class="num">10 K</td><td>USA</td><td class="num"><span data-price="g417">–</span></td></tr>
+<tr><td><a href="/585-gold-wert/">585</a> (auch 583)</td><td class="num">14 K</td><td>Deutschland, Eheringe, Ketten</td><td class="num"><span data-price="g585">–</span></td></tr>
+<tr><td><a href="/750-gold-wert/">750</a></td><td class="num">18 K</td><td>hochwertiger Schmuck, Uhren</td><td class="num"><span data-price="g750">–</span></td></tr>
+<tr><td><a href="/21-karat-gold-preis/">875</a></td><td class="num">21 K</td><td>Naher Osten</td><td class="num"><span data-price="g875">–</span></td></tr>
+<tr><td><a href="/900-gold-wert/">900</a></td><td class="num">21,6 K</td><td>ältere Goldmünzen</td><td class="num"><span data-price="g900">–</span></td></tr>
+<tr><td><a href="/22-karat-gold-preis/">916</a> (auch 917)</td><td class="num">22 K</td><td>Türkei, Indien, Krügerrand</td><td class="num"><span data-price="g916">–</span></td></tr>
+<tr><td>986</td><td class="num">23,7 K</td><td>Dukaten aus Österreich</td><td class="num"><span data-price="g986">–</span></td></tr>
+<tr><td>999 / 999,9</td><td class="num">24 K</td><td>Barren, Anlagemünzen</td><td class="num"><span data-price="g999">–</span></td></tr>
+</tbody></table></div>
+<p>Der Wert je Gramm ist der Materialwert nach aktuellem Goldkurs, kein Ankaufspreis. Wie Karat und Feingehalt zusammenhängen, zeigt die Seite <a href="/karat-umrechnen/">Karat umrechnen</a>.</p>`
+      },
+      {
+        h: 'Stempel für Silber, Platin und Palladium',
+        html: `<p>Nicht jede dreistellige Zahl steht für Gold. <strong>925</strong> ist Sterlingsilber, <strong>800</strong> und <strong>835</strong> sind typisch für altes Silberbesteck. Platin trägt meist <strong>PT950</strong> oder <strong>PLAT</strong>, Palladium <strong>PD500</strong> oder <strong>PD950</strong>.</p>
+<p>Einige Zahlen kommen bei mehreren Metallen vor: <strong>900</strong> gibt es bei Goldmünzen, Silbermünzen und Platinschmuck, <strong>999</strong> bei Feingold und Feinsilber, <strong>950</strong> bei Platin und bei Silber. Hier helfen Farbe, Gewicht und Zusatzzeichen wie Au (Gold), Ag (Silber) oder PT (Platin). Den Wert von Silber berechnet der <a href="/silberrechner/">Silberrechner</a>, Werte für Besteck stehen unter <a href="/silberbesteck-wert/">Silberbesteck</a>.</p>`
+      },
+      {
+        h: 'GP, GF, Doublé: wenn nur eine Goldschicht drauf ist',
+        html: `<p>Einige Kürzel zeigen, dass ein Stück <strong>nicht aus Gold besteht</strong>, sondern nur vergoldet ist. Das Gold ist dann eine dünne Schicht auf Messing, Kupfer oder Silber.</p>
+<div class="table-wrap"><table><thead><tr><th>Kürzel</th><th>Bedeutung</th></tr></thead><tbody>
+<tr><td>GP, GEP</td><td>gold plated, gold electroplated: galvanisch vergoldet</td></tr>
+<tr><td>HGE, HGP</td><td>heavy gold electroplate: dickere galvanische Vergoldung</td></tr>
+<tr><td>RGP</td><td>rolled gold plate: aufgewalzte Goldschicht</td></tr>
+<tr><td>GF, 1/20 12K GF</td><td>gold filled: dickere Goldauflage, Anteil oft als Bruch angegeben</td></tr>
+<tr><td>Doublé, Dublee</td><td>mechanisch aufgebrachte Goldauflage</td></tr>
+</tbody></table></div>
+<p>Steht eine Karatzahl daneben, etwa <strong>18K GP</strong>, bezieht sie sich nur auf die Auflage. Der Materialwert solcher Stücke ist sehr gering, die meisten Ankäufer nehmen sie nicht an.</p>`
+      },
+      {
+        h: 'Ist ein Stempel ein Beweis für echtes Gold?',
+        html: `<p>Nein. Ein Stempel ist eine Angabe des Herstellers, kein Prüfzeichen. Auch Fälschungen tragen Zahlen wie 585 oder 750. Hinweise geben einfache Tests: Gold ist nicht magnetisch, ein deutlich zu leichtes Stück kann auf einen unedlen Kern hindeuten (siehe <a href="/gold-dichte/">Gold Dichte</a>), und an abgenutzten Stellen schimmert bei vergoldetem Schmuck oft ein anderes Metall durch.</p>
+<p>Zuverlässig ist die Prüfung beim Juwelier oder Goldankäufer, etwa per Strichprobe mit Prüfsäure oder per Röntgenfluoreszenz. Diese beschädigt das Stück nicht, misst aber nur die Oberfläche. Bei hohen Werten lohnt eine zweite Prüfung. Seriöse Ankäufer prüfen meist kostenlos und vor Ihren Augen.</p>`
+      },
+      {
+        h: 'Gold ohne Stempel: was tun?',
+        html: `<p>Sehr alter Schmuck, Handarbeiten und Stücke aus dem Ausland haben oft keinen Stempel, oder er ist abgenutzt. Das heißt nicht, dass das Stück unecht ist. Suchen Sie mit einer Lupe an Verschluss, Innenseite des Rings, Ösen und Anhängern. Findet sich nichts, hilft nur eine Prüfung beim Fachmann.</p>
+<p>Ist das Stück nach der Prüfung echtes Gold mit unbekanntem Feingehalt, ist <a href="/333-gold-wert/">333er Gold</a> eine vorsichtige Untergrenze für eine erste Schätzung. Mehrere Stücke mit unterschiedlichem Stempel rechnet der <a href="/altgold-verkaufen/">Altgold-Rechner</a> in einem Schritt zusammen.</p>`
+      },
+      {
+        h: 'Stempel aus anderen Ländern und alte Zeichen',
+        html: `<p>Ältere russische Stücke tragen oft <strong>56</strong> (Zolotnik-System), das entspricht etwa 583er Gold. In Großbritannien kommen amtliche Prüfzeichen dazu, die Ort und Jahr der Prüfung zeigen. Altes deutsches Silber aus der Zeit nach 1888 trägt oft <strong>Halbmond und Krone</strong> neben der Zahl, meist 800, 835 oder 925.</p>
+<p>Neben der Feingehaltszahl steht oft ein Herstellerzeichen aus Buchstaben oder einem Symbol. Es verrät den Hersteller, nicht den Wert.</p>`
+      }
+    ],
+    faq: [
+      ['Was bedeutet der Stempel 585 auf Gold?', '585 bedeutet, dass 585 von 1.000 Teilen reines Gold sind, also 58,5 %. Das entspricht 14 Karat und ist in Deutschland der häufigste Stempel für Eheringe und Ketten.'],
+      ['Was bedeutet 750 im Ring?', 'Der Ring besteht zu 75 % aus reinem Gold, das sind 18 Karat. Der Rest ist meist Silber und Kupfer, die das Gold härter machen.'],
+      ['Ist Gold mit dem Stempel 925 echt?', 'Nicht als Gold: 925 ist der Stempel für Sterlingsilber (92,5 % Silber). Ist ein Stück mit 925 goldfarben, ist es meist vergoldetes Silber.'],
+      ['Was bedeutet GP auf Schmuck?', 'GP steht für gold plated, also vergoldet. Das Stück besteht aus einem anderen Metall und trägt nur eine dünne Goldschicht. Der Goldwert ist sehr gering.'],
+      ['Wie erkenne ich Gold ohne Stempel?', 'Zuverlässig durch eine Prüfung beim Juwelier oder Ankäufer, etwa per Strichprobe oder Röntgenfluoreszenz. Erste Hinweise geben Magnettest, Gewicht und abgenutzte Stellen.']
+    ]
+  },
+  {
+    slug: 'gold-geerbt-ohne-nachweis',
+    nav: 'Gold geerbt',
+    inNav: false,
+    tile: 'Gold geerbt',
+    keywords: 'gold geerbt ohne nachweis 1.600 · geerbtes gold verkaufen 260 · gold geerbt finanzamt 110 · schmuck geerbt wert · goldschmuck erbe',
+    title: 'Gold geerbt ohne Nachweis: Wert, Finanzamt, Verkauf',
+    description: 'Gold oder Schmuck geerbt, keine Rechnung? Wert ermitteln, Steuern verstehen, Herkunft belegen und sicher verkaufen. Mit Checkliste und Rechner.',
+    h1: 'Gold geerbt ohne Nachweis: Wert ermitteln und sicher verkaufen',
+    intro: 'Tragen Sie die Stücke aus dem Nachlass einzeln mit Gewicht und Stempel ein. Der Rechner zeigt den Materialwert und was Ankäufer ungefähr zahlen, bevor Sie mit jemandem verhandeln.',
+    calc: { type: 'mix', rows: [['6', '585'], ['3', '333'], ['', '750']] },
+    sections: [
+      {
+        h: 'Geerbtes Gold verkaufen: Checkliste in 6 Schritten',
+        html: `<ol>
+<li><strong>Sammeln und fotografieren:</strong> Alle Stücke auf einen Tisch, jedes einzeln mit Stempel fotografieren. Die Fotos sind später auch ein Beleg für die Herkunft.</li>
+<li><strong>Stempel lesen:</strong> Mit einer Lupe an Verschluss und Innenseite suchen. Was die Zahlen bedeuten, zeigt der <a href="/gold-stempel-bedeutung/">Stempel-Entschlüssler</a>.</li>
+<li><strong>Wiegen:</strong> Eine Küchenwaage mit 1-Gramm-Schritten reicht für eine Schätzung, eine Briefwaage ist genauer.</li>
+<li><strong>Sortieren:</strong> Erbstücke mit Erinnerungswert, Markenschmuck und seltene Münzen getrennt halten. Ihr Wert kann über dem Goldwert liegen.</li>
+<li><strong>Unterlagen zusammenlegen:</strong> Erbschein oder Testament mit Eröffnungsprotokoll, Nachlassverzeichnis, alte Rechnungen, Fotos, auf denen die verstorbene Person den Schmuck trägt.</li>
+<li><strong>Angebote vergleichen:</strong> Mindestens zwei Ankäufer fragen und das Angebot mit dem Rechenwert vergleichen. Wie das geht, steht unter <a href="/gold-verkaufen/">Gold verkaufen</a>.</li>
+</ol>`
+      },
+      {
+        h: 'Gold geerbt ohne Nachweis: Ist das ein Problem?',
+        html: `<p>Für den Verkauf brauchen Sie keine Kaufrechnung. Ankäufer müssen aber wissen, wer verkauft: Bei Barzahlung ab 2.000 € muss ein Edelmetallhändler nach dem Geldwäschegesetz Ihren Ausweis prüfen, viele verlangen ihn auch bei kleineren Beträgen.</p>
+<p>Ein Nachweis hilft vor allem, wenn ein Ankäufer die Herkunft wissen will oder das Finanzamt nach der Steuerfreiheit eines Verkaufs fragt. Wer keine Rechnung hat, belegt die Herkunft mit dem <strong>Erbschein</strong> oder dem <strong>Testament</strong> samt Eröffnungsprotokoll, einem Nachlassverzeichnis und Fotos. Bewahren Sie die Verkaufsquittung des Ankäufers auf.</p>`
+      },
+      {
+        h: 'Welche Steuern fallen bei geerbtem Gold an?',
+        html: `<p><strong>Erbschaftsteuer:</strong> Gold und Schmuck gehören zum Nachlass und zählen mit ihrem Wert am Todestag. Steuer fällt nur an, wenn der gesamte Erwerb über dem persönlichen Freibetrag liegt. Die Freibeträge betragen derzeit 500.000 € für Ehe- und eingetragene Lebenspartner, 400.000 € für Kinder, 200.000 € für Enkel, 100.000 € für Eltern und Großeltern und 20.000 € für Geschwister, Nichten, Neffen und andere Erben. Erwerbe von derselben Person innerhalb von 10 Jahren werden zusammengerechnet. Bleibt der gesamte Nachlass einschließlich Haus und Konten unter dem Freibetrag, fällt keine Erbschaftsteuer an.</p>
+<p><strong>Einkommensteuer beim Verkauf:</strong> Physisches Gold ist steuerfrei, wenn zwischen Anschaffung und Verkauf mehr als ein Jahr liegt. Bei einer Erbschaft zählt die Besitzzeit der verstorbenen Person mit. Hatte sie das Gold länger als ein Jahr, ist der Verkauf für Sie in der Regel steuerfrei. Liegt der Kauf kürzer zurück, bleibt ein Gewinn unter 1.000 € im Kalenderjahr steuerfrei (Freigrenze, alle privaten Veräußerungsgeschäfte zusammen); ab 1.000 € ist er voll steuerpflichtig. Maßgeblich sind die Anschaffungskosten der verstorbenen Person. Sind sie nicht bekannt, fragen Sie das Finanzamt oder einen Steuerberater.</p>
+<p>Diese Angaben sind eine allgemeine Orientierung, keine Steuerberatung. Bei großen Nachlässen oder offenen Fragen hilft ein Steuerberater oder das zuständige Finanzamt.</p>`
+      },
+      {
+        h: 'Was ist geerbter Schmuck wert?',
+        html: `<p>Für den Verkauf zählt bei normalem Goldschmuck fast nur das Material: <strong>Gewicht × Feingehalt × Goldkurs</strong>. Ein 585er Ring mit 4 g enthält 2,34 g Feingold. Ankäufer zahlen davon einen Teil, weil sie prüfen, einschmelzen und daran verdienen. Steine, Perlen und Uhrwerke zahlen reine Goldankäufer meist nicht mit.</p>
+<p>Anders ist es bei <strong>Markenschmuck</strong>, antiken Stücken und Sammlermünzen. Hier kann ein Juwelier, ein Auktionshaus oder ein Münzhändler mehr bieten als den Goldwert. Den Materialwert von Münzen zeigt der <a href="/goldmuenzen-wert/">Goldmünzen-Rechner</a>, von Zahngold der <a href="/zahngold-wert/">Zahngold-Rechner</a> und von Silberbesteck die Seite <a href="/silberbesteck-wert/">Silberbesteck-Wert</a>.</p>`
+      },
+      {
+        h: 'Erbengemeinschaft: Gold gerecht aufteilen',
+        html: `<p>Erben mehrere Personen gemeinsam, gehört der Schmuck allen zusammen, bis er aufgeteilt ist. Verkaufen darf ihn dann nur die Erbengemeinschaft gemeinsam. Eine einfache Liste mit Foto, Stempel, Gewicht und Rechenwert je Stück macht die Aufteilung nachvollziehbar: Einzelne Erben können Stücke behalten und mit dem Rechenwert verrechnen, wenn alle Miterben der Aufteilung zustimmen. Den Wert mehrerer Stücke rechnet der Rechner oben in einem Schritt zusammen.</p>`
+      }
+    ],
+    faq: [
+      ['Muss ich geerbtes Gold beim Finanzamt melden?', 'Den Erwerb müssen Erben dem Finanzamt grundsätzlich innerhalb von drei Monaten anzeigen (§ 30 ErbStG), auch wenn keine Steuer anfällt. Wurde das Testament vom Nachlassgericht eröffnet, meldet meist das Gericht. Der spätere Verkauf von Gold, das die verstorbene Person länger als ein Jahr besaß, ist steuerfrei und gehört nicht in die Steuererklärung.'],
+      ['Kann ich geerbtes Gold ohne Rechnung verkaufen?', 'Ja. Ankäufer verlangen keine Kaufrechnung, aber meist einen Ausweis, bei Barzahlung ab 2.000 € zwingend. Als Herkunftsnachweis dienen Erbschein, Testament mit Eröffnungsprotokoll, Nachlassverzeichnis oder Fotos.'],
+      ['Ist geerbtes Gold steuerfrei?', 'Beim Verkauf meist ja: Die Besitzzeit der verstorbenen Person zählt mit. Lag sie über einem Jahr, ist der Gewinn steuerfrei. Erbschaftsteuer fällt nur oberhalb der persönlichen Freibeträge an.'],
+      ['Wie finde ich heraus, was geerbter Schmuck wert ist?', 'Stempel lesen, Stücke wiegen und mit dem Rechner den Materialwert ermitteln. Bei Markenschmuck, Antiquitäten oder seltenen Münzen zusätzlich einen Juwelier oder Münzhändler fragen.']
+    ]
+  },
+  {
     slug: 'goldpreis-widget',
     nav: 'Goldpreis-Widget',
     inNav: false,
     keywords: 'goldpreis widget · goldkurs widget für website · goldpreis einbinden',
-    title: 'Goldpreis-Widget kostenlos für Ihre Website einbinden',
-    description: 'Kostenloses Goldpreis-Widget: aktueller Gold- und Silberpreis in Euro für Ihre Website oder Ihren Blog. Ohne Cookies, ohne Tracking, Code einfach kopieren.',
+    title: 'Goldpreis-Widget und Goldrechner kostenlos einbinden',
+    description: 'Kostenloses Goldpreis-Widget und Goldrechner-Widget für Ihre Website oder Ihren Blog: aktueller Kurs in Euro, ohne Cookies und ohne Tracking. Code einfach kopieren.',
     h1: 'Goldpreis-Widget für Ihre Website',
     intro: 'Zeigen Sie den aktuellen Gold- und Silberpreis auf Ihrer Website – kostenlos, ohne Anmeldung, ohne Cookies und ohne Tracking.',
     sections: [
@@ -1633,6 +1754,14 @@ module.exports = [
 <pre class="code"><code>&lt;iframe src="https://dergoldrechner.de/widget/" title="Goldpreis heute" width="300" height="190" style="border:0;max-width:100%" loading="lazy"&gt;&lt;/iframe&gt;
 &lt;p style="font-size:12px"&gt;Goldpreis von &lt;a href="https://dergoldrechner.de/"&gt;dergoldrechner.de&lt;/a&gt;&lt;/p&gt;</code></pre>
 <p>Das Widget lädt den Kurs direkt von unserem Server und aktualisiert sich bei jedem Seitenaufruf. Es setzt keine Cookies und verwendet kein Tracking. Wie bei jedem eingebetteten Inhalt wird beim Laden die IP-Adresse des Besuchers an unseren Server übermittelt; sie wird nur für den technischen Betrieb in den Server-Logs verarbeitet. Breite und Höhe können Sie anpassen; der Hinweis mit dem Link unter dem Widget sollte erhalten bleiben.</p>`
+      },
+      {
+        h: 'Neu: Goldrechner-Widget zum Einbinden',
+        html: `<p>Ihre Leserinnen und Leser wollen wissen, was ihr eigener Schmuck wert ist? Das Rechner-Widget rechnet Gewicht und Stempel direkt auf Ihrer Seite in den Materialwert und einen Ankaufs-Richtwert um, mit dem aktuellen Kurs. Ideal für Ratgeber zu Goldverkauf, Erbe, Schmuck und Haushaltsauflösung.</p>
+<p><iframe src="https://dergoldrechner.de/widget/rechner/" title="Goldrechner" width="320" height="280" style="border:0;max-width:100%" loading="lazy"></iframe></p>
+<pre class="code"><code>&lt;iframe src="https://dergoldrechner.de/widget/rechner/" title="Goldrechner" width="320" height="280" style="border:0;max-width:100%" loading="lazy"&gt;&lt;/iframe&gt;
+&lt;p style="font-size:12px"&gt;Goldrechner von &lt;a href="https://dergoldrechner.de/"&gt;dergoldrechner.de&lt;/a&gt;&lt;/p&gt;</code></pre>
+<p>Auch dieses Widget ist kostenlos, setzt keine Cookies und verwendet kein Tracking. Die Eingaben bleiben im Browser des Besuchers.</p>`
       }
     ],
     faq: [

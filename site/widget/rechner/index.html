@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, follow">
+<title>Goldrechner-Widget – dergoldrechner.de</title>
+<style>
+  /* Embeddable mini gold calculator (iframe). Self-contained: no external fonts, no cookies, no tracking. */
+  :root { --ink: #1f1a12; --muted: #6b6253; --gold: #a8802f; --line: #e4ded1; --bg: #fffdf8; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: transparent; color: var(--ink); font: 15px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  .box { background: var(--bg); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+  h1 { font-size: 1rem; margin: 0 0 10px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  label { display: block; font-size: .8rem; color: var(--muted); margin-bottom: 3px; }
+  input, select { width: 100%; height: 38px; padding: 0 8px; border: 1px solid var(--line); border-radius: 8px; background: #fff; color: var(--ink); font: inherit; }
+  input:focus, select:focus { outline: 2px solid var(--gold); outline-offset: 1px; }
+  .out { margin-top: 10px; padding-top: 8px; border-top: 1px solid var(--line); }
+  .row { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding: 3px 0; }
+  .row span:last-child { font-variant-numeric: tabular-nums; font-weight: 600; }
+  .big span:last-child { font-size: 1.15rem; }
+  .foot { margin-top: 8px; font-size: .8rem; color: var(--muted); }
+  .foot a { color: var(--gold); }
+  .err { color: #9b2c2c; font-size: .85rem; }
+</style>
+</head>
+<body>
+<div class="box">
+  <h1>Was ist mein Gold wert?</h1>
+  <form class="grid" id="f" onsubmit="return false">
+    <div><label for="w">Gewicht in g</label><input id="w" type="text" inputmode="decimal" value="10" autocomplete="off"></div>
+    <div><label for="s">Stempel</label><select id="s">
+      <option value="333">333 (8 K)</option><option value="375">375 (9 K)</option><option value="585" selected>585 (14 K)</option>
+      <option value="750">750 (18 K)</option><option value="916">916 (22 K)</option><option value="999">999 (24 K)</option>
+    </select></div>
+  </form>
+  <div class="out" id="o" aria-live="polite"><span class="err">Kurs wird geladen …</span></div>
+  <div class="foot">Kursstand <span id="t">–</span> · Rechner von <a href="https://dergoldrechner.de/" target="_blank" rel="noopener">dergoldrechner.de</a></div>
+</div>
+<script>
+(function () {
+  var gold = 0;
+  var eur = function (x) { return new Intl.NumberFormat('de-DE', { style: 'currency', currency: 'EUR' }).format(x); };
+  // same rules as parseNumber in calc.js: "4,5", "4.5", "1.000,5", "1.000" (thousands)
+  var num = function (v) {
+    var s = String(v).trim().replace(/\s*g$/i, '').replace(/\s/g, '');
+    var c = s.lastIndexOf(','), d = s.lastIndexOf('.');
+    if (c !== -1 && d !== -1) s = c > d ? s.split('.').join('').replace(',', '.') : s.split(',').join('');
+    else if (c !== -1) s = s.replace(',', '.');
+    else if (/^\d{1,3}(\.\d{3})+$/.test(s)) s = s.split('.').join('');
+    return /^\d+(\.\d+)?$/.test(s) ? parseFloat(s) : NaN;
+  };
+  function render() {
+    var o = document.getElementById('o');
+    if (!(gold > 0)) return;
+    var w = num(document.getElementById('w').value), f = Number(document.getElementById('s').value) / 1000;
+    if (!(w > 0 && w <= 100000)) { o.innerHTML = '<span class="err">Bitte ein Gewicht in Gramm eingeben, z. B. 4,5.</span>'; return; }
+    var melt = w * f * gold;
+    // payout band = PAYOUT in calc.js: 333–750 78–93 %, 900+ 85–96 %
+    var lo = f >= 0.9 ? 0.85 : 0.78, hi = f >= 0.9 ? 0.96 : 0.93;
+    o.innerHTML = '<div class="row big"><span>Materialwert</span><span>' + eur(melt) + '</span></div>' +
+      '<div class="row"><span>Ankauf ca.</span><span>' + eur(melt * lo) + ' – ' + eur(melt * hi) + '</span></div>';
+  }
+  document.getElementById('w').addEventListener('input', render);
+  document.getElementById('s').addEventListener('change', render);
+  fetch('/api/price.php', { cache: 'no-store' }).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (p) {
+    if (!(p.gold > 0) || p.demo) throw 0;
+    gold = p.gold;
+    var d = new Date(p.updated);
+    document.getElementById('t').textContent = isNaN(d) ? '' : d.toLocaleString('de-DE', { dateStyle: 'short', timeStyle: 'short' });
+    render();
+  }).catch(function () { document.getElementById('o').innerHTML = '<span class="err">Kurs gerade nicht verfügbar.</span>'; });
+})();
+</script>
+</body>
+</html>

@@ -112,6 +112,11 @@
     }
     if (type === 'unit') return C.convertMass(val(form, 'amount'), val(form, 'unit')) ? null : 'amount';
     if (type === 'karat') return C.karatConvert(val(form, 'mode'), val(form, 'amount')) ? null : 'karatamount';
+    if (type === 'stamp') {
+      if (!C.decodeStamp(val(form, 'stamp'))) return 'stamp';
+      var sw = C.parseNumber(val(form, 'weight'));
+      return sw > 0 && sw <= C.MAX_WEIGHT_G ? null : 'weight';
+    }
     if (type === 'density') {
       var mat = matOf(form);
       if (!mat || !(price[mat.metal] > 0)) return 'pgmprice';
@@ -133,6 +138,7 @@
     var type = form.getAttribute('data-calc');
     if (type === 'unit') return C.convertMass(val(form, 'amount'), val(form, 'unit'));
     if (type === 'karat') return C.karatConvert(val(form, 'mode'), val(form, 'amount'));
+    if (type === 'stamp') return C.decodeStamp(val(form, 'stamp'));
     if (type === 'density') return C.density(val(form, 'mode'), val(form, 'amount'), val(form, 'material'), price[matOf(form).metal]);
     if (type === 'gold') return C.goldScrap(val(form, 'weight'), val(form, 'fineness'), price.gold);
     if (type === 'silver') return C.silverScrap(val(form, 'weight'), val(form, 'fineness'), price.silver);
@@ -146,7 +152,7 @@
   }
 
   function markInvalid(form, field) {
-    var names = ['weight', 'count', 'ceramic', 'amount'].concat($all('.mix-row input', form).map(function (i) { return i.name; }));
+    var names = ['weight', 'count', 'ceramic', 'amount', 'stamp'].concat($all('.mix-row input', form).map(function (i) { return i.name; }));
     names.forEach(function (n) {
       var el = form.elements[n];
       if (!el) return;
@@ -158,6 +164,7 @@
 
   var MESSAGES = {
     amount: function () { return 'Bitte eine Zahl größer 0 eingeben, z. B. 10 oder 31,1.'; },
+    stamp: function () { return 'Diesen Stempel kennt der Rechner nicht. Bitte nur Zahl oder Kürzel eingeben, z. B. 585, 14K, 925 oder PT950.'; },
     karatamount: function () { return 'Bitte Karat (1 bis 24) oder Feingehalt (1 bis 1.000) eingeben, z. B. 14 oder 585.'; },
     count: function () { return 'Bitte eine ganze Anzahl zwischen 1 und ' + C.MAX_COUNT.toLocaleString('de-DE') + ' eingeben.'; },
     ceramic: function () { return 'Bitte beim Keramikanteil eine Zahl zwischen 0 und 90 eingeben.'; },
@@ -184,7 +191,31 @@
   function renderPlain(form, type, r, out, sticky) {
     var s = priceStamp(), html, big;
     var stamp = '<p class="note">Kursstand: ' + (s.stale ? '<span class="stale">' + s.txt + (price.demo ? '' : ' (veraltet)') + '</span>' : s.txt) + '. Rechenwert, kein Angebot.</p>';
-    if (type === 'karat') {
+    if (type === 'stamp') {
+      var sg = C.parseNumber(val(form, 'weight'));
+      var NAME = { gold: 'Gold', silver: 'Silber', platinum: 'Platin', palladium: 'Palladium' };
+      var one = function (o) {
+        var fineTxt = nf(o.fineness, o.fineness % 1 ? 1 : 0);
+        return '<div class="row"><span>Bedeutung</span><span>' + fineTxt + 'er ' + NAME[o.metal] + (o.karat ? ' (' + nf(o.karat, o.karat % 1 ? 1 : 0) + ' Karat)' : '') + '</span></div>' +
+          '<div class="row"><span>' + NAME[o.metal] + 'anteil</span><span>' + nf(o.percent, 1) + ' %</span></div>' +
+          (price[o.metal] > 0 ? '<div class="row"><span>Materialwert je Gramm</span><span>' + eur(price[o.metal] * o.fineFactor) + '</span></div>' +
+            '<div class="row"><span>Materialwert für ' + nf(sg, sg % 1 ? 2 : 0) + ' g</span><span>' + eur(price[o.metal] * o.fineFactor * sg) + '</span></div>' : '');
+      };
+      if (r.plated) {
+        big = 'nur vergoldet';
+        html = '<div class="label">Ergebnis</div><div class="big">Nur vergoldet oder Golddoublé</div>' +
+          '<p class="note">Kürzel wie GP, GEP, HGE, RGP, GF oder Doublé bedeuten: Gold liegt nur als dünne Schicht auf einem anderen Metall. Eine Karatzahl daneben (z. B. 18K GP) nennt nur den Feingehalt der Auflage. Der Materialwert ist sehr gering; Ankäufer kaufen solche Stücke meist nicht an.</p>' + stamp;
+      } else if (!r.metal) {
+        big = nf(r.options[0].fineness, 0) + 'er';
+        html = '<div class="label">Mehrdeutiger Stempel</div><div class="big">' + nf(r.options[0].fineness, 0) + 'er ' + r.options.map(function (o) { return NAME[o.metal]; }).join(' oder ') + '</div>' +
+          r.options.map(function (o) { return '<div class="label label-sub">Falls ' + NAME[o.metal] + '</div>' + one(o); }).join('') +
+          '<p class="note">Diese Zahl wird für mehrere Metalle verwendet. Farbe, Gewicht und weitere Zeichen (Au, Ag, PT, Herstellerzeichen) helfen bei der Einordnung; sicher ist nur eine Prüfung beim Fachmann.</p>' + stamp;
+      } else {
+        big = nf(r.fineness, r.fineness % 1 ? 1 : 0) + 'er ' + NAME[r.metal];
+        html = '<div class="label">Der Stempel bedeutet</div><div class="big">' + big + '</div>' + one(r) +
+          '<p class="note">Der Stempel nennt den Feingehalt in Tausendsteln. Er beweist nicht die Echtheit: Auch Fälschungen tragen Stempel. Materialwert nach Börsenkurs, kein Ankaufspreis.</p>' + stamp;
+      }
+    } else if (type === 'karat') {
       big = nf(r.karat, 1) + ' K';
       html = '<div class="label">Entspricht</div><div class="big">' + (val(form, 'mode') === 'karat' ? nf(r.fineness, 1) + ' ‰' : nf(r.karat, 1) + ' Karat') + '</div>' +
         '<div class="row"><span>Goldanteil</span><span>' + nf(r.percent, 1) + ' %</span></div>' +
@@ -231,7 +262,7 @@
       if (sticky) sticky.hidden = true;
       return;
     }
-    if (type === 'unit' || type === 'density' || type === 'karat') { renderPlain(form, type, r, out, sticky); return; }
+    if (type === 'unit' || type === 'density' || type === 'karat' || type === 'stamp') { renderPlain(form, type, r, out, sticky); return; }
     var s = priceStamp();
     var range = eur(r.payoutMin) + ' – ' + eur(r.payoutMax);
     var isSilver = type === 'silver' || type === 'silvercoins';

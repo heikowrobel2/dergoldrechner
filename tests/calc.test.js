@@ -223,3 +223,50 @@ test('karat conversion both ways', () => {
   assert.equal(C.karatConvert('karat', '0'), null);
   assert.equal(C.karatConvert('karat', 'abc'), null);
 });
+
+test('decodeStamp: gold numbers and karat marks', () => {
+  assert.equal(C.decodeStamp('585').metal, 'gold');
+  assert.equal(C.decodeStamp('585').fineness, 585);
+  assert.equal(C.decodeStamp('585').karat, 14);
+  assert.equal(C.decodeStamp('14K').fineness, 585);
+  assert.equal(C.decodeStamp('14 kt').fineness, 585);
+  assert.equal(C.decodeStamp('18 Karat').fineness, 750);
+  assert.equal(C.decodeStamp('8k').fineness, 333);
+  assert.equal(C.decodeStamp('24K').fineness, 999);
+  assert.equal(C.decodeStamp('0,750').fineness, 750);
+  assert.equal(C.decodeStamp('583').fineness, 583);
+  assert.equal(C.decodeStamp('583').metal, 'gold');
+  assert.equal(C.decodeStamp('9999').fineness, 999.9);
+  assert.equal(C.decodeStamp('Au 750').metal, 'gold');
+});
+
+test('decodeStamp: silver, platinum, palladium', () => {
+  assert.equal(C.decodeStamp('925').metal, 'silver');
+  assert.equal(C.decodeStamp('Sterling').fineness, 925);
+  assert.equal(C.decodeStamp('800').metal, 'silver');
+  assert.equal(C.decodeStamp('Ag 999').metal, 'silver');
+  assert.equal(C.decodeStamp('PT950').metal, 'platinum');
+  assert.equal(C.decodeStamp('Pd 500').metal, 'palladium');
+  assert.equal(C.decodeStamp('Pd 500').fineness, 500);
+});
+
+test('decodeStamp: ambiguous numbers list both metals', () => {
+  const r = C.decodeStamp('900');
+  assert.equal(r.metal, null);
+  assert.deepEqual(r.options.map((o) => o.metal), ['gold', 'silver', 'platinum']);
+  assert.deepEqual(C.decodeStamp('999').options.map((o) => o.metal), ['gold', 'silver']);
+  assert.deepEqual(C.decodeStamp('950').options.map((o) => o.metal), ['platinum', 'silver']);
+});
+
+test('decodeStamp: plated marks and invalid input', () => {
+  assert.equal(C.decodeStamp('GP').plated, true);
+  assert.equal(C.decodeStamp('18K GP').plated, true);
+  assert.equal(C.decodeStamp('1/20 14K GF').plated, true);
+  assert.equal(C.decodeStamp('Doublé').plated, true);
+  assert.equal(C.decodeStamp('vergoldet').plated, true);
+  assert.equal(C.decodeStamp('HGE').plated, true);
+  assert.equal(C.decodeStamp(''), null);
+  assert.equal(C.decodeStamp('abc'), null);
+  assert.equal(C.decodeStamp('25K'), null);
+  assert.equal(C.decodeStamp('1234'), null);
+});

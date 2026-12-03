@@ -93,3 +93,5 @@ Ergänzung. Alternativ gibt es ein kostenloses Goldpreis-Widget ohne Cookies: ht
 Versendet am 12.11.2026, 12:22 von kontakt@dergoldrechner.de (HTML mit Signatur „Der Goldrechner“, Logo von
 https://dergoldrechner.de/assets/mail/signatur-logo.png). Antworten prüft die geplante Aufgabe
 „goldrechner-outreach-antworten“ werktags um 9 Uhr. Die vier Entwürfe in Outlook („Entwürfe“) sind Duplikate und können gelöscht werden.
+
+**Runde abgeschlossen (03.12.2026):** 21 Tage nach Versand, keine weiteren Antworten (Stand Postfachprüfung).

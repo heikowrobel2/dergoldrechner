@@ -67,3 +67,5 @@ Falls Sie das für Ihre Leserinnen und Leser hilfreich finden, würde ich mich �
 | 2 | pandotax.de | 12.11.2026 | – |
 | 3 | finanzwissen.de | 12.11.2026 | – |
 | 4 | mimikama.org | 12.11.2026 | – |
+
+**Runde abgeschlossen (03.12.2026):** 21 Tage nach Versand, keine weiteren Antworten (Stand Postfachprüfung).

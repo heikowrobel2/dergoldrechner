@@ -333,6 +333,52 @@
     return { karat: r1(fine / 1000 * 24), fineness: r1(fine), percent: r1(fine / 10), fineFactor: fine / 1000 };
   }
 
+  // Hallmark decoder. Number-only stamps: some are unique to one metal, some are used for two.
+  var STAMP_GOLD = [333, 375, 416, 417, 583, 585, 750, 875, 916, 917, 986, 990];
+  var STAMP_SILVER = [800, 830, 835, 925, 935, 958];
+  var STAMP_BOTH = { 900: ['gold', 'silver', 'platinum'], 999: ['gold', 'silver'], 950: ['platinum', 'silver'] };
+  var KARAT_STAMP = { 8: 333, 9: 375, 10: 417, 14: 585, 18: 750, 21: 875, 22: 916, 24: 999 };
+
+  /** Decode a hallmark text ("585", "14K", "PT950", "Sterling", "18K GP").
+   *  Returns null if not recognised; { plated: true } for plated/filled marks;
+   *  { metal, fineness, karat, percent } for a clear stamp; { metal: null, options: [...] } if ambiguous. */
+  function decodeStamp(text) {
+    var s = String(text == null ? '' : text).toUpperCase().normalize('NFD').replace(/[̀-ͯ]/g, '').trim();
+    if (!s) return null;
+    if (/\b(GP|GEP|HGE|HGP|RGP|GF|EP|PLATED|FILLED|DOUBLE|DUBLEE|PLAQUE|VERGOLDET|GOLD ?PLATED)\b/.test(s)) return { plated: true, metal: null };
+    var metal = null;
+    if (/^(AU|G)\b|GOLD/.test(s)) metal = 'gold';
+    else if (/^(AG|S)\b|SILBER|SILVER|STERLING/.test(s)) metal = 'silver';
+    else if (/^(PT|PLAT)|PLATIN/.test(s)) metal = 'platinum';
+    else if (/^PD|PALLAD/.test(s)) metal = 'palladium';
+    if (/STERLING/.test(s) && !/\d/.test(s)) return result('silver', 925);
+    var karat = s.match(/^(?:AU|G)?\s*(\d{1,2})\s*(K|KT|KARAT|CT|C)\b/);
+    if (karat) {
+      var k = +karat[1];
+      if (!(k >= 1 && k <= 24)) return null;
+      return result('gold', KARAT_STAMP[k] || Math.round(k / 24 * 1000));
+    }
+    var m = s.replace(/[A-Z\s]/g, '').match(/^(0[.,]\d{3,4}|\d{3,4}(?:[.,]\d)?)$/);
+    if (!m) return null;
+    var n = parseFloat(m[1].replace(',', '.'));
+    if (n < 1) n = n * 1000;
+    else if (n >= 1000) n = n / 10;
+    n = Math.round(n * 10) / 10;
+    if (!(n >= 100 && n <= 1000)) return null;
+    if (metal) return result(metal, n);
+    if (STAMP_GOLD.indexOf(n) !== -1) return result('gold', n);
+    if (STAMP_SILVER.indexOf(n) !== -1) return result('silver', n);
+    if (STAMP_BOTH[n]) return { metal: null, options: STAMP_BOTH[n].map(function (x) { return result(x, n); }) };
+    if (n === 999.9) return result('gold', n);
+    return null;
+
+    function result(mt, fine) {
+      var r = { metal: mt, fineness: fine, percent: Math.round(fine) / 10, fineFactor: fine / 1000 };
+      if (mt === 'gold') r.karat = Math.round(fine / 1000 * 24 * 10) / 10;
+      return r;
+    }
+  }
+
   function formatEUR(x) {
     return new Intl.NumberFormat('de-DE', { style: 'currency', currency: 'EUR' }).format(x);
   }
@@ -362,6 +408,7 @@
     density: density,
     convertMass: convertMass,
     karatConvert: karatConvert,
+    decodeStamp: decodeStamp,
     formatEUR: formatEUR,
     parseNumber: parseNumber
   };

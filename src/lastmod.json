@@ -1,226 +1,234 @@
 {
  "": {
-  "hash": "7e329a770caf232cace1b9185dc6cc5fdfff85f7",
-  "date": "2026-12-02"
+  "hash": "9ecfd4678b0bb86c90e8b3bb91003606ea5c75d6",
+  "date": "2026-12-03"
  },
  "goldpreis-pro-gramm": {
-  "hash": "4cc1b70660979b44b293a963d7274eeb638c2954",
-  "date": "2026-12-02"
+  "hash": "2fcb45f41061210699bdc9c379fd21821f222a8e",
+  "date": "2026-12-03"
  },
  "goldpreis-pro-unze": {
-  "hash": "a91a637de8f650e4040794771b1af999527af8a3",
-  "date": "2026-12-02"
+  "hash": "f67cbe3af2b591d9ed8528a9dfcdc23696d17b84",
+  "date": "2026-12-03"
  },
  "goldankauf-rechner": {
-  "hash": "3370327b975efda3460f3f889983b56e443dd5ba",
-  "date": "2026-12-02"
+  "hash": "fc37b7b3538a021bec300be47c61c2476d45af12",
+  "date": "2026-12-03"
  },
  "gold-verkaufen": {
-  "hash": "93cae4f22c696220c42627a867ae634d7e1fa8d8",
-  "date": "2026-12-02"
+  "hash": "f9c8f248e9683f4a3de8ce22569af7b0977eb19e",
+  "date": "2026-12-03"
  },
  "schmuck-verkaufen": {
-  "hash": "89ba57ee68b123d016ffcf3afd42c0c78cfe9bb9",
-  "date": "2026-12-02"
+  "hash": "a408c88fc65055e1dbac4950433ba0ee06c0565b",
+  "date": "2026-12-03"
  },
  "altgold-verkaufen": {
-  "hash": "6021134ac1dad7b1a1d966093a4f8b1c0c613f26",
-  "date": "2026-12-02"
+  "hash": "af759fdc756c3a471430b2c04348ec6f096b62ab",
+  "date": "2026-12-03"
  },
  "333-gold-wert": {
-  "hash": "6a0d6b9cfb435229d2323e4822056da329fc0842",
-  "date": "2026-12-02"
+  "hash": "0d9696087f911aeb111f4705b1402ef418a532de",
+  "date": "2026-12-03"
  },
  "585-gold-wert": {
-  "hash": "431678401be024c1131fd054cfa7b44b63245069",
-  "date": "2026-12-02"
+  "hash": "d949a270ff8b5dd73b888dc5dd6dac1b76426b84",
+  "date": "2026-12-03"
  },
  "750-gold-wert": {
-  "hash": "adc36c18debf0d37c2e87a90505b693a2feebaf5",
-  "date": "2026-12-02"
+  "hash": "53054efe5e202af52e79daf1e851aa48a20c1fee",
+  "date": "2026-12-03"
  },
  "zahngold-wert": {
-  "hash": "0f7a028e752a30ad81a4c456c6e8ae4109884e5c",
-  "date": "2026-12-02"
+  "hash": "de9a0a7ff6ad08f0bfb96031668c035c79df169f",
+  "date": "2026-12-03"
  },
  "goldbarren-wert": {
-  "hash": "b69ea8a8e9768c4eb0880c1be9db7343b524f6d5",
-  "date": "2026-12-02"
+  "hash": "522f2e10c60cdef69ca751307e29101f35151cef",
+  "date": "2026-12-03"
  },
  "goldmuenzen-wert": {
-  "hash": "6e753d026874a89c598ca0197c3cc8bbb82cbc13",
-  "date": "2026-12-02"
+  "hash": "e63ecd578c246dc75c3bc1c2b241de01ca3f5c9e",
+  "date": "2026-12-03"
  },
  "kruegerrand-wert": {
-  "hash": "618c7d35a8d33ae31a63e5ffaf9e1b2b40da51b7",
-  "date": "2026-12-02"
+  "hash": "839ab9926a570bcf1d0682e766b718c2bc6acdab",
+  "date": "2026-12-03"
  },
  "maple-leaf-gold-wert": {
-  "hash": "af0c3542d5a84ab885dca135d0def3ba22d5e046",
-  "date": "2026-12-02"
+  "hash": "86a5b9b70a35bdf0e133133423122c34347eac41",
+  "date": "2026-12-03"
  },
  "philharmoniker-gold-wert": {
-  "hash": "69d96e54fa76dc57ace3debffc4e366a9eb8fcfc",
-  "date": "2026-12-02"
+  "hash": "0ef68c44a1a0389b166e8559a007651b5b85dca3",
+  "date": "2026-12-03"
  },
  "american-eagle-gold-wert": {
-  "hash": "afb460a91dabdf03cee285c250beaca7ed088d4a",
-  "date": "2026-12-02"
+  "hash": "52d7392f9cca1eeb611286baf227f6efa8724031",
+  "date": "2026-12-03"
  },
  "britannia-gold-wert": {
-  "hash": "0b97a02ee03b2a405edd1038fe1fd31e70951e16",
-  "date": "2026-12-02"
+  "hash": "0478116cc1c0788ff65b1dd96aa312d08d8ce107",
+  "date": "2026-12-03"
  },
  "kaenguru-gold-wert": {
-  "hash": "d61bef4e0c323252cb2c37499a402cc0ab80781a",
-  "date": "2026-12-02"
+  "hash": "6bc95399d5ecd6b50be149795f03b5394522db07",
+  "date": "2026-12-03"
  },
  "vreneli-wert": {
-  "hash": "d041ee6145e838467c71b9298615d17709cd70ab",
-  "date": "2026-12-02"
+  "hash": "1728902e2d283726cde2ef2d912be45ebd9465c7",
+  "date": "2026-12-03"
  },
  "20-mark-gold-wert": {
-  "hash": "6efd2318c1861856fa67dfcbe9e48ec45cea2f28",
-  "date": "2026-12-02"
+  "hash": "70ea6d5efacf40bf631a97d2a82d3d4ba0b7bae7",
+  "date": "2026-12-03"
  },
  "sovereign-gold-wert": {
-  "hash": "bc3933df26a1a93828871a05da967a58727f510a",
-  "date": "2026-12-02"
+  "hash": "4e9773d4c7a0b7db7024b1efd9d34ca115551e38",
+  "date": "2026-12-03"
  },
  "dukat-gold-wert": {
-  "hash": "ae5a9bdb44fd764790dea1762bdf5976b9f7b642",
-  "date": "2026-12-02"
+  "hash": "ee875b296654de8cb8f27fb3449e2dcf3d797e68",
+  "date": "2026-12-03"
  },
  "silberrechner": {
-  "hash": "9257fd7e9fa4687f5f7288069667bddeb1821306",
-  "date": "2026-12-02"
+  "hash": "b35e8743ced15f93bd00959f134485416e3f70c4",
+  "date": "2026-12-03"
  },
  "silberbesteck-wert": {
-  "hash": "0badc84af2e677494be7f8c24ed00ed8d03a831b",
-  "date": "2026-12-02"
+  "hash": "570b4c96ff7d3840b587cb03a3b43194fb08d202",
+  "date": "2026-12-03"
  },
  "silbermuenzen-wert": {
-  "hash": "cb10291b5d480ca12b790d08e4d6cf5f47d03c6f",
-  "date": "2026-12-02"
+  "hash": "1130840f91a42b50989e9f6d76465710d2ab255c",
+  "date": "2026-12-03"
  },
  "silberpreis-pro-gramm": {
-  "hash": "a6d006760f597e49322b3b0b5818a1671f7405dc",
-  "date": "2026-12-02"
+  "hash": "dbf55f51c4090cfd57389dc6ced2544516017396",
+  "date": "2026-12-03"
  },
  "silber-verkaufen": {
-  "hash": "0713d937f5265b9a429eb99fa3a586f1f9792119",
-  "date": "2026-12-02"
+  "hash": "849613251edbab7406385f288e771b5243cb1dd4",
+  "date": "2026-12-03"
  },
  "platin-verkaufen": {
-  "hash": "3845433384fca8dad3869effdfff57b1f98d725a",
-  "date": "2026-12-02"
+  "hash": "e02e67a6da647d5f9cea69b19d0715b1451efdb1",
+  "date": "2026-12-03"
  },
  "platinpreis-pro-gramm": {
-  "hash": "63ac9f3828e8a75019f9492b9f9c277045d59c66",
-  "date": "2026-12-02"
+  "hash": "252e833e70575f9f7089adf253fc14052e1dbdb3",
+  "date": "2026-12-03"
  },
  "goldpreis-widget": {
-  "hash": "d982ebeb89acc053932b0519f729d8327dbc0a90",
-  "date": "2026-12-02"
+  "hash": "672977ec4a5433b2dec30ebd95c709f610d2591f",
+  "date": "2026-12-03"
  },
  "so-rechnen-wir": {
-  "hash": "2a0f84ee1fac1b2bb0184fba6ea99ae871ab878f",
-  "date": "2026-12-02"
+  "hash": "9ae19e5f3d03f1035e6480a8d9a990be43b3c4b1",
+  "date": "2026-12-03"
  },
  "impressum": {
-  "hash": "a7f1d2e99ce38a7694bcb221fc5b2013f1b88ee7",
-  "date": "2026-12-02"
+  "hash": "9da49de3fff0169f8e0d557106528cba49ece6b4",
+  "date": "2026-12-03"
  },
  "datenschutz": {
-  "hash": "c2c842b95b12cb79ef79f05192c057998b5b44bc",
-  "date": "2026-12-02"
+  "hash": "6d9aad84d77a5f077d897dd4dd569ce9b8b332e1",
+  "date": "2026-12-03"
  },
  "100-euro-goldmuenze-wert": {
-  "hash": "64f18e74ab0000e9781f5aa1e30b9e934141c9ef",
-  "date": "2026-12-02"
+  "hash": "40fad4b96c689f3fc4836c430a8f1d4a7d0f2d0a",
+  "date": "2026-12-03"
  },
  "maple-leaf-silber-wert": {
-  "hash": "9a6301a7ed6acb88318ded43236280a9b09d1018",
-  "date": "2026-12-02"
+  "hash": "77f0c5d91f62e019c26b798266314e680036e15b",
+  "date": "2026-12-03"
  },
  "kruegerrand-silber-wert": {
-  "hash": "8f5636ca070b37ae14ab608792aba3d5dce8aafe",
-  "date": "2026-12-02"
+  "hash": "4f6d7243ecf177093377bbd529e33e827ea51005",
+  "date": "2026-12-03"
  },
  "philharmoniker-silber-wert": {
-  "hash": "297fbd0b9ee74ce089e4291777cf29b2857e3b36",
-  "date": "2026-12-02"
+  "hash": "2e1ad3893833332a9c183f0da99e02fc8b03eea3",
+  "date": "2026-12-03"
  },
  "gold-silber-ratio": {
-  "hash": "7a87b19feac3399331369e8ece52045529adcc5a",
-  "date": "2026-12-02"
+  "hash": "8dccd74904687aa62b305f8cce777d65402af848",
+  "date": "2026-12-03"
  },
  "silberbarren-wert": {
-  "hash": "52fa7ce185b4bfeeaafc85e90a89c140c0075d9b",
-  "date": "2026-12-02"
+  "hash": "7f7ffbb4dc9df9e214fac8a9986b459b8bec73e4",
+  "date": "2026-12-03"
  },
  "21-karat-gold-preis": {
-  "hash": "eb7a68ebc2686e0b01353c6b8754109b254a0b7d",
-  "date": "2026-12-02"
+  "hash": "2236043900f607500eef201b597a6579337b5ee4",
+  "date": "2026-12-03"
  },
  "22-karat-gold-preis": {
-  "hash": "9fcc45d5ce7d61d4e8c5802e1d09f9c8008354f3",
-  "date": "2026-12-02"
+  "hash": "9bee154422b5d1487b5d469e3f07e41b47ef1b7f",
+  "date": "2026-12-03"
  },
  "925-silber-wert": {
-  "hash": "9aae5e3b3137b044ef8c14cc47b9f72ccf913944",
-  "date": "2026-12-02"
+  "hash": "b10fe875e158d6d32d1cab86eaa19f2ea9809bfa",
+  "date": "2026-12-03"
  },
  "800-silber-wert": {
-  "hash": "da2c35cc738800c07d706b8f1b0928fb4320dd98",
-  "date": "2026-12-02"
+  "hash": "fca41d280a89c7de909e20fb64d4fbcf914e21e3",
+  "date": "2026-12-03"
  },
  "835-silber-wert": {
-  "hash": "1312ccf239fdca8c1a6a94344972b581fdfba8ed",
-  "date": "2026-12-02"
+  "hash": "a48bad53cde322006ee845b91a5163e15044fcaa",
+  "date": "2026-12-03"
  },
  "maria-theresien-taler-wert": {
-  "hash": "2da22e424e18f08e26dd84a88192c1d60aed6d5f",
-  "date": "2026-12-02"
+  "hash": "6abb6c483969be394c5542484fa57e0596f86624",
+  "date": "2026-12-03"
  },
  "10-euro-silbermuenzen-wert": {
-  "hash": "fa9e9f3994d608c9ca7013ce6254f46285baeec9",
-  "date": "2026-12-02"
+  "hash": "9af2d250e5bed63793815aff3592adcec95aa862",
+  "date": "2026-12-03"
  },
  "5-dm-muenzen-wert": {
-  "hash": "ee27a3ddab81f9aa3a30a460b95d9be3b6651e62",
-  "date": "2026-12-02"
+  "hash": "8aaa85ba8dbd2fc7b13568c0d2771644c49d9330",
+  "date": "2026-12-03"
  },
  "10-dm-silbermuenzen-wert": {
-  "hash": "57575994a0dafb916cc28a51b4d67705bda284e6",
-  "date": "2026-12-02"
+  "hash": "0522c91ebcced81f53f331502f72718c3856ff38",
+  "date": "2026-12-03"
  },
  "schilling-silbermuenzen-wert": {
-  "hash": "ba658e3867586935ac9a6c509361f1fcbaa51963",
-  "date": "2026-12-02"
+  "hash": "bd767152989dd3bae0d47f83257eed24f8e187dc",
+  "date": "2026-12-03"
  },
  "gold-dichte": {
-  "hash": "c1491308d078b8b3e7a46b68f63d797b16be0678",
-  "date": "2026-12-02"
+  "hash": "ce1a1e24f5ac9e86b682fa862c33f5c8af726b84",
+  "date": "2026-12-03"
  },
  "unze-in-gramm": {
-  "hash": "db4c8ac5b50978b403b80fc2b9671f29fd8834ce",
-  "date": "2026-12-02"
+  "hash": "9ce2b7f08d38cf6f2b0e898e84ea0b256cae5dec",
+  "date": "2026-12-03"
  },
  "palladiumpreis-pro-gramm": {
-  "hash": "fbbc8ab7bae77cedfcf306149429f708c32c9626",
-  "date": "2026-12-02"
+  "hash": "62edf1f9037558ab2a98c90055ede1ebdffa384e",
+  "date": "2026-12-03"
  },
  "silberpreis-pro-unze": {
-  "hash": "f9834c6a6c9720f45e90707198ee1d642f6d8104",
-  "date": "2026-12-02"
+  "hash": "b98311f364537d468f5ba5edb72c60bd39723c14",
+  "date": "2026-12-03"
  },
  "900-gold-wert": {
-  "hash": "7d5fc37fa9418f2c37976f9355274808e959a55c",
-  "date": "2026-12-02"
+  "hash": "cd5bb18680192c9c7a4a61c7644f9729691ae972",
+  "date": "2026-12-03"
  },
  "karat-umrechnen": {
-  "hash": "5bbe1cd2afdac9f9e267055b9565f149a88ecfa4",
-  "date": "2026-12-02"
+  "hash": "32ebba5059f4503ed7de49818fc7a736ecc432c8",
+  "date": "2026-12-03"
+ },
+ "gold-stempel-bedeutung": {
+  "hash": "9b810ebc180c2642f2214eb06066c2fadce7b6d4",
+  "date": "2026-12-03"
+ },
+ "gold-geerbt-ohne-nachweis": {
+  "hash": "086883aa69afc7f236ae2482faa40fbda0131dc1",
+  "date": "2026-12-03"
  }
 }

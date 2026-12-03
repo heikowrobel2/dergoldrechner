@@ -64,6 +64,9 @@ function form(calc) {
   } else if (calc.type === 'karat') {
     fields = `<div class="field"><label for="mode">Ich weiß</label><select id="mode" name="mode"><option value="karat"${calc.mode !== 'fineness' ? ' selected' : ''}>die Karatzahl (z. B. 14 K)</option><option value="fineness"${calc.mode === 'fineness' ? ' selected' : ''}>den Feingehalt (Stempel, z. B. 585)</option></select></div>
 <div class="field"><label for="amount">Wert</label><input id="amount" name="amount" type="text" inputmode="decimal" value="${calc.amount || 14}" autocomplete="off"><small>Karat von 1 bis 24 oder Feingehalt von 1 bis 1.000, je nach Auswahl.</small></div>`;
+  } else if (calc.type === 'stamp') {
+    fields = `<div class="field"><label for="stamp">Stempel (Punze)</label><input id="stamp" name="stamp" type="text" value="${calc.stamp || '585'}" autocomplete="off" spellcheck="false"><small>So eingeben, wie er im Schmuck steht, z. B. 585, 14K, 750, 925, PT950 oder GP.</small></div>` +
+      weight(calc.weight || 5, 'Optional für den Wert: Gewicht des Stücks, Steine möglichst abziehen.');
   } else if (calc.type === 'unit') {
     fields = `<div class="field"><label for="amount">Menge</label><input id="amount" name="amount" type="text" inputmode="decimal" value="${calc.amount || 1}" autocomplete="off"></div>
 <div class="field"><label for="unit">Einheit</label><select id="unit" name="unit">${options(C.MASS_UNITS, calc.preset || 'oz')}</select></div>`;

@@ -230,3 +230,4 @@ pre.code { white-space: pre-wrap; word-break: break-all; background: var(--surfa
   select { font-size: .85rem; padding-inline: 10px; text-overflow: ellipsis; }
 }
 .nw { white-space: nowrap; }
+.result .label-sub { margin-top: 12px; font-weight: 600; }
