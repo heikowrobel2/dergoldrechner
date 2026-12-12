@@ -15,6 +15,61 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
 const url = (slug) => `${BASE}/${slug ? slug + '/' : ''}`;
 const href = (slug) => `/${slug ? slug + '/' : ''}`;
 
+// Last live price at build time, so crawlers without JavaScript see real numbers (app.js refreshes them in the browser).
+// Release builds fetch /api/price.php; without network or price the placeholders stay ("Kurs wird geladen …").
+function buildPrice() {
+  const ok = (p) => p && p.gold > 20 && p.silver > 0.1 && !p.demo;
+  try {
+    const out = require('child_process').execFileSync(process.execPath, ['-e',
+      "fetch('https://dergoldrechner.de/api/price.php',{signal:AbortSignal.timeout(15000)}).then(r=>r.text()).then(t=>process.stdout.write(t))"],
+      { encoding: 'utf8', timeout: 20000 });
+    const p = JSON.parse(out);
+    if (ok(p)) return p;
+  } catch (e) { /* offline build */ }
+  console.warn('Kein Live-Kurs beim Bauen: Kurstabellen bleiben Platzhalter.');
+  return null;
+}
+const PRICE = process.argv.includes('--no-price') ? null : buildPrice();
+const OZ = 31.1034768;
+const eur = (x) => C.formatEUR(x);
+const n2 = (x) => x.toLocaleString('de-DE', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+const STAMP = PRICE ? new Date(PRICE.updated).toLocaleString('de-DE', { dateStyle: 'medium', timeStyle: 'short', timeZone: 'Europe/Berlin' }) : '';
+// Same rules as renderPriceSlots() in site/assets/app.js
+function slotText(k, cls) {
+  const p = PRICE; let m;
+  if ((m = /^g(\d{3})$/.exec(k))) return eur(p.gold * Number(m[1]) / 1000) + '/g';
+  if ((k === 'platinum' || k === 'palladium')) return p[k] ? eur(p[k]) + '/g' : null;
+  if ((m = /^(gold|silver|platinum|palladium)q(\d+)$/.exec(k))) return p[m[1]] ? eur(p[m[1]] * Number(m[2]) / 1000) : null;
+  if ((m = /^(gold|silver)w(\d+)$/.exec(k))) return eur(p[m[1]] * Number(m[2]));
+  if ((m = /^(gold|silver|platinum|palladium)ozv$/.exec(k))) return p[m[1]] ? eur(p[m[1]] * OZ) : null;
+  if ((m = /^(gold|silver|platinum|palladium)oz$/.exec(k))) return p[m[1]] ? eur(p[m[1]] * OZ) + ' je Unze' : null;
+  if (/\brate-g\b/.test(cls)) return p[k] ? eur(p[k]) + '/g' : null;
+  if (k === 'ratio') return (p.gold / p.silver).toFixed(1).replace('.', ',') + ' : 1';
+  if (k === 'silverkg') return eur(p.silver * 1000) + '/kg';
+  if (k === 'gold' || k === 'silver') return eur(p[k]) + '/g';
+  if (k === 'stamp') return STAMP;
+  return null;
+}
+const PRICE_CAPTION = '. Materialwert = Börsenkurs × Feingehalt; Ankaufs-Richtwert = geschätzte Spanne für Schmuck, Besteck und Altmetall (Barren und Anlagemünzen werden meist höher angekauft).';
+function fillPrices(html) {
+  if (!PRICE) return html;
+  html = html.replace(/<(b|span|small|strong)([^>]*?)data-price="([^"]+)"([^>]*)>[^<]*<\/\1>/g, (all, tag, a, k, b) => {
+    const t = slotText(k, a + b);
+    return t == null ? all : `<${tag}${a}data-price="${k}"${b}>${esc(t)}</${tag}>`;
+  });
+  html = html.replace(/(<table data-example="(\d+)" data-metal="(\w+)" data-weights="([^"]+)">\s*<caption>)[^<]*(<\/caption>[\s\S]*?<tbody>)[\s\S]*?(<\/tbody>)/g, (all, a, fin, metal, ws, b, c) =>
+    a + 'Kursstand: ' + STAMP + b + ws.split(',').map((w) => {
+      const r = metal === 'silver' ? C.silverScrap(w, fin, PRICE.silver) : C.goldScrap(w, fin, PRICE.gold);
+      return `<tr><td>${Number(w).toLocaleString('de-DE')} g</td><td class="num col-fine">${n2(r.fineGrams)} g</td><td class="num">${eur(r.meltValue)}</td><td class="num">${n2(r.payoutMin)}–${n2(r.payoutMax)} €</td></tr>`;
+    }).join('') + c);
+  html = html.replace(/(<table data-pricetable><caption>)[^<]*(<\/caption>[\s\S]*?<\/table>)/g, (all, a, rest) =>
+    a + esc('Kursstand: ' + STAMP + PRICE_CAPTION) + rest.replace(/<tr data-metal="(\w+)" data-fine="(\d+)"><td>([^<]*)<\/td><td class="num">–<\/td><td class="num">–<\/td><\/tr>/g, (row, metal, fin, label) => {
+      const r = metal === 'silver' ? C.silverScrap(1, fin, PRICE.silver) : (metal === 'platinum' || metal === 'palladium') ? (PRICE[metal] ? C.pgmScrap(1, fin, PRICE[metal]) : null) : C.goldScrap(1, fin, PRICE.gold);
+      return r ? `<tr data-metal="${metal}" data-fine="${fin}"><td>${label}</td><td class="num">${eur(r.meltValue)}</td><td class="num">${n2(r.payoutMin)}–${n2(r.payoutMax)} €</td></tr>` : row;
+    }));
+  return html;
+}
+
 function options(list, selected) {
   return list.map((o) => `<option value="${o.id}"${o.id === selected ? ' selected' : ''}>${esc(o.label)}</option>`).join('');
 }
@@ -193,16 +248,45 @@ function band(p) {
 </section>`;
 }
 
+// Guides (content first, calculator second): Article instead of a plain WebPage
+const GUIDES = new Set(['gold-verkaufen', 'schmuck-verkaufen', 'altgold-verkaufen', 'silber-verkaufen', 'platin-verkaufen', 'goldankauf-rechner',
+  'gold-geerbt-ohne-nachweis', 'gold-stempel-bedeutung', 'gold-silber-ratio']);
+const ORG_ID = `${BASE}/#organization`, SITE_ID = `${BASE}/#website`;
+const ORG = { '@id': ORG_ID };
+// Publisher is the brand only (no person, no address)
+const ORG_NODE = {
+  '@type': 'Organization', '@id': ORG_ID, name: 'Der Goldrechner', url: `${BASE}/`, email: 'kontakt@dergoldrechner.de',
+  logo: { '@type': 'ImageObject', url: `${BASE}/assets/img/logo-512.png`, width: 512, height: 512 },
+  description: 'Unabhängige, kostenlose Rechner für den Wert von Gold, Silber, Platin und Palladium in Euro auf Basis des stündlichen Spotpreises. Kein Ankauf, keine Anlageberatung.'
+};
+const SITE_NODE = { '@type': 'WebSite', '@id': SITE_ID, url: `${BASE}/`, name: 'Der Goldrechner', inLanguage: 'de-DE', publisher: ORG };
+const pageImage = (p) => `${BASE}/assets/img/${p.slug === '' ? 'hero-ringe-1200' : (bandImage(p) || ['goldschmuck'])[0] + '-1600'}.jpg`;
+
 function jsonLd(p) {
-  const graph = p.calc === undefined && p.slug !== '' ? [] : [{
-    '@type': 'WebApplication',
-    name: p.h1.split(':')[0],
-    url: url(p.slug),
-    applicationCategory: 'FinanceApplication',
-    operatingSystem: 'Web',
-    inLanguage: 'de-DE',
-    offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' }
-  }];
+  const u = url(p.slug), name = p.h1.split(':')[0];
+  const page = { '@type': p.slug === 'empfehlungen' ? 'CollectionPage' : p.slug === 'so-rechnen-wir' ? 'AboutPage' : 'WebPage', '@id': `${u}#webpage`, url: u, name: p.title, description: p.description,
+    inLanguage: 'de-DE', isPartOf: { '@id': SITE_ID }, publisher: ORG, dateModified: '__LASTMOD_ISO__', primaryImageOfPage: { '@type': 'ImageObject', url: pageImage(p) } };
+  if (p.slug !== '') page.breadcrumb = { '@id': `${u}#breadcrumb` };
+  const graph = [ORG_NODE, SITE_NODE, page];
+  if (p.calc !== undefined) {
+    graph.push({
+      '@type': 'WebApplication', '@id': `${u}#app`, name, url: u, description: p.description, image: pageImage(p),
+      applicationCategory: 'FinanceApplication', operatingSystem: 'Web', browserRequirements: 'Benötigt JavaScript',
+      inLanguage: 'de-DE', isAccessibleForFree: true, isPartOf: { '@id': SITE_ID }, publisher: ORG,
+      featureList: 'Wert nach Gewicht und Feingehalt, stündlicher Spotpreis in Euro, Materialwert und Ankaufs-Richtwert als Spanne',
+      offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' }
+    });
+    page.mainEntity = { '@id': `${u}#app` };
+  }
+  if (p.slug === 'goldpreis-widget') {
+    graph.push({ '@type': 'SoftwareApplication', '@id': `${u}#widget`, name: 'Goldpreis-Widget', url: u, applicationCategory: 'FinanceApplication', operatingSystem: 'Web',
+      isAccessibleForFree: true, offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' }, publisher: ORG });
+    page.mainEntity = { '@id': `${u}#widget` };
+  }
+  if (GUIDES.has(p.slug)) {
+    graph.push({ '@type': 'Article', '@id': `${u}#article`, headline: p.h1, description: p.description, image: pageImage(p), inLanguage: 'de-DE',
+      datePublished: published[p.slug], dateModified: '__LASTMOD_ISO__', author: ORG, publisher: ORG, mainEntityOfPage: { '@id': `${u}#webpage` } });
+  }
   if (p.faq && p.faq.length) {
     graph.push({
       '@type': 'FAQPage',
@@ -210,7 +294,7 @@ function jsonLd(p) {
     });
   }
   if (p.slug !== '') {
-    graph.push({ '@type': 'BreadcrumbList', itemListElement: trail(p).map(([n, s], i) => ({ '@type': 'ListItem', position: i + 1, name: n, item: url(s) })) });
+    graph.push({ '@type': 'BreadcrumbList', '@id': `${url(p.slug)}#breadcrumb`, itemListElement: trail(p).map(([n, s], i) => ({ '@type': 'ListItem', position: i + 1, name: n, item: url(s) })) });
   }
   return `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': graph })}</script>`;
 }
@@ -229,7 +313,8 @@ ${noindex ? '<meta name="robots" content="noindex, noarchive, follow">' : ''}
 <meta property="og:title" content="${esc(p.title)}">
 <meta property="og:description" content="${esc(p.description)}">
 <meta property="og:url" content="${url(p.slug)}">
-<meta property="og:type" content="website">
+<meta property="og:type" content="${GUIDES.has(p.slug) ? 'article' : 'website'}">
+${GUIDES.has(p.slug) ? '<meta property="article:modified_time" content="__LASTMOD_ISO__">\n' : ''}
 <meta property="og:locale" content="de_DE">
 <meta property="og:site_name" content="Der Goldrechner">
 <meta property="og:image" content="${BASE}/assets/img/hero-ringe-1200.jpg">
@@ -271,13 +356,21 @@ const LASTMOD_FILE = path.join(__dirname, 'lastmod.json');
 const lastmod = fs.existsSync(LASTMOD_FILE) ? JSON.parse(fs.readFileSync(LASTMOD_FILE, 'utf8')) : {};
 const TODAY = new Date().toISOString().slice(0, 10);
 const deDate = (iso) => iso.split('-').reverse().join('.');
+// First publication date per page (from git history once, new pages get the build day) – commit with lastmod.json
+const PUBLISHED_FILE = path.join(__dirname, 'published.json');
+const published = fs.existsSync(PUBLISHED_FILE) ? JSON.parse(fs.readFileSync(PUBLISHED_FILE, 'utf8')) : {};
+for (const p of pages) if (!published[p.slug]) published[p.slug] = (lastmod[p.slug] && lastmod[p.slug].date < TODAY ? lastmod[p.slug].date : TODAY);
 function write(slug, html) {
   const dir = path.join(OUT, slug);
   fs.mkdirSync(dir, { recursive: true });
-  // the page counts as changed only if its content changed (not the asset version or the date itself)
-  const hash = crypto.createHash('sha1').update(html.replace(/\?v=\d+/g, '')).digest('hex');
+  // the page counts as changed only if its content changed (not the asset version, the date or the build-time price)
+  // template parts (schema, og:type, date line) are left out so a template change does not reset every page's date
+  const content = html.replace(/\?v=\d+/g, '').replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, '')
+    .replace(/<meta property="(og:type|article:modified_time)"[^>]*>\n?/g, '').replace(/<p class="stand">[\s\S]*?<\/p>/, '');
+  const hash = crypto.createHash('sha1').update(content).digest('hex');
   if (!lastmod[slug] || lastmod[slug].hash !== hash) lastmod[slug] = { hash, date: TODAY };
-  fs.writeFileSync(path.join(dir, 'index.html'), html.replace('__LASTMOD__', deDate(lastmod[slug].date)));
+  const d = lastmod[slug].date;
+  fs.writeFileSync(path.join(dir, 'index.html'), fillPrices(html).split('__LASTMOD_ISO__').join(d).split('__LASTMOD__').join(deDate(d)));
 }
 
 const homeBody = require('./home.js');
@@ -295,7 +388,7 @@ ${p.coinTable ? coinTable() : ''}
 ${p.sections.map((s) => `<section><h2>${esc(s.h)}</h2>${s.html}</section>`).join('\n')}
 ${p.tiles ? tiles() : ''}
 ${faqBlock(p.faq)}
-<p class="stand">Inhalt zuletzt aktualisiert am __LASTMOD__ · Kurse stündlich aktuell · <a href="/so-rechnen-wir/">So rechnen wir</a></p>`;
+<p class="stand"><span>Redaktion Der Goldrechner</span><i> · </i><span>Text aktualisiert <time datetime="__LASTMOD_ISO__">__LASTMOD__</time></span><i> · </i><span>Kursstand <span data-price="stamp">stündlich</span></span><i> · </i><a href="/so-rechnen-wir/">So rechnen wir</a></p>`;
   write(p.slug, layout(p, body, { top: withBand ? band(p) : '' }));
 }
 
@@ -312,12 +405,15 @@ fs.writeFileSync(path.join(OUT, 'sitemap.xml'),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
   pages.map((p) => `  <url><loc>${url(p.slug)}</loc>${lastmod[p.slug] ? `<lastmod>${lastmod[p.slug].date}</lastmod>` : ''}</url>`).join('\n') + '\n</urlset>\n');
 fs.writeFileSync(LASTMOD_FILE, JSON.stringify(lastmod, null, 1) + '\n');
+fs.writeFileSync(PUBLISHED_FILE, JSON.stringify(published, null, 1) + '\n');
 // llms.txt: short map of the site for AI crawlers (llmstxt.org format)
 const llmsGroup = (filter) => pages.filter(filter).map((p) => `- [${p.nav}](${url(p.slug)}): ${p.description}`).join('\n');
 fs.writeFileSync(path.join(OUT, 'llms.txt'), `# Der Goldrechner (dergoldrechner.de)\n\n` +
   `> Kostenlose, unabhängige Rechner für den Wert von Altgold, Goldschmuck, Zahngold, Goldmünzen, Goldbarren, Silber, Platin und Palladium in Euro. ` +
   `Kurse stündlich aus dem internationalen Spotpreis, mit zweiter Quelle abgeglichen. Die Seite kauft kein Gold an und gibt keine verbindlichen Angebote ab; ` +
   `Ergebnisse sind unverbindliche Richtwerte. Methodik: ${BASE}/so-rechnen-wir/\n\n` +
+  (PRICE ? `Kursstand beim letzten Seitenbau (${STAMP}, Quelle ${PRICE.source || 'Spotpreis'}): Gold ${eur(PRICE.gold)} je Gramm (${eur(PRICE.gold * OZ)} je Feinunze), Silber ${eur(PRICE.silver)} je Gramm. ` +
+    `Formel: Gewicht in Gramm × Feingehalt in Tausendsteln ÷ 1.000 × Grammpreis, z. B. 10 g 585er Gold = ${eur(PRICE.gold * 5.85)} Materialwert. Aktuelle Werte zeigen die Rechner.\n\n` : '') +
   `## Rechner und Ratgeber\n\n${llmsGroup((p) => !p.group && p.slug !== 'so-rechnen-wir')}\n\n` +
   `## Goldmünzen\n\n${llmsGroup((p) => p.group === 'muenzen')}\n\n` +
   `## Silbermünzen\n\n${llmsGroup((p) => p.group === 'silbermuenzen')}\n\n` +

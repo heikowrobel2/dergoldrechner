@@ -5,7 +5,7 @@
   "scripts": {
     "build": "node src/build.js",
     "release": "node src/build.js --release",
-    "test": "node --test tests/calc.test.js tests/deploy.test.mjs",
+    "test": "node --test tests/calc.test.js tests/deploy.test.mjs tests/schema.test.mjs",
     "serve": "node src/serve.js",
     "deploy": "node scripts/deploy-ftp.mjs"
   },

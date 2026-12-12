@@ -182,6 +182,9 @@ pre.code { white-space: pre-wrap; word-break: break-all; background: var(--surfa
 /* last-updated line at the end of content pages */
 .stand { margin: 28px 0 8px; font-size: .85rem; color: var(--muted); }
 .stand a { color: var(--muted); }
+.stand > span { white-space: nowrap; }
+.stand > i { font-style: normal; }
+@media (max-width: 480px) { .stand > span, .stand > a { display: block; } .stand > i { display: none; } }
 
 /* photo band on subpages: real photo, dark overlay as on the home hero, title in the home serif style */
 .band { position: relative; isolation: isolate; overflow: hidden; display: flex; align-items: flex-end; min-height: 300px; padding: 26px 0 34px; background: #0e0c09; color: #f6efe0; }

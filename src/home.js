@@ -20,7 +20,7 @@ module.exports = function homeBody(faqHtml) {
   <div class="wrap h-hero-grid">
     <div class="h-hero-text">
       <h1 class="h-title"><span class="h-eyebrow h-h1-kicker">Goldrechner<span class="hide-sm"> · kostenlos · ohne Anmeldung</span></span> <span class="line"><span>Was ist Ihr Gold</span></span> <span class="line"><span><em>heute</em> wert?</span></span></h1>
-      <p class="h-lead reveal">Gewicht eingeben, Stempel wählen – und sofort sehen, was Schmuck, Zahngold oder Münzen nach aktuellem Börsenkurs wert sind.</p>
+      <p class="h-lead reveal">Gewicht eingeben, Stempel wählen – und sofort sehen, was Schmuck, Zahngold oder Münzen nach aktuellem Börsenkurs wert sind. Gerechnet wird Gramm × Feingehalt × Goldpreis: 10&nbsp;g 585er Gold sind derzeit rund <b data-price="goldq5850">–</b> Materialwert.</p>
       <p class="h-live reveal"><span class="live"><span class="dot"></span>Live</span><span class="m"><span class="k k-gold">Gold</span><b data-price="goldoz">–</b> <small data-price="gold"></small></span><span class="sep">·</span><span class="m"><span class="k k-silver">Silber</span><b data-price="silveroz">–</b> <small data-price="silver"></small></span></p>
     </div>
     <form class="h-calc reveal" id="rechner" data-calc="gold" novalidate>
