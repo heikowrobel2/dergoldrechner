@@ -48,3 +48,8 @@ Zählung: 3 hoch, 5 mittel, 4 niedrig (inkl. Zusatzbefund).
 | niedrig | llms.txt ohne Datenstand | erledigt | llms.txt nennt Kursstand, Quelle, Gramm-/Unzenpreis und die Formel mit Beispiel. |
 
 Prüfung: `tests/schema.test.mjs` läuft in `npm test`, also auch im Deploy. Er prüft: JSON-LD parst, keine Person, Organization mit Logo, jede FAQ-Frage und jeder Antwortanfang sichtbar, genau eine H1, dateModified = `<time>`, Article bei Ratgebern, Kurstabellen vorbefüllt und 0 × „wrobel“ außerhalb von Impressum/Datenschutz. Gegenprobe gegen den alten Live-Stand: Der Test findet die bekannten Mängel (leere Tabellen, keine Organization, kein Datum).
+
+Live verifiziert am 12.12.2026 (Deploy #31, Commit 1740144, grün):
+- `tests/schema.test.mjs` gegen den Spiegel aller 57 Live-Seiten (Sitemap): 2/2 grün.
+- curl: Kurstabellen vorbefüllt, Stand-Zeile mit `<time>`, logo-512.png liefert HTTP 200, llms.txt nennt den Kursstand.
+- 0 × „wrobel“ auf Startseite, gold-verkaufen, 585-gold-wert, app.js und llms.txt.
