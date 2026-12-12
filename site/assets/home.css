@@ -257,3 +257,4 @@
 .h-h1-kicker { display: block; margin-bottom: 16px; font: 500 .78rem/1.5 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: #ecc977; animation: fadeUp .7s cubic-bezier(.19, 1, .22, 1) both; }
 .h-more { margin: 22px 0 0; font-size: .95rem; color: var(--muted); }
 .h-more a { color: var(--ink); text-decoration-color: var(--gold); text-underline-offset: 3px; }
+.h-lead-bsp { display: block; margin-top: 6px; }
