@@ -169,3 +169,85 @@ Vorzeitraum 28 Tage nicht vergleichbar (Seite erst seit 12.11. sichtbar). Tagesw
 1. Rückgang der letzten Woche beobachten (Impr. −35 %, Position schlechter): mit neuen Seiten aus Block 7/8 hat Google viele URLs neu einsortiert; keine Hektik, aber im nächsten Bericht prüfen, ob die Position wieder anzieht. Interne Verlinkung der neuen Seiten von der Startseite stärken.
 2. Seite-2-Kandidaten ausbauen: `/dukat-gold-wert/` (232 Impr., Pos. 25,7), `/goldmuenzen-wert/` (89 Impr., Pos. 24,0), `/sovereign-gold-wert/` (52 Impr., Pos. 23,7), `/20-mark-gold-wert/` (Pos. 21,5): Inhalt vertiefen (Ankauf/Verkauf, FAQ) und intern verlinken.
 3. Seite 1 ohne Klicks: `/goldpreis-widget/` (Pos. 8,9) und `/kaenguru-gold-wert/` (Pos. 10,5): Title/Description klickstärker formulieren. Hauptbegriff „goldankauf rechner“ (93 Impr., Pos. 85) braucht Backlinks (Outreach) statt reiner Textänderung.
+
+---
+
+## Bericht 07.12.2026 (automatischer Lauf)
+
+**Kennzahlen** (Daten bis 06.12.; Vorzeitraum jeweils direkt davor)
+
+| Zeitraum | Klicks | Impressionen | Ø Position |
+|---|---|---|---|
+| 7 Tage (30.11.–06.12.) | 0 (Vorwoche 0) | 768 (Vorwoche 774, −1 %) | ca. 72 (Vorwoche ca. 63) |
+| 28 Tage (09.11.–06.12.) | 3 (Vorperiode 0) | ca. 3.220 (Vorperiode 0) | 58,4 |
+
+Mobil: 1.008 Impr., Pos. 43,2; Desktop: 2.172 Impr., Pos. 65,7. Tageswerte: Impressionen seit 19.11. von 199 auf 62–170 gesunken, Position stabil bei ca. 72; letzte 3 Tage wieder steigend (123 → 109 → 170 → 139).
+
+**Top-Anfragen:** Die GSC-Abfrage liefert die Anfragen nur nach Klicks sortiert (alle 0), eine verlässliche Top-10 nach Impressionen war diesmal nicht abrufbar. Es sind weiter lauter Long-Tail-Anfragen mit 1–4 Impressionen (z. B. „0 142 gramm gold preis“, „0.155 g gold preis“). Die Hauptbegriffe vom 30.11. („goldankauf rechner“, „goldpreis rechner“) sind unverändert schwach platziert (Pos. 63–85).
+
+**Top-10-Seiten (28 Tage, nach Impressionen)**
+
+| Seite | Impr. | Klicks | Pos. |
+|---|---|---|---|
+| / | 603 | 1 | 71,5 |
+| /goldbarren-wert/ | 368 | 0 | 48,3 |
+| /dukat-gold-wert/ | 265 | 0 | 31,0 |
+| /goldankauf-rechner/ | 244 | 0 | 78,6 |
+| /585-gold-wert/ | 236 | 0 | 71,3 |
+| /333-gold-wert/ | 214 | 0 | 71,9 |
+| /750-gold-wert/ | 135 | 0 | 67,9 |
+| /vreneli-wert/ | 119 | 2 | 48,9 |
+| /kruegerrand-wert/ | 105 | 0 | 72,6 |
+| /goldmuenzen-wert/ | 99 | 0 | 27,4 |
+
+38 Seiten mit Impressionen (vorher 29).
+
+**Indexierung:** sitemap.xml gültig, zuletzt abgerufen 03.12., 0 Fehler, 0 Warnungen, 54 URLs indexiert (zuvor 52).
+
+**Startschuss Monetarisierung: nein – noch warten.**
+(a) 0 von 50 Klicks/7 Tage, (b) 3 von 150 Klicks/28 Tage, (c) ca. 3.220 von 10.000 Impressionen bei Ø Position 58,4 (Ziel < 20). Trend: Indexierung wächst (54 URLs, 38 Seiten sichtbar), Impressionen stabil, aber Positionen weiter bei ca. 72, noch keine Klicks.
+
+**Verbesserungsideen**
+1. Seite-2-Kandidaten ausbauen: `/dukat-gold-wert/` (265 Impr., Pos. 31), `/goldmuenzen-wert/` (Pos. 27,4), `/sovereign-gold-wert/` (Pos. 22,2), `/20-mark-gold-wert/` (Pos. 28,8), `/britannia-gold-wert/` (Pos. 24): Inhalt vertiefen, FAQ, intern von Startseite und Hubs verlinken.
+2. Seite 1 ohne Klicks: `/goldpreis-widget/` (Pos. 8,9), `/maple-leaf-silber-wert/` (Pos. 8,4), `/kruegerrand-silber-wert/` (Pos. 12), `/kaenguru-gold-wert/` (Pos. 13): Title und Description klickstärker formulieren.
+3. Startseite (603 Impr., Pos. 71,5) und `/goldankauf-rechner/` (Pos. 78,6) brauchen Autorität: Outreach-Antworten und den Linktausch weiterverfolgen, statt nur Text zu ändern.
+
+---
+
+## Bericht 14.12.2026 (automatischer Lauf)
+
+**Kennzahlen** (Daten bis 13.12.; Vorzeitraum jeweils direkt davor, 28 Tage aus Tageswerten summiert)
+
+| Zeitraum | Klicks | Impressionen | Ø Position |
+|---|---|---|---|
+| 7 Tage (07.–13.12.) | 4 (Vorwoche 0) | 1.447 (Vorwoche 768, +88 %) | ca. 72 (Vorwoche ca. 72) |
+| 28 Tage (16.11.–13.12.) | 6 (Vorperiode 1) | ca. 4.170 (Vorperiode ca. 500) | ca. 65 |
+
+Tageswerte: Spitze am 08./09.12. mit 539 bzw. 500 Impressionen (Position ca. 77), sonst 57–170 pro Tag, Position stabil bei ca. 72. Die Spitze ist wohl Google-Testen neuer Seiten (Hub-/Nischenseiten), kein stabiler Trend; die letzten 4 Tage wieder 57–97.
+
+**Top-Anfragen (28 Tage, nach Impressionen):** Weiter nur Long-Tail ohne Klicks: „750 gold preis“ (32 Impr., Pos. 73,8), „750 gold armband wert“ (21, Pos. 60,4), „333 gold preis“ (17, Pos. 73,1), „585 gold wert“ (12, Pos. 80,8), „750 gold wert“ (10, Pos. 77,5), „100 gramm gold 585 wert“ (7), „14 karat gold preis“ (7), „585 gold preis“ (7), „585 gold rechner“ (6, Pos. 59,8), „20 kg goldbarren wert“ (5, Pos. 28,2). (Auswertung der ersten 500 Zeilen; die Abfrage ist nur nach Klicks vorsortiert.)
+
+**Top-10-Seiten (28 Tage, nach Impressionen)**
+
+| Seite | Impr. | Klicks | Pos. |
+|---|---|---|---|
+| / | 790 | 1 | 72,1 |
+| /585-gold-wert/ | 441 | 0 | 78,6 |
+| /333-gold-wert/ | 260 | 0 | 70,7 |
+| /750-gold-wert/ | 219 | 0 | 74,2 |
+| /goldpreis-pro-gramm/ | 156 | 1 | 66,3 |
+| /vreneli-wert/ | 136 | 2 | 58,8 |
+| /20-mark-gold-wert/ | 47 | 0 | 45,2 |
+| /goldpreis-widget/ | 38 | 2 | 8,0 |
+| /900-gold-wert/ | 31 | 0 | 55,5 |
+| /100-euro-goldmuenze-wert/ | 16 | 0 | 79,0 |
+
+**Indexierung:** sitemap.xml gültig, zuletzt abgerufen 13.12., 0 Fehler, 0 Warnungen, 57 URLs indexiert (zuvor 54).
+
+**Startschuss Monetarisierung: nein – noch warten.**
+(a) 4 von 50 Klicks/7 Tage, (b) 6 von 150 Klicks/28 Tage, (c) ca. 4.170 von 10.000 Impressionen bei Ø Position ca. 65 (Ziel < 20). Trend: Impressionen und Indexierung wachsen (57 URLs), erste Klicks (goldpreis-widget auf Pos. 8 mit CTR 5,3 %), Positionen aber weiter bei ca. 72.
+
+**Verbesserungsideen**
+1. Karat-Seiten (/585-, /333-, /750-gold-wert/, zusammen ca. 920 Impr., Pos. 71–79): Inhalt für „750/585/333 gold preis“ und „… armband wert“ ausbauen (Preis-pro-Gramm-Tabelle, Beispiele, FAQ) und intern aus Startseite und /goldpreis-pro-gramm/ verlinken.
+2. /goldpreis-widget/ (Pos. 8, CTR 5,3 %) als Vorbild: Titel und Description der Seiten auf Position 8–30 (z. B. /20-mark-gold-wert/, /vreneli-wert/) nach gleichem Muster klickstärker formulieren.
+3. Startseite (790 Impr., Pos. 72) und /goldankauf-rechner/ brauchen Autorität: Outreach-Antworten und Linktausch weiterverfolgen statt nur Text zu ändern.

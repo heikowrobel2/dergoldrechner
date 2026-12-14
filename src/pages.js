@@ -302,7 +302,7 @@ module.exports = [
     inNav: false,
     tile: '8 Karat · 33,3 % Gold',
     keywords: '333 gold wert 2.900 (KD 22) · goldpreis 333 pro gramm 1.000 (KD 20) · 333 gold rechner 40 · 333 gold preis pro gramm 70 · 8 karat gold wert 20',
-    title: '333 Gold Wert berechnen – 8 Karat Gold mit Tageskurs',
+    title: '333 Gold Preis pro Gramm heute – 8 Karat Wert berechnen',
     description: 'Was ist 333er Gold wert? Gewicht eingeben und den Wert von 8-Karat-Gold mit aktuellem Goldpreis sehen – inklusive Preis pro Gramm und Ankaufs-Richtwert.',
     h1: '333 Gold Wert: Was ist 333er Gold heute wert?',
     intro: '333er Gold enthält 33,3 % reines Gold, das entspricht 8 Karat. Geben Sie das Gewicht ein und Sie sehen sofort, was Ihr Schmuck nach aktuellem Goldkurs wert ist.',
@@ -322,12 +322,17 @@ module.exports = [
       {
         h: 'Lohnt sich der Verkauf von 333er Gold?',
         html: `<p>Das hängt vor allem von der Menge ab: Weil nur ein Drittel Gold enthalten ist, kommt bei wenigen Gramm kein großer Betrag zusammen. Gute Ankäufer zahlen für 333er Gold aber einen ähnlichen Anteil am Materialwert wie für <a href="/585-gold-wert/">585er</a> oder <a href="/750-gold-wert/">750er Gold</a>. Vergleichen Sie mehrere Angebote und bieten Sie 333er Schmuck getrennt von höherwertigem Gold an, damit er nicht zum niedrigsten Feingehalt im Posten bewertet wird.</p>`
+      },
+      {
+        h: '333er Gold Armband und Kette: Preis nach Gewicht',
+        html: `<p>Ein 333er Goldarmband wiegt meist 3 bis 10 g, eine Kette 5 bis 15 g. Weil nur 33,3 % Gold enthalten sind, liegt der Materialwert pro Gramm bei einem Drittel des Feingoldpreises. Wiegen Sie das Stück, geben Sie das Gewicht im Rechner oben ein und vergleichen Sie mit der Tabelle. Armbänder aus <a href="/585-gold-wert/">585er</a> oder <a href="/750-gold-wert/">750er Gold</a> sind pro Gramm deutlich mehr wert.</p>`
       }
     ],
     faq: [
       ['Wie viel ist 1 Gramm 333er Gold wert?', 'Ein Gramm 333er Gold enthält 0,333 g Feingold. Sein Materialwert ist also ein Drittel des aktuellen Goldpreises pro Gramm. Den genauen Betrag zeigt die Tabelle oben mit dem aktuellen Kurs.'],
       ['Ist 333er Gold echtes Gold?', 'Ja. 333er Gold ist eine Goldlegierung mit einem Drittel Feingold. Vergoldeter Schmuck oder Doublé ist dagegen nur mit einer dünnen Goldschicht überzogen und hat kaum Materialwert.'],
-      ['Wie viel Karat hat 333er Gold?', '333er Gold entspricht 8 Karat. 24 Karat stehen für reines Gold, 8 von 24 Teilen sind ein Drittel.']
+      ['Wie viel Karat hat 333er Gold?', '333er Gold entspricht 8 Karat. 24 Karat stehen für reines Gold, 8 von 24 Teilen sind ein Drittel.'],
+      ['Was ist ein 333er Goldarmband wert?', 'Der Wert ergibt sich aus Gewicht × 0,333 × Goldpreis pro Gramm. Ein 333er Armband mit 6 g enthält rund 2 g Feingold. Wiegen Sie Ihr Armband und geben Sie das Gewicht im Rechner oben ein.']
     ]
   },
   {
@@ -335,7 +340,7 @@ module.exports = [
     nav: '585er Gold',
     tile: '14 Karat · 58,5 % Gold',
     keywords: 'goldwert 585 5.400 (KD 30) · 14 karat gold wert 1.300 (KD 28) · 585 gold wert 4.400 (KD 35) · goldpreis 585 pro gramm 1.300 (KD 28) · 14 karat gold wert 1.600 (KD 25) · 585 gold rechner 480 · 585 gold preis pro gramm 110',
-    title: '585 Gold Wert und Preis pro Gramm heute – 14 Karat',
+    title: '585 Gold Preis pro Gramm heute – 14 Karat Wert berechnen',
     description: 'Was ist 585er Gold (14 Karat) wert? Gewicht eingeben und den Wert mit aktuellem Goldpreis sehen – für Gelb-, Rot- und Weißgold.',
     h1: '585 Gold Wert: Was ist 585er Gold (14 Karat) heute wert?',
     intro: '585er Gold enthält 58,5 % reines Gold und entspricht 14 Karat. Es ist der häufigste Feingehalt bei Schmuck in Deutschland – vom Ehering bis zur Halskette.',
@@ -354,13 +359,18 @@ module.exports = [
       {
         h: '585er Gelbgold, Rotgold und Weißgold',
         html: `<p>Die Farbe entsteht durch die übrigen 41,5 % der Legierung: Mehr Kupfer ergibt Rotgold, Silber Gelbgold, Palladium oder Silber Weißgold. Der <strong>Goldanteil bleibt bei allen gleich</strong>. 585er Weißgold ist deshalb genauso viel Gold wert wie 585er Gelbgold; manche Ankäufer vergüten bei Weißgold zusätzlich enthaltenes Palladium.</p>`
+      },
+      {
+        h: '585er Goldarmband, Kette und Ring: Preis nach Gewicht',
+        html: `<p>Ein 585er Goldarmband wiegt meist 5 bis 15 g, eine Halskette 8 bis 25 g und ein Ring 2 bis 10 g. Der Materialwert ergibt sich aus Gewicht × 0,585 × Goldpreis pro Gramm. Ziehen Sie bei Steinen oder Schlössern aus anderem Metall deren Gewicht grob ab und geben Sie den Rest im Rechner oben ein. Welcher Preis pro Gramm aktuell gilt, steht im Abschnitt „Goldpreis 585 pro Gramm“ und in der <a href="/goldpreis-pro-gramm/">Übersicht aller Feingehalte</a>.</p>`
       }
     ],
     faq: [
       ['Was ist 585 Gold wert?', '585er Gold besteht zu 58,5 % aus reinem Gold. Sein Wert ist Gewicht × 0,585 × Goldpreis pro Gramm – der Rechner oben zeigt den aktuellen Betrag für Ihr Gewicht.'],
       ['Wie viel ist 1 Gramm 585er Gold wert?', 'Ein Gramm 585er Gold enthält 0,585 g Feingold, also 58,5 % des Goldpreises pro Gramm. Die Tabelle oben zeigt den Wert mit dem aktuellen Kurs.'],
       ['Was ist ein 585er Goldring wert?', 'Ein schmaler Ring wiegt oft 2 bis 4 g, ein breiter Ehering 5 bis 10 g und mehr. Wiegen Sie Ihren Ring und geben Sie das Gewicht oben ein – Steine sollten Sie möglichst abziehen.'],
-      ['Ist 14 Karat Gold dasselbe wie 585er Gold?', 'Ja. 14 Karat entsprechen rechnerisch 58,3 % Gold; in Deutschland wird der Feingehalt mit 585 gestempelt.']
+      ['Ist 14 Karat Gold dasselbe wie 585er Gold?', 'Ja. 14 Karat entsprechen rechnerisch 58,3 % Gold; in Deutschland wird der Feingehalt mit 585 gestempelt.'],
+      ['Was ist ein 585er Goldarmband wert?', 'Der Wert ergibt sich aus Gewicht × 0,585 × Goldpreis pro Gramm. Ein 585er Armband mit 10 g enthält 5,85 g Feingold. Wiegen Sie das Armband und geben Sie das Gewicht im Rechner oben ein; Ankäufer zahlen davon einen Teil.']
     ]
   },
   {
@@ -388,12 +398,17 @@ module.exports = [
         h: 'Weißgold Wert: 750er Weißgold richtig bewerten',
         html: `<p>Weißgold ist echtes Gold, das mit hellen Metallen wie Palladium oder Silber legiert ist. Viele Stücke sind zusätzlich <strong>rhodiniert</strong> – eine hauchdünne Schicht, die sie strahlend weiß macht, am Wert aber nichts ändert. Entscheidend ist der Stempel: 750er Weißgold enthält genauso 75 % Gold wie Gelbgold. Weißgold gibt es auch als 585er Legierung.</p>
 <p>Bei Markenschmuck und Uhren kann der Wiederverkaufswert deutlich über dem reinen Goldwert liegen. Lassen Sie solche Stücke vor dem Einschmelzen einschätzen.</p>`
+      },
+      {
+        h: '750er Goldarmband und Schmuck: Preis nach Gewicht',
+        html: `<p>Ein 750er Goldarmband wiegt meist 5 bis 20 g, ein Collier oder eine schwere Kette auch deutlich mehr. Der Materialwert ergibt sich aus Gewicht × 0,75 × Goldpreis pro Gramm. Wiegen Sie das Stück, ziehen Sie Edelsteine grob ab und geben Sie das Gewicht im Rechner oben ein. Zum Vergleich: <a href="/585-gold-wert/">585er Gold</a> enthält pro Gramm nur 58,5 % Gold.</p>`
       }
     ],
     faq: [
       ['Wie viel ist 1 Gramm 750er Gold wert?', 'Ein Gramm 750er Gold enthält 0,75 g Feingold, also drei Viertel des Goldpreises pro Gramm. Den aktuellen Wert sehen Sie in der Tabelle oben.'],
       ['Ist 750er Gold 18 Karat?', 'Ja. 750er Gold besteht zu 75 % aus Gold, das entspricht 18 von 24 Karat.'],
-      ['Ist Weißgold weniger wert als Gelbgold?', 'Nein. Bei gleichem Feingehalt enthält Weißgold genauso viel Gold. 750er Weißgold hat denselben Goldwert wie 750er Gelbgold.']
+      ['Ist Weißgold weniger wert als Gelbgold?', 'Nein. Bei gleichem Feingehalt enthält Weißgold genauso viel Gold. 750er Weißgold hat denselben Goldwert wie 750er Gelbgold.'],
+      ['Was ist ein 750er Goldarmband wert?', 'Der Wert ergibt sich aus Gewicht × 0,75 × Goldpreis pro Gramm. Ein 750er Armband mit 10 g enthält 7,5 g Feingold. Geben Sie das Gewicht im Rechner oben ein, um den aktuellen Betrag zu sehen.']
     ]
   },
   {
