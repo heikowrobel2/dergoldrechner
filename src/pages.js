@@ -53,7 +53,7 @@ module.exports = [
 <tr><td>20 g</td><td class="num"><span data-price="goldw20">–</span></td></tr>
 <tr><td>50 g</td><td class="num"><span data-price="goldw50">–</span></td></tr>
 </tbody></table></div>
-<p>Das sind die üblichen Stückelungen kleiner Goldbarren. Für die Feinunze gibt es eine eigene Seite: <a href="/goldpreis-pro-unze/">Goldpreis pro Unze</a>.</p>`
+<p>Das sind die üblichen Stückelungen kleiner Goldbarren. Größere Mengen haben eigene Seiten: <a href="/goldpreis-pro-unze/">Goldpreis pro Unze</a>, <a href="/goldpreis-100-gramm/">Goldpreis 100 Gramm</a> und <a href="/goldpreis-pro-kilo/">Goldpreis pro Kilo</a>. Reines Feingold mit Stempel 999 behandelt <a href="/999-gold-wert/">999er Gold</a>.</p>`
       },
       {
         h: 'Wie der Preis pro Gramm für Schmuckgold entsteht',
@@ -77,16 +77,16 @@ module.exports = [
     slug: 'goldpreis-pro-unze',
     nav: 'Goldpreis pro Unze',
     inNav: false,
-    tile: 'Feinunze und Kilo',
-    keywords: 'feinunze gold preis 3.600 (KD 14) · unze gold 14.800 (KD 58) · preis von einer unze gold 880 · goldpreis pro kilo · was kostet ein kg gold in euro 110 · was kostet heute eine feinunze gold 140',
-    title: 'Goldpreis pro Unze heute: Feinunze und Kilo in Euro',
-    description: 'Was kostet eine Feinunze Gold heute? Goldpreis pro Unze und pro Kilo in Euro, dazu Werte für 1/10 bis 10 Unzen, stündlich aktualisiert.',
+    tile: 'Feinunze in Euro',
+    keywords: 'feinunze gold preis 3.600 (KD 14) · unze gold 14.800 (KD 58) · preis von einer unze gold 880 · was kostet heute eine feinunze gold 140',
+    title: 'Goldpreis pro Unze heute: Was kostet eine Feinunze?',
+    description: 'Was kostet eine Feinunze Gold heute? Goldpreis pro Unze in Euro, dazu Werte für 1/10 bis 10 Unzen, stündlich aktualisiert.',
     h1: 'Goldpreis pro Unze: Was kostet eine Feinunze Gold heute?',
-    intro: 'An der Börse wird Gold in Feinunzen gehandelt. Hier sehen Sie den aktuellen Goldpreis pro Unze und pro Kilo in Euro.',
+    intro: 'An der Börse wird Gold in Feinunzen gehandelt. Hier sehen Sie den aktuellen Goldpreis pro Unze in Euro, von 1/10 bis 10 Unzen.',
     calc: { type: 'gold', preset: '999', weight: '31,1035' },
     sections: [
       {
-        h: 'Goldpreis pro Unze und Kilo in Euro',
+        h: 'Goldpreis pro Unze in Euro',
         html: `<div class="table-wrap"><table><thead><tr><th>Menge Feingold</th><th class="num">Wert heute</th></tr></thead><tbody>
 <tr><td>1/10 Unze (3,11 g)</td><td class="num"><span data-price="goldq3110">–</span></td></tr>
 <tr><td>1/4 Unze (7,78 g)</td><td class="num"><span data-price="goldq7776">–</span></td></tr>
@@ -100,7 +100,7 @@ module.exports = [
       },
       {
         h: 'Feinunze und Kilogramm',
-        html: `<p>Ein Kilogramm Feingold entspricht rund 32,15 Feinunzen. Wie viel Gramm eine Unze hat und wie Sie Unzen und Gramm umrechnen, zeigt der <a href="/unze-in-gramm/">Unze-in-Gramm-Rechner</a>.</p>`
+        html: `<p>Ein Kilogramm Feingold entspricht rund 32,15 Feinunzen, den Preis dafür zeigt <a href="/goldpreis-pro-kilo/">Goldpreis pro Kilo</a>. Wie viel Gramm eine Unze hat und wie Sie Unzen und Gramm umrechnen, zeigt der <a href="/unze-in-gramm/">Unze-in-Gramm-Rechner</a>.</p>`
       },
       {
         h: 'Warum wird Gold in Unzen gehandelt?',
@@ -111,7 +111,96 @@ module.exports = [
       ['Was kostet eine Feinunze Gold heute?', 'Bei 3.400 € je Unze (Beispiel) kostet ein Gramm Feingold rund 109,31 €. Den aktuellen Preis zeigt die Tabelle. Er wird aus dem internationalen Börsenkurs berechnet und stündlich aktualisiert.'],
       ['Wie viel ist eine Unze Gold wert?', 'Eine Feinunze Gold ist so viel wert wie der aktuelle Goldpreis pro Unze. Beim Verkauf einer Anlagemünze oder eines Barrens zahlen Händler meist etwas weniger als diesen Börsenwert.'],
       ['Warum ist der Goldpreis auf manchen Seiten so viel niedriger als an der Börse?', 'Meist liegt es nur an der Einheit: Börsen nennen den Preis je Feinunze (31,1035 g), Rechner für Schmuck je Gramm. Teilen Sie den Unzenpreis durch 31,1035, erhalten Sie den Preis pro Gramm.'],
-      ['Was kostet ein Kilo Gold in Euro?', 'Ein Kilogramm Feingold entspricht rund 32,15 Feinunzen. Bei 3.400 € je Unze (Beispiel) sind das rund 109.300 €. Den aktuellen Wert nennt die Tabelle in der Zeile „1 kg“.']
+    ]
+  },
+  {
+    slug: 'goldpreis-pro-kilo',
+    nav: 'Goldpreis pro Kilo',
+    inNav: false,
+    tile: '1 kg Gold in Euro',
+    keywords: '1 kg gold preis 40.500 (KD 16) · gold kg preis 18.100 (KD 25) · goldpreis kg 18.100 (KD 22) · kilopreis gold 12.100 (KD 9) · was kostet ein kilo gold 9.900 (KD 21) · 1 kilo gold preis 6.600 · goldpreis kilo 4.400 · 1 kg gold wert · 1000 gramm gold preis (DataForSEO 12/2026)',
+    title: 'Goldpreis pro Kilo heute: Was kostet 1 kg Gold?',
+    description: 'Was kostet 1 kg Gold heute? Aktueller Goldpreis pro Kilo in Euro, stündlich aktualisiert, mit Maßen eines Kilobarrens, Aufgeld und Ankaufspreis.',
+    h1: 'Goldpreis pro Kilo: Was kostet 1 kg Gold heute?',
+    intro: '1 Kilogramm Feingold ist heute {goldw1000} wert, das sind 32,15 Feinunzen. Größer als der Kilobarren wird es im Privatkundengeschäft selten.',
+    calc: { type: 'bars', preset: 'bar-1kg', count: 1 },
+    sections: [
+      {
+        h: 'Was kostet 1 kg Gold?',
+        html: `<p>Der Börsenwert von einem Kilogramm Feingold liegt heute bei <strong data-price="goldw1000">–</strong>. Gerechnet wird mit dem <a href="/goldpreis-pro-gramm/">Goldpreis pro Gramm</a> (<span data-price="goldw1">–</span>) mal 1.000.</p>
+<p>Beim Kauf eines Kilobarrens kommt ein kleines Aufgeld auf den Börsenwert, beim Verkauf erhalten Sie knapp darunter. Der Aufschlag je Gramm ist viel kleiner als bei kleinen Barren, weil sich Guss und Zertifikat auf 1.000 g verteilen. Händler kaufen Kilobarren für ${band('goldBarLarge')} des Börsenwerts an, heute also für <span data-price="goldw970">–</span> bis <span data-price="goldw995">–</span>.</p>`
+      },
+      {
+        h: 'Goldpreis pro Kilo nach Feingehalt',
+        html: `<div class="table-wrap"><table><thead><tr><th>1 kg mit Stempel</th><th class="num">Feingold</th><th class="num">Materialwert heute</th></tr></thead><tbody>
+<tr><td>999,9 (Barren)</td><td class="num">1.000 g</td><td class="num"><span data-price="goldw1000">–</span></td></tr>
+<tr><td>916 (22 Karat)</td><td class="num">916 g</td><td class="num"><span data-price="goldq916000">–</span></td></tr>
+<tr><td>750 (18 Karat)</td><td class="num">750 g</td><td class="num"><span data-price="goldq750000">–</span></td></tr>
+<tr><td>585 (14 Karat)</td><td class="num">585 g</td><td class="num"><span data-price="goldq585000">–</span></td></tr>
+<tr><td>333 (8 Karat)</td><td class="num">333 g</td><td class="num"><span data-price="goldq333000">–</span></td></tr>
+</tbody></table></div>
+<p>Ein Kilo Altgold aus gemischtem Schmuck ist also weit weniger wert als ein Kilobarren. Mehrere Stücke mit verschiedenen Stempeln rechnet der <a href="/altgold-verkaufen/">Altgold-Rechner</a> zusammen.</p>`
+      },
+      {
+        h: 'Wie groß ist ein Kilo Gold?',
+        html: `<p>Gold hat eine <a href="/gold-dichte/">Dichte</a> von 19,32 g/cm³. Ein Kilogramm füllt deshalb nur rund 52 cm³, weniger als ein Smartphone. Gegossene Kilobarren sind je nach Hersteller etwa 11 bis 12 cm lang, gut 5 cm breit und knapp 1 cm hoch.</p>`
+      },
+      {
+        h: 'Kilobarren kaufen oder verkaufen',
+        html: `<p>Barren aus Feingold sind in Deutschland als Anlagegold von der Umsatzsteuer befreit (§ 25c UStG). Wer einen Barren länger als ein Jahr hält, verkauft ihn privat steuerfrei (§ 23 EStG).</p>
+<p>Barren bekannter Scheideanstalten wie Heraeus, Umicore, Valcambi oder C. Hafner kaufen Händler ohne Analyse zurück, wenn Barren und Zertifikat unbeschädigt sind. Wer später nur einen Teil verkaufen möchte, ist mit zehn <a href="/goldpreis-100-gramm/">100-g-Barren</a> beweglicher, zahlt beim Kauf aber mehr Aufgeld. Alle Barrengrößen von 1 g bis 1 kg bewertet der <a href="/goldbarren-wert/">Goldbarren-Rechner</a>.</p>`
+      }
+    ],
+    faq: [
+      ['Was kostet 1 kg Gold?', 'So viel wie der Goldpreis je Gramm mal 1.000. Bei 110 € je Gramm sind es 110.000 €.'],
+      ['Wie viele Unzen sind 1 kg Gold?', '32,15 Feinunzen. Eine Feinunze wiegt 31,1035 g.'],
+      ['Wie groß ist ein Kilo Gold?', 'Rund 52 cm³. Gold ist mit 19,32 g/cm³ fast zweieinhalbmal so dicht wie Eisen.'],
+      ['Fällt auf einen Kilobarren Mehrwertsteuer an?', 'Nein. Goldbarren mit mindestens 995 Tausendstel Feingehalt gelten als Anlagegold und sind nach § 25c UStG von der Umsatzsteuer befreit.']
+    ]
+  },
+  {
+    slug: 'goldpreis-100-gramm',
+    nav: 'Goldpreis 100 Gramm',
+    inNav: false,
+    tile: '100-g-Barren in Euro',
+    keywords: 'goldpreis 100 gramm 27.100 (KD 0) · goldpreis 100g 27.100 · 100 gramm gold preis 27.100 · goldpreis aktuell 100g 18.100 (KD 9) · 100 g gold 8.100 · goldpreis heute 100g 4.400 · was kosten heute 100 g gold 260 (DataForSEO 12/2026)',
+    title: 'Goldpreis 100 Gramm heute: Was kosten 100 g Gold?',
+    description: 'Aktueller Goldpreis für 100 Gramm in Euro: Börsenwert, Aufgeld beim Kauf eines 100-g-Barrens und was Händler beim Ankauf zahlen.',
+    h1: 'Goldpreis 100 Gramm: Was kostet ein 100-g-Goldbarren?',
+    intro: '100 Gramm Feingold sind heute {goldw100} wert. Ein 100-g-Barren entspricht 3,22 Feinunzen und wird von allen großen Scheideanstalten geprägt oder gegossen.',
+    calc: { type: 'bars', preset: 'bar-100', count: 1 },
+    sections: [
+      {
+        h: 'Was kosten 100 g Gold heute?',
+        html: `<p>Der Börsenwert von 100 g Feingold liegt heute bei <strong data-price="goldw100">–</strong>, also beim <a href="/goldpreis-pro-gramm/">Goldpreis pro Gramm</a> mal 100.</p>
+<p>Ein 100-g-Barren kostet beim Händler etwas mehr, weil Herstellung, Zertifikat und Marge hinzukommen. Beim Rückverkauf zahlen Händler für Barren ab 100 g ${band('goldBarLarge')} des Börsenwerts, heute <span data-price="goldq97000">–</span> bis <span data-price="goldq99500">–</span>.</p>`
+      },
+      {
+        h: 'Aufgeld und Ankauf je Barrengröße',
+        html: `<p>Je größer der Barren, desto weniger kostet die Herstellung je Gramm. Das zeigt sich vor allem beim Rückkauf:</p>
+<div class="table-wrap"><table><thead><tr><th>Barren</th><th class="num">Börsenwert heute</th><th class="num">Ankauf (Anteil)</th></tr></thead><tbody>
+<tr><td>10 g</td><td class="num"><span data-price="goldw10">–</span></td><td class="num">90–97 %</td></tr>
+<tr><td>1 Unze (31,1&nbsp;g)</td><td class="num"><span data-price="goldozv">–</span></td><td class="num">94–98 %</td></tr>
+<tr><td>100 g</td><td class="num"><span data-price="goldw100">–</span></td><td class="num">97–99,5 %</td></tr>
+<tr><td>1 kg</td><td class="num"><span data-price="goldw1000">–</span></td><td class="num">97–99,5 %</td></tr>
+</tbody></table></div>
+<p>Die Anteile sind unsere Richtwerte aus veröffentlichten Ankaufslisten (<a href="/so-rechnen-wir/">So rechnen wir</a>). Zehn 10-g-Barren kosten beim Kauf spürbar mehr als ein 100-g-Barren, lassen sich aber einzeln verkaufen. Den Preis für einen ganzen Kilobarren zeigt die Seite <a href="/goldpreis-pro-kilo/">Goldpreis pro Kilo</a>.</p>`
+      },
+      {
+        h: 'Größe, Hersteller und Ausführung',
+        html: `<p>100 g Gold füllen 5,2 cm³, weniger als eine Streichholzschachtel. Es gibt zwei Ausführungen: Geprägte Barren sind flach, glänzend und stecken in einer versiegelten Karte mit Seriennummer. Gegossene Barren sind dicker und haben eine raue Oberfläche. Beide enthalten 100 g Feingold mit 999,9 Tausendstel.</p>
+<p>Händler nehmen Barren bekannter Scheideanstalten wie Heraeus, Umicore, Valcambi oder C. Hafner ohne Prüfung zurück. Bei unbekannten Prägungen kann eine Analyse nötig werden, die der Händler vom Preis abzieht.</p>`
+      },
+      {
+        h: '100-g-Barren verkaufen',
+        html: `<p>Lassen Sie die Karte geschlossen und legen Sie das Zertifikat bei. Ab 2.000 € Barzahlung muss der Händler Ihren Ausweis prüfen (Geldwäschegesetz). Bei Überweisung ist das keine Pflicht, viele Händler fragen trotzdem danach. Nach mehr als einem Jahr Besitz ist der Gewinn privat steuerfrei (§ 23 EStG). Den Ablauf Schritt für Schritt beschreibt <a href="/gold-verkaufen/">Gold verkaufen</a>.</p>`
+      }
+    ],
+    faq: [
+      ['Was kosten 100 g Gold?', 'Der Börsenwert ist der Goldpreis je Gramm mal 100. Bei 110 € je Gramm sind das 11.000 €. Ein 100-g-Barren kostet beim Händler etwas mehr.'],
+      ['Wie viele Unzen sind 100 g Gold?', '3,215 Feinunzen. Eine Feinunze wiegt 31,1035 g.'],
+      ['Ist ein 100-g-Barren günstiger als zehn 10-g-Barren?', 'Ja, beim Kauf. Das Aufgeld je Gramm ist beim großen Barren geringer. Zehn kleine Barren lassen sich dafür einzeln verkaufen.'],
+      ['Was zahlt ein Händler für einen 100-g-Goldbarren?', 'Je nach Händler 97 bis 99,5 % des Börsenwerts. Bei 110 € je Gramm wären das 10.670 bis 10.945 €.']
     ]
   },
   {
@@ -305,7 +394,7 @@ module.exports = [
       },
       {
         h: 'Woher 333er Gold kommt',
-        html: `<p>333 ist in Deutschland ein zulässiger Feingehalt für Gold. Andere Länder setzen die Grenze höher: In Großbritannien beginnt Gold bei 9 Karat (375), in den USA bei 10 Karat (417). Viel 333er Schmuck stammt deshalb aus Deutschland, ein großer Teil aus der DDR.</p>
+        html: `<p>333 ist in Deutschland ein zulässiger Feingehalt für Gold. Andere Länder setzen die Grenze höher: In Großbritannien beginnt Gold bei 9 Karat (<a href="/375-gold-wert/">375</a>), in den USA bei 10 Karat (417). Viel 333er Schmuck stammt deshalb aus Deutschland, ein großer Teil aus der DDR.</p>
 <p>Zwei Drittel der Legierung sind Silber und Kupfer. Das macht sie hart und günstig, daher wurde sie gern für Gliederketten und Armbänder genommen, die täglich getragen werden. Der hohe Kupferanteil lässt 333er Gold mit den Jahren dunkler werden. Am Goldgehalt ändert die Verfärbung nichts.</p>`
       },
       {
@@ -323,6 +412,40 @@ module.exports = [
       ['Wie viel Karat hat 333er Gold?', '8 Karat: 8 von 24 Teilen sind Gold. In Großbritannien beginnt Schmuckgold erst bei 9 Karat (375), in den USA bei 10 Karat.'],
       ['Was ist ein 333er Goldarmband mit 6 g wert?', 'Es enthält rund 2 g Feingold. Bei 110 € je Gramm Feingold sind das knapp 220 € Materialwert, beim Ankauf etwa 171 bis 204 €.'],
       ['Warum wird 333er Gold dunkel?', 'Zwei Drittel der Legierung sind Silber und Kupfer, und beide reagieren mit Luft und Haut. Die Verfärbung sitzt nur an der Oberfläche und senkt den Goldwert nicht.']
+    ]
+  },
+  {
+    slug: '375-gold-wert',
+    nav: '375er Gold',
+    inNav: false,
+    tile: '9 Karat · 37,5 % Gold',
+    keywords: '375 gold 3.600 · 375 gold wert 1.300 · 375 gold preis 880 · 9 karat gold 880 · 9 karat gold wert 210 (DataForSEO 12/2026)',
+    title: '375 Gold Preis pro Gramm heute: 9 Karat berechnen',
+    description: 'Was ist 375er Gold (9 Karat) wert? Aktueller Preis pro Gramm in Euro, Rechner mit Ankaufs-Richtwert und Punzen auf Schmuck aus England.',
+    h1: '375 Gold: Was ist 9 Karat Gold heute wert?',
+    intro: '375er Gold enthält 37,5 % Feingold und entspricht 9 Karat, 1 Gramm ist heute {goldq375} wert. Der Stempel ist typisch für Schmuck aus Großbritannien und Irland.',
+    calc: { type: 'gold', preset: '375', weight: 10 },
+    example: { fineness: '375', metal: 'gold' },
+    sections: [
+      {
+        h: 'Goldpreis 375 pro Gramm',
+        html: `<p>Ein Gramm 375er Gold hat heute einen Materialwert von <strong data-price="goldq375">–</strong>, gerechnet als <a href="/goldpreis-pro-gramm/">Feingoldpreis pro Gramm</a> mal 0,375. Ankäufer zahlen ${band('goldLow')} davon, also <span data-price="goldq293">–</span> bis <span data-price="goldq349">–</span> je Gramm.</p>
+<p>Gegenüber <a href="/333-gold-wert/">333er Gold</a> enthält jedes Gramm 12,6 % mehr Feingold.</p>`
+      },
+      {
+        h: 'Schmuck aus England: Stempel und Punzen',
+        html: `<p>In Großbritannien ist 9 Karat der niedrigste Feingehalt, der als Gold verkauft werden darf. Britischer Schmuck trägt eine amtliche Punze aus mehreren Zeichen: die Zahl 375 (oft zusätzlich „9ct“ als Herstellerstempel), das Zeichen des Prüfamts und oft einen Buchstaben für das Jahr. Die Prüfämter sind am Zeichen zu erkennen: Anker für Birmingham, Leopardenkopf für London, Rose für Sheffield, Burg für Edinburgh. Bis 1998 stand bei Gold zusätzlich eine Krone.</p>
+<p>Ein Ring mit 4 g 375er Gold enthält 1,5 g Feingold und ist heute <span data-price="goldq1500">–</span> wert.</p>`
+      },
+      {
+        h: '375er Gold verkaufen',
+        html: `<p>In deutschen Ankaufslisten fehlt 375 manchmal. Fragen Sie dann ausdrücklich nach dem Preis für 9 Karat, sonst kann es zum Preis für 333er Gold abgerechnet werden. Mehrere Stücke mit verschiedenen Stempeln rechnet der <a href="/altgold-verkaufen/">Altgold-Rechner</a> zusammen.</p>`
+      }
+    ],
+    faq: [
+      ['Was ist 1 Gramm 375er Gold wert?', 'Bei 110 € je Gramm Feingold sind es 41,25 €, beim Ankauf etwa 32 bis 38 €.'],
+      ['Ist 9 Karat Gold echtes Gold?', 'Ja. 9 Karat ist in Großbritannien der niedrigste Feingehalt, der als Gold verkauft werden darf. 37,5 % der Legierung sind Feingold.'],
+      ['Wie viel Karat hat 375er Gold?', '9 Karat: 9 von 24 Teilen sind Gold, genau 37,5 %.']
     ]
   },
   {
@@ -412,6 +535,41 @@ module.exports = [
     ]
   },
   {
+    slug: '999-gold-wert',
+    nav: '999er Feingold',
+    inNav: false,
+    tile: '24 Karat · 99,9 % Gold',
+    keywords: 'goldpreis 999 8.100 (KD 21) · gold 999 preis 8.100 (KD 29) · 24 karat gold preis 4.400 (KD 15) · feingold preis 4.400 (KD 41) · feingold 1.600 · 24 karat gold wert · 999 gold (DataForSEO 12/2026)',
+    title: '999 Gold Preis heute: 24 Karat Feingold pro Gramm',
+    description: 'Aktueller Preis für 999er Feingold (24 Karat) pro Gramm in Euro. Rechner für Barren, Münzen und Feingoldschmuck mit Ankaufs-Richtwert.',
+    h1: '999 Gold Preis: Was ist 24 Karat Feingold wert?',
+    intro: '999er Gold ist nahezu reines Gold mit 24 Karat, 1 Gramm ist heute {goldq999} wert. Diesen Feingehalt oder mehr haben Barren, die meisten Anlagemünzen und Goldschmuck aus China.',
+    calc: { type: 'gold', preset: '999', weight: 10 },
+    example: { fineness: '999', metal: 'gold' },
+    sections: [
+      {
+        h: 'Goldpreis 999 pro Gramm',
+        html: `<p>Ein Gramm 999er Gold hat heute einen Materialwert von <strong data-price="goldq999">–</strong>. Barren tragen meist den Stempel 999,9, ihr Wert entspricht dem vollen <a href="/goldpreis-pro-gramm/">Goldpreis pro Gramm</a> von <span data-price="goldw1">–</span>.</p>
+<p>Ankäufer zahlen für Feingold einen höheren Anteil als für Schmuckgold: für Barren ab 100 g bis 99,5 % des Börsenwerts, für Feingoldschmuck ${band('goldHigh')}.</p>`
+      },
+      {
+        h: '999 oder 999,9: der Unterschied',
+        html: `<p>999 bedeutet 99,9 % Gold, 999,9 („vier Neunen“) 99,99 %. Barren und Anlagemünzen wie <a href="/maple-leaf-gold-wert/">Maple Leaf</a> und <a href="/philharmoniker-gold-wert/">Wiener Philharmoniker</a> haben 999,9. Für den Wert ist der Abstand winzig: Bei einem Kilobarren macht er knapp 1 g aus.</p>
+<p>Als umsatzsteuerfreies Anlagegold gelten in Deutschland Barren ab 995 Tausendstel (§ 25c UStG). Schmuck aus Feingold gehört nicht dazu, auf ihn fällt beim Kauf Umsatzsteuer an.</p>`
+      },
+      {
+        h: 'Schmuck aus 24 Karat Gold',
+        html: `<p>Reines Gold ist so weich, dass es sich mit dem Fingernagel ritzen lässt. In Deutschland ist Schmuck aus 999er Gold deshalb selten. In China und Hongkong ist er dagegen verbreitet, in Thailand hat Schmuckgold traditionell 96,5 %. Wer solchen Schmuck verkauft, sollte wissen: Stempel werden in Deutschland nicht amtlich geprüft, der Ankäufer misst den Gehalt deshalb selbst nach.</p>
+<p>Andere hohe Feingehalte: <a href="/22-karat-gold-preis/">22 Karat (916)</a> für Krügerrand und indischen Schmuck, <a href="/21-karat-gold-preis/">21 Karat (875)</a> für Schmuck aus dem Nahen Osten.</p>`
+      }
+    ],
+    faq: [
+      ['Was kostet 1 Gramm 999er Gold?', 'Bei 110 € je Gramm Feingold sind es 109,89 € Materialwert. Barren mit 999,9 werden mit dem vollen Grammpreis bewertet.'],
+      ['Ist 24 Karat Gold reines Gold?', 'Fast. 24 Karat stehen für mindestens 99,9 % Gold. Barren erreichen 99,99 %, mehr ist im Handel nicht üblich.'],
+      ['Was ist der Unterschied zwischen Feingold und Gold?', 'Feingold hat mindestens 99,9 % Reinheit. Schmuckgold ist eine Legierung, 585er Gold enthält zum Beispiel 58,5 % Feingold.']
+    ]
+  },
+  {
     slug: '21-karat-gold-preis',
     nav: '21 Karat Gold',
     inNav: false,
@@ -495,7 +653,7 @@ module.exports = [
     inNav: false,
     tile: '1 g bis 1 kg',
     keywords: 'goldbarren 22.200 · goldbarren kaufen 40.500 (KD 16) · goldbarren preis 6.600 · gold barren 4.400 · goldbarren 100g · goldbarren 1 kg · goldbarren 1g',
-    title: 'Goldbarren Wert heute: 1 g bis 1 kg, was ist 1 kg Gold wert?',
+    title: 'Goldbarren Wert heute: Preise von 1 g bis 1 kg',
     description: 'Was ist ein Goldbarren wert? Aktueller Goldwert für Barren von 1 g bis 1 kg, was Händler beim Ankauf zahlen und worauf Sie beim Goldbarren kaufen achten.',
     h1: 'Goldbarren Wert: Was ist mein Goldbarren heute wert?',
     intro: 'Ein 100-g-Barren aus Feingold (999,9) enthält 100 g Gold, ein Kilobarren entspricht 32,15 Feinunzen. Der Rechner nennt den Goldwert und was Händler beim Ankauf zahlen, bei kleinen Barren etwas weniger als bei großen.',
@@ -503,13 +661,13 @@ module.exports = [
     sections: [
       {
         h: 'Goldbarren-Preise nach Gewicht',
-        html: `<p>1 kg Gold (Feingold 999,9) ist heute rund <span data-price="goldw1000">–</span> wert, ein 100-g-Barren rund <span data-price="goldw100">–</span> (reiner Goldwert ohne Händleraufschlag).</p>
+        html: `<p>1 kg Gold (Feingold 999,9) ist heute rund <span data-price="goldw1000">–</span> wert, ein 100-g-Barren rund <span data-price="goldw100">–</span> (reiner Goldwert ohne Händleraufschlag). Mehr zu den beiden gefragtesten Größen: <a href="/goldpreis-100-gramm/">Goldpreis 100 Gramm</a> und <a href="/goldpreis-pro-kilo/">Goldpreis pro Kilo</a>.</p>
 <div class="table-wrap"><table><thead><tr><th>Barren (999,9 Feingold)</th><th class="num">Goldwert heute</th></tr></thead><tbody>
 <tr><td>1 g</td><td class="num"><span data-price="goldq1000">–</span></td></tr>
 <tr><td>5 g</td><td class="num"><span data-price="goldq5000">–</span></td></tr>
 <tr><td>10 g</td><td class="num"><span data-price="goldq10000">–</span></td></tr>
 <tr><td>20 g</td><td class="num"><span data-price="goldq20000">–</span></td></tr>
-<tr><td>1 Unze (31,1 g)</td><td class="num"><span data-price="goldozv">–</span></td></tr>
+<tr><td>1 Unze (31,1&nbsp;g)</td><td class="num"><span data-price="goldozv">–</span></td></tr>
 <tr><td>50 g</td><td class="num"><span data-price="goldq50000">–</span></td></tr>
 <tr><td>100 g</td><td class="num"><span data-price="goldq100000">–</span></td></tr>
 <tr><td>250 g</td><td class="num"><span data-price="goldq250000">–</span></td></tr>
@@ -543,7 +701,7 @@ module.exports = [
     slug: 'goldmuenzen-wert',
     nav: 'Goldmünzen',
     tile: 'Krügerrand, 20 Mark, Vreneli …',
-    keywords: 'goldmünzen wert 1.300 (KD 12) · goldmünzen 12.100 (KD 20) · wert von goldmünzen 4.100 (Thema) · münzen aus gold 260',
+    keywords: '(goldmünzen verkaufen/ankauf → /muenzen-verkaufen/) · goldmünzen wert 1.300 (KD 12) · goldmünzen 12.100 (KD 20) · wert von goldmünzen 4.100 (Thema) · münzen aus gold 260',
     title: 'Goldmünzen Wert berechnen: Anlagemünzen und alte Münzen',
     description: 'Was ist Ihre Goldmünze wert? Münze und Anzahl wählen und den Goldwert sehen, für Maple Leaf, Philharmoniker, Vreneli, 20 Mark, Dukaten und mehr.',
     h1: 'Goldmünzen Wert: Was ist meine Goldmünze heute wert?',
@@ -553,7 +711,7 @@ module.exports = [
     sections: [
       {
         h: 'Anlagemünzen und historische Münzen',
-        html: `<p><strong>Anlagemünzen</strong> wie <a href="/kruegerrand-wert/">Krügerrand</a>, Maple Leaf oder Wiener Philharmoniker enthalten eine feste Menge Feingold, meist eine Unze (31,1 g). Händler kaufen sie nah am Goldwert an.</p>
+        html: `<p><strong>Anlagemünzen</strong> wie <a href="/kruegerrand-wert/">Krügerrand</a>, Maple Leaf oder Wiener Philharmoniker enthalten eine feste Menge Feingold, meist eine Unze (31,1 g). Händler kaufen sie nah am Goldwert an, die Spannen je Münzart stehen unter <a href="/muenzen-verkaufen/">Münzen verkaufen</a>.</p>
 <p><strong>Historische Münzen</strong> wie 20 Mark aus dem Kaiserreich, Vreneli oder Dukaten haben ebenfalls einen festen Goldgehalt. Bei seltenen Jahrgängen oder sehr gutem Zustand kann der Sammlerwert aber deutlich über dem Goldwert liegen. Lassen Sie solche Münzen vor dem Verkauf von einem Münzhändler einschätzen. Was Händler beim Ankauf üblicherweise abziehen, erklärt der <a href="/goldankauf-rechner/">Goldankauf-Rechner</a>.</p>`
       },
       {
@@ -564,8 +722,57 @@ module.exports = [
     faq: [
       ['Wie viel Gold ist in einem Krügerrand?', 'Ein Krügerrand zu einer Unze enthält 31,1 g Feingold. Alle Größen und Daten finden Sie auf der Seite Krügerrand Wert.'],
       ['Welche Goldmünzen werden am besten angekauft?', 'Bekannte Anlagemünzen wie Krügerrand, Maple Leaf oder Wiener Philharmoniker werden am nächsten am Goldpreis angekauft. Historische Münzen wie 20 Mark oder Vreneli liegen meist etwas darunter, sofern sie keinen Sammlerwert haben.'],
-      ['Warum zahlen Händler bei Münzen mehr als bei Altgold?', 'Händler verkaufen Anlagemünzen unverändert weiter und sparen sich das Einschmelzen. Der Abschlag fällt kleiner aus.'],
+      ['Warum zahlen Händler bei Münzen mehr als bei Altgold?', 'Händler verkaufen Anlagemünzen unverändert weiter und sparen sich das Einschmelzen. Der Abschlag fällt kleiner aus. Wie der Verkauf abläuft, steht unter Münzen verkaufen.'],
       ['Sind Goldmünzen mehrwertsteuerfrei?', 'Anlagegold ist nach § 25c UStG umsatzsteuerfrei. Als Anlagegold gelten Goldmünzen mit mindestens 900/1000 Feingehalt, die nach 1800 geprägt wurden, in ihrem Ursprungsland gesetzliches Zahlungsmittel sind oder waren und üblicherweise nicht über 180 % ihres Goldwerts gehandelt werden. Krügerrand, Maple Leaf und Wiener Philharmoniker erfüllen das. Beim Verkauf durch Privatpersonen fällt keine Umsatzsteuer an.']
+    ]
+  },
+  {
+    slug: 'muenzen-verkaufen',
+    nav: 'Münzen verkaufen',
+    inNav: false,
+    tile: 'Gold- und Silbermünzen',
+    keywords: 'münzen verkaufen 6.600 (CPC 3,24 $) · goldmünzen verkaufen 6.600 (KD 6) · münzen ankauf 1.600 · goldmünzen ankauf 1.600 · münzankauf 880 (KD 26) (DataForSEO 12/2026; silbermünzen verkaufen bleibt bei /silbermuenzen-wert/)',
+    title: 'Münzen verkaufen: Gold- und Silbermünzen bewerten',
+    description: 'Gold- und Silbermünzen verkaufen: was Händler beim Münzankauf zahlen, wann der Sammlerwert über dem Metallwert liegt und was steuerlich gilt.',
+    h1: 'Münzen verkaufen: Was bringen Gold- und Silbermünzen?',
+    intro: 'Für eine Goldmünze zu 1 Unze zahlen Händler heute bis zu {goldq30793}. Bei alten Münzen kann ein seltener Jahrgang mehr bringen als das Metall.',
+    calc: { type: 'coins', preset: '20mark' },
+    sections: [
+      {
+        h: 'Was zahlen Händler beim Münzankauf?',
+        html: `<div class="table-wrap"><table><thead><tr><th>Münzart</th><th>Beispiele</th><th class="num">Ankauf (Anteil am Metallwert)</th></tr></thead><tbody>
+<tr><td>Goldmünzen 1 Unze</td><td><a href="/kruegerrand-wert/">Krügerrand</a>, <a href="/maple-leaf-gold-wert/">Maple Leaf</a>, <a href="/philharmoniker-gold-wert/">Philharmoniker</a></td><td class="num">95–99 %</td></tr>
+<tr><td>Teilstücke bis 1/2 Unze</td><td>1/10 Krügerrand, <a href="/100-euro-goldmuenze-wert/">100 Euro Gold</a></td><td class="num">92–98 %</td></tr>
+<tr><td>Historische Goldmünzen</td><td><a href="/20-mark-gold-wert/">20 Mark</a>, <a href="/vreneli-wert/">Vreneli</a>, <a href="/sovereign-gold-wert/">Sovereign</a></td><td class="num">92–97 %</td></tr>
+<tr><td>Silber-Anlagemünzen</td><td><a href="/maple-leaf-silber-wert/">Maple Leaf Silber</a>, <a href="/philharmoniker-silber-wert/">Philharmoniker Silber</a></td><td class="num">88–97 %</td></tr>
+<tr><td>Silberne Gedenk- und Umlaufmünzen</td><td><a href="/5-dm-muenzen-wert/">5 DM</a>, <a href="/10-euro-silbermuenzen-wert/">10 Euro</a></td><td class="num">65–85 %</td></tr>
+</tbody></table></div>
+<p>Die Anteile sind unsere Richtwerte aus veröffentlichten Ankaufslisten (<a href="/so-rechnen-wir/">So rechnen wir</a>). Den Metallwert Ihrer Münze berechnet der Rechner oben, für Silber der <a href="/silbermuenzen-wert/">Silbermünzen-Rechner</a>.</p>`
+      },
+      {
+        h: 'Metallwert oder Sammlerwert?',
+        html: `<p>Anlagemünzen wie Krügerrand oder Maple Leaf werden in Millionenauflage geprägt. Für sie zählt nur das Gold oder Silber, das Prägejahr ändert den Preis nicht. Bei historischen Münzen ist das anders: Jahrgang, Münzzeichen und Erhaltung können den Preis weit über den Goldwert heben. Fachhändler unterscheiden dafür Erhaltungsgrade wie „sehr schön“ (ss), „vorzüglich“ (vz) und „Stempelglanz“ (st).</p>
+<p>Silberne Gedenkmünzen der Bundesrepublik wie 5 DM, 10 DM oder 10 Euro sind dagegen fast immer nur ihren Silberwert wert, auch in Originalverpackung. Ausnahmen sind einzelne frühe 5-DM-Jahrgänge.</p>`
+      },
+      {
+        h: 'Münzen verkaufen: so gehen Sie vor',
+        html: `<ol>
+<li><strong>Sortieren:</strong> Gold und Silber trennen, dann Anlagemünzen von alten Münzen.</li>
+<li><strong>Metallwert ausrechnen:</strong> mit dem Rechner oben oder auf den Seiten der einzelnen Münzen.</li>
+<li><strong>Richtigen Käufer wählen:</strong> Anlagemünzen kauft jeder Edelmetallhändler nach seiner tagesaktuellen Ankaufsliste. Alte und seltene Stücke schätzt ein Münzhändler oder ein Auktionshaus, das Sammlerwerte kennt.</li>
+<li><strong>Nicht putzen:</strong> Reinigen hinterlässt feine Kratzer und senkt den Sammlerwert.</li>
+<li><strong>Ausweis mitnehmen:</strong> Ab 2.000 € Barzahlung muss der Händler Sie nach dem Geldwäschegesetz identifizieren.</li>
+</ol>`
+      },
+      {
+        h: 'Steuern beim Münzverkauf',
+        html: `<p>Privatpersonen zahlen beim Verkauf keine Umsatzsteuer. Gewinne aus Gold- und Silbermünzen sind nach einem Jahr Haltedauer steuerfrei (§ 23 EStG). Bei kürzerer Haltedauer ist der Gewinn steuerpflichtig, sobald alle privaten Veräußerungsgewinne eines Jahres 1.000 € erreichen. Bei geerbten Münzen zählt die Besitzzeit des Erblassers mit. Was gilt, wenn Belege fehlen, erklärt <a href="/gold-geerbt-ohne-nachweis/">Gold geerbt ohne Nachweis</a>.</p>`
+      }
+    ],
+    faq: [
+      ['Wo verkaufe ich Münzen am besten?', 'Anlagemünzen bei einem Edelmetallhändler mit veröffentlichter Ankaufsliste. Seltene oder alte Münzen bei einem Münzhändler oder Auktionshaus, das den Sammlerwert einschätzen kann.'],
+      ['Soll ich Münzen vor dem Verkauf reinigen?', 'Nein. Putzen hinterlässt feine Kratzer und senkt den Sammlerwert. Den Metallwert erhöht es nicht.'],
+      ['Muss ich beim Verkauf von Goldmünzen Steuern zahlen?', 'Nicht, wenn Sie die Münzen länger als ein Jahr besessen haben (§ 23 EStG). Bei kürzerer Haltedauer ist der Gewinn steuerpflichtig, wenn alle privaten Veräußerungsgewinne des Jahres zusammen 1.000 € oder mehr betragen.'],
     ]
   },
   {
@@ -1185,9 +1392,9 @@ module.exports = [
     nav: 'Silberpreis',
     inNav: false,
     tile: 'Aktueller Silberpreis je Gramm',
-    keywords: 'silberpreis pro gramm 5.400 (KD 30) · silberpreis rechner 2.900 (KD 11) · 1 kg silber preis 6.600 (KD 15) · silberpreis pro kilo 320 · silber preis pro kg 2.900 (KD 47)',
+    keywords: 'silberpreis pro gramm 5.400 (KD 30) · silberpreis rechner 2.900 (KD 11) (Kilo-Begriffe → /silberpreis-pro-kilo/)',
     title: 'Silberpreis pro Gramm heute: Silberpreis-Rechner',
-    description: 'Aktueller Silberpreis pro Gramm und pro Kilo in Euro, für 800er, 835er, 925er und 999er Silber. Mit Silberpreis-Rechner und Ankaufs-Richtwert.',
+    description: 'Aktueller Silberpreis pro Gramm in Euro, für 800er, 835er, 925er und 999er Silber. Mit Silberpreis-Rechner und Ankaufs-Richtwert.',
     h1: 'Silberpreis pro Gramm: aktueller Silberpreis für jeden Feingehalt',
     intro: 'Der Börsenpreis gilt für reines Feinsilber (999). Ein Gramm 925er Silber ist 92,5 % davon wert, ein Gramm 800er Silber 80 %. Tabelle und Rechner nennen den Preis je Gramm für jeden Feingehalt.',
     calc: { type: 'silver', preset: '925', weight: 1000 },
@@ -1199,8 +1406,8 @@ module.exports = [
 <p>Für Silberschmuck und Besteck zählt nur der enthaltene Silberanteil: Bei <a href="/925-silber-wert/">925er Sterlingsilber</a> sind es 92,5 %, bei <a href="/silberbesteck-wert/">800er Besteck</a> 80 %.</p>`
       },
       {
-        h: '1 kg Silber Preis: Silberpreis pro Kilo',
-        html: `<p>Ein Kilogramm Feinsilber ist aktuell als Material <strong data-price="silverkg">–</strong> wert. Für ein Kilo 925er Silber sind es 92,5 % davon, für ein Kilo 800er Besteck 80 %. Was Ankäufer für einen 1-kg-Silberbarren zahlen, zeigt der Rechner unter <a href="/silber-verkaufen/">Silber verkaufen</a>.</p>`
+        h: 'Vom Gramm zum Kilo',
+        html: `<p>Ein Kilogramm Feinsilber ist aktuell als Material <strong data-price="silverkg">–</strong> wert. Für ein Kilo 925er Silber sind es 92,5 % davon, für ein Kilo 800er Besteck 80 %. Mehr zum Kilopreis mit Feingehalt-Tabelle und Barrenmaßen steht unter <a href="/silberpreis-pro-kilo/">Silberpreis pro Kilo</a>.</p>`
       },
       {
         h: 'Warum Händler beim Verkauf mehr verlangen',
@@ -1210,8 +1417,50 @@ module.exports = [
     faq: [
       ['Wie hoch ist der Silberpreis pro Gramm?', 'Der Silberpreis pro Gramm Feinsilber ergibt sich aus dem Börsenkurs je Unze geteilt durch 31,1035. Eine Unze zu 39,81 € (Beispiel) ergibt 1,28 € je Gramm Feinsilber.'],
       ['Wie viel ist 1 Gramm Silber heute wert?', 'Ein Gramm Feinsilber ist so viel wert wie der aktuelle Silberpreis pro Gramm. Bei 1,28 € (Beispiel) kostet ein Gramm Sterlingsilber (Faktor 0,925) 1,18 € und ein Gramm 800er Silber (Faktor 0,8) 1,02 €.'],
-      ['Wie viel ist 1 kg Silber wert?', 'Ein Kilogramm Feinsilber entspricht 1.000 Gramm zum aktuellen Silberpreis. Bei 1,28 € je Gramm (Beispiel) sind das 1.280 €.'],
       ['Warum schwankt der Silberpreis stärker als der Goldpreis?', 'Silber wird zu einem großen Teil in der Industrie verbraucht und der Markt ist kleiner als der Goldmarkt. Der Preis reagiert oft stärker auf Konjunktur und Nachfrage. Wie sich das Verhältnis beider Preise entwickelt, zeigt die <a href="/gold-silber-ratio/">Gold-Silber-Ratio</a>.']
+    ]
+  },
+  {
+    slug: 'silberpreis-pro-kilo',
+    nav: 'Silberpreis pro Kilo',
+    inNav: false,
+    tile: '1 kg Silber in Euro',
+    keywords: 'silber 1 kg preis 14.800 (KD 4) · preis kg silber 14.800 (KD 22) · silber kg preis 12.100 (KD 22) · silberpreis kg 12.100 (KD 18) · 1 kg silber 5.400 · 1 kilo silber preis 2.900 · silberpreis pro kilo 320 (DataForSEO 12/2026)',
+    title: 'Silberpreis pro Kilo heute: Was kostet 1 kg Silber?',
+    description: 'Was kostet 1 kg Silber heute? Silberpreis pro Kilo in Euro, stündlich aktualisiert, für Feinsilber, 925er und 800er Silber, mit Ankaufs-Richtwert.',
+    h1: 'Silberpreis pro Kilo: Was kostet 1 kg Silber heute?',
+    intro: '1 Kilogramm Feinsilber ist heute {silverw1000} an der Börse wert. Für ein Kilo Besteck mit Stempel 800 zählt davon nur der Silberanteil von 80 %.',
+    calc: { type: 'silvercoins', preset: 'bar-1kg', count: 1 },
+    sections: [
+      {
+        h: 'Was kostet 1 kg Silber?',
+        html: `<p>Ein Kilogramm Feinsilber hat heute einen Börsenwert von <strong data-price="silverw1000">–</strong>, das sind 32,15 Feinunzen zu je <span data-price="silverozv">–</span>.</p>
+<p>Ein Kilobarren kostet beim Händler deutlich mehr: Auf Silberbarren fallen in Deutschland 19 % Umsatzsteuer an, dazu kommt das Aufgeld. Beim Verkauf erhalten Privatpersonen keine Umsatzsteuer zurück, Händler zahlen für Barren ${band('silverBar')} des Börsenwerts, heute <span data-price="silverw880">–</span> bis <span data-price="silverw970">–</span>.</p>`
+      },
+      {
+        h: 'Silberpreis pro Kilo nach Feingehalt',
+        html: `<div class="table-wrap"><table><thead><tr><th>1 kg mit Stempel</th><th class="num">Feinsilber</th><th class="num">Materialwert heute</th></tr></thead><tbody>
+<tr><td>999 (Barren, Münzen)</td><td class="num">999 g</td><td class="num"><span data-price="silverq999000">–</span></td></tr>
+<tr><td>925 (Sterlingsilber)</td><td class="num">925 g</td><td class="num"><span data-price="silverq925000">–</span></td></tr>
+<tr><td>900 (Münzsilber)</td><td class="num">900 g</td><td class="num"><span data-price="silverq900000">–</span></td></tr>
+<tr><td>835</td><td class="num">835 g</td><td class="num"><span data-price="silverq835000">–</span></td></tr>
+<tr><td>800 (altes Besteck)</td><td class="num">800 g</td><td class="num"><span data-price="silverq800000">–</span></td></tr>
+</tbody></table></div>
+<p>Für Altsilber zahlen Ankäufer nur einen Teil davon, weil es geschmolzen und getrennt werden muss. Besteck rechnet der <a href="/silberbesteck-wert/">Silberbesteck-Rechner</a> mit Abzug für Messerklingen, den Preis je Gramm zeigt <a href="/silberpreis-pro-gramm/">Silberpreis pro Gramm</a>.</p>`
+      },
+      {
+        h: 'Wie groß ist ein Kilo Silber?',
+        html: `<p>Silber hat eine Dichte von 10,49 g/cm³, ein Kilo füllt also rund 95 cm³. Das ist fast doppelt so viel Platz wie ein Kilo Gold. Gegossene Kilobarren sind etwa 12 cm lang, 6 cm breit und gut 1 cm hoch, die Maße schwanken je nach Hersteller.</p>`
+      },
+      {
+        h: 'Kilobarren, Münzen oder Altsilber verkaufen',
+        html: `<p>Kilobarren bekannter Hersteller kaufen Edelmetallhändler nach ihrer tagesaktuellen Ankaufsliste zurück, Altsilber auch Scheideanstalten. Wer Silber kauft, kann es im Zollfreilager des Händlers lagern lassen: Dort fällt keine Umsatzsteuer an, solange das Metall nicht ausgeliefert wird. Barren in anderen Größen bewertet der <a href="/silberbarren-wert/">Silberbarren-Rechner</a>, den Verkauf beschreibt <a href="/silber-verkaufen/">Silber verkaufen</a>.</p>`
+      }
+    ],
+    faq: [
+      ['Was kostet 1 kg Silber?', 'Der Börsenwert ist der Silberpreis je Gramm mal 1.000. Bei 1,28 € je Gramm sind das 1.280 €. Ein Kilobarren kostet beim Händler wegen 19 % Umsatzsteuer und Aufgeld deutlich mehr.'],
+      ['Wie groß ist 1 kg Silber?', 'Rund 95 cm³. Silber ist mit 10,49 g/cm³ nur gut halb so dicht wie Gold, ein Kilo Silber braucht deshalb fast doppelt so viel Platz wie ein Kilo Gold.'],
+      ['Was ist ein Kilo 925er Silber wert?', 'Ein Kilo Sterlingsilber enthält 925 g Feinsilber. Bei 1,28 € je Gramm sind das 1.184 € Materialwert.']
     ]
   },
   {
@@ -1286,7 +1535,7 @@ module.exports = [
       {
         h: 'Silberbarren-Preise nach Gewicht',
         html: `<div class="table-wrap"><table><thead><tr><th>Barren (999 Feinsilber)</th><th class="num">Silberwert heute</th></tr></thead><tbody>
-<tr><td>1 Unze (31,1 g)</td><td class="num"><span data-price="silverq31072">–</span></td></tr>
+<tr><td>1 Unze (31,1&nbsp;g)</td><td class="num"><span data-price="silverq31072">–</span></td></tr>
 <tr><td>50 g</td><td class="num"><span data-price="silverq49950">–</span></td></tr>
 <tr><td>100 g</td><td class="num"><span data-price="silverq99900">–</span></td></tr>
 <tr><td>250 g</td><td class="num"><span data-price="silverq249750">–</span></td></tr>
@@ -1341,7 +1590,7 @@ module.exports = [
 <tr><td>Sterlingsilber 925 (Schmuck, Besteck)</td><td class="num">55–80 %</td><td class="num"><span data-price="silverq509">–</span> bis <span data-price="silverq740">–</span></td></tr>
 <tr><td>800er Besteck</td><td class="num">55–80 %</td><td class="num"><span data-price="silverq440">–</span> bis <span data-price="silverq640">–</span></td></tr>
 </tbody></table></div>
-<p>Die Anteile sind unsere Richtwerte aus veröffentlichten Ankaufslisten (<a href="/so-rechnen-wir/">So rechnen wir</a>). Viele Silberankäufer nennen ihre Preise je Kilo Feinsilber. Rechnen Sie das Angebot mit dem Feingehalt Ihres Silbers um, bevor Sie vergleichen.</p>`
+<p>Die Anteile sind unsere Richtwerte aus veröffentlichten Ankaufslisten (<a href="/so-rechnen-wir/">So rechnen wir</a>). Viele Silberankäufer nennen ihre Preise je Kilo Feinsilber. Rechnen Sie das Angebot mit dem Feingehalt Ihres Silbers um, bevor Sie vergleichen. Den Börsenwert je Kilo zeigt <a href="/silberpreis-pro-kilo/">Silberpreis pro Kilo</a>.</p>`
       },
       {
         h: 'So kalkuliert der Silberankauf',

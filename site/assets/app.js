@@ -272,7 +272,7 @@
     var summary = type === 'mix' ? r.pieces + (r.pieces === 1 ? ' Stück' : ' Stücke') + ' Altgold, zusammen ' + grams(r.items.reduce(function (a, it) { return a + it.weight; }, 0)) : inputSummary(form);
     summary = summary.replace(/(\d+) (Karat|Unzen?|oz)\b/g, '$1 $2'); // keep number and unit on one line
     var html = '<div class="label">Unverbindlicher Ankaufs-Richtwert für ' + summary.replace(/</g, '&lt;') + '</div>' +
-      '<div class="big">' + range + '</div>';
+      '<div class="big' + (range.length > 22 ? ' long' : '') + '">' + range + '</div>'; // six-digit ranges (1 kg) need a smaller size on phones
     if (type === 'dental') {
       html += '<div class="row"><span>Geschätzter Feingoldanteil</span><span>' + grams(r.fineGramsMin) + ' – ' + grams(r.fineGramsMax) + '</span></div>' +
         '<div class="row"><span>Materialwert (100 %)</span><span>' + eur(r.meltValueMin) + ' – ' + eur(r.meltValueMax) + '</span></div>';

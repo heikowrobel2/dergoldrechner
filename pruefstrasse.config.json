@@ -44,7 +44,13 @@
     "sovereign-gold-wert": "sovereign-gold-wert/",
     "vreneli-wert": "vreneli-wert/",
     "widget": "widget/",
-    "zahngold-wert": "zahngold-wert/"
+    "zahngold-wert": "zahngold-wert/",
+    "goldpreis-pro-kilo": "goldpreis-pro-kilo/",
+    "goldpreis-100-gramm": "goldpreis-100-gramm/",
+    "silberpreis-pro-kilo": "silberpreis-pro-kilo/",
+    "999-gold-wert": "999-gold-wert/",
+    "375-gold-wert": "375-gold-wert/",
+    "muenzen-verkaufen": "muenzen-verkaufen/"
   },
   "entwuerfe": {
     "goldrechner": ""

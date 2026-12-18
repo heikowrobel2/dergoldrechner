@@ -221,15 +221,15 @@ const BAND_FOCUS = {
 };
 function bandImage(p) {
   if (BAND_FOCUS[p.slug]) return BAND_FOCUS[p.slug];
-  if (p.slug === 'goldmuenzen-wert') return ['muenzen-alt', '60% 50%', 1, '50% 50%', true];
+  if (p.slug === 'goldmuenzen-wert' || p.slug === 'muenzen-verkaufen') return ['muenzen-alt', '60% 50%', 1, '50% 50%', true];
   if (p.slug === 'silbermuenzen-wert') return ['silbermuenzen', '50% 50%', 1, '50% 50%', 'strong']; // silver bullion heap (Pexels 8442431)
-  if (p.slug === 'silberbarren-wert') return ['silberbarren', '50% 45%', 1, '50% 50%', 'strong', { pos: '32% 50%', zoom: 1, origin: '50% 50%' }]; // real silver bar (Pexels 20979927)
+  if (p.slug === 'silberbarren-wert' || p.slug === 'silberpreis-pro-kilo') return ['silberbarren', '50% 45%', 1, '50% 50%', 'strong', { pos: '32% 50%', zoom: 1, origin: '50% 50%' }]; // real silver bar (Pexels 20979927)
   if (p.slug === 'gold-silber-ratio') return ['silbermuenzen', '50% 50%', 1, '50% 50%', 'strong']; // silver bullion heap, same as overview
   if (p.group === 'silbermuenzen') return ['silbermuenzen', '50% 55%', 1, '50% 50%', 'blur']; // own coin not separable in the photo: calm blurred heap
   if (p.group === 'muenzen') return ['muenzen-alt', '60% 50%', 1, '50% 50%', 'blur']; // coin not in the photo: no other coin may be legible
   if (/silber/.test(p.slug)) return ['silber-gabeln', '50% 42%', 1, '50% 50%', 'strong'];
   if (/platin/.test(p.slug)) return ['platin-barren', '50% 50%', 1, '50% 50%', 'cool', { pos: '95% 50%', zoom: 1, origin: '50% 50%' }]; // real palladium bar (Pexels 20979925), bar sits right of the text
-  if (/barren|unze/.test(p.slug)) return ['barren-band', '50% 27%', 1, '50% 50%', 'soft'];
+  if (/barren|unze|kilo|100-gramm/.test(p.slug)) return ['barren-band', '50% 27%', 1, '50% 50%', 'soft'];
   if (/zahngold|altgold/.test(p.slug)) return ['altgold-tiegel', '55% 50%', 1, '50% 50%', 'bright'];
   return ['goldschmuck', '55% 55%', 1, '50% 50%', true];
 }
@@ -251,7 +251,7 @@ function band(p) {
 }
 
 // Guides (content first, calculator second): Article instead of a plain WebPage
-const GUIDES = new Set(['gold-verkaufen', 'schmuck-verkaufen', 'altgold-verkaufen', 'silber-verkaufen', 'platin-verkaufen', 'goldankauf-rechner',
+const GUIDES = new Set(['gold-verkaufen', 'muenzen-verkaufen', 'schmuck-verkaufen', 'altgold-verkaufen', 'silber-verkaufen', 'platin-verkaufen', 'goldankauf-rechner',
   'gold-geerbt-ohne-nachweis', 'gold-stempel-bedeutung', 'gold-silber-ratio']);
 const ORG_ID = `${BASE}/#organization`, SITE_ID = `${BASE}/#website`;
 const ORG = { '@id': ORG_ID };

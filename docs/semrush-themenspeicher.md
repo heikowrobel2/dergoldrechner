@@ -21,6 +21,14 @@ Regel: jeder Begriff genau eine Seite. Andere Seiten nennen ihn höchstens als L
 | /gold-dichte/ | gold dichte 5.400 · dichte von gold 5.400 · gold schmelzpunkt 4.400 · ist gold magnetisch 4.400 · ist silber magnetisch 2.900 · silber schmelzpunkt 1.900 | |
 | /silber-verkaufen/ | silber verkaufen 9.900 · silberankauf 8.100 · silber ankauf 8.100 · silber ankaufspreis 5.400 · silber verkaufen preis 3.600 · silberankauf preis 2.900 | |
 
+Block 4 (neue Seiten, 18.12.2026):
+- goldpreis pro kilo, 1 kg gold preis, kilo gold → /goldpreis-pro-kilo/ (von Unze, Goldbarren und Gramm abgegeben)
+- goldpreis 100 gramm, 100 g goldbarren preis → /goldpreis-100-gramm/ (eigene Seite: 27.100 Suchen, KD 0, Kaufabsicht 100-g-Barren; Gramm-Seite zielt auf 1 g)
+- silberpreis pro kilo, 1 kg silber preis → /silberpreis-pro-kilo/ (von Silberpreis pro Gramm abgegeben)
+- 999 gold, 24 karat gold preis, feingold → /999-gold-wert/
+- 375 gold, 375er gold wert, 9 karat gold → /375-gold-wert/
+- münzen verkaufen, goldmünzen verkaufen, silbermünzen verkaufen → /muenzen-verkaufen/ (Wert-Begriffe bleiben bei /goldmuenzen-wert/ und /silbermuenzen-wert/)
+
 ## Bestehende Seiten (Abgleich-Basis)
 / (Goldrechner, Startseite), /goldpreis-pro-gramm/, /goldankauf-rechner/, /333-gold-wert/, /585-gold-wert/, /750-gold-wert/, /zahngold-wert/, /goldmuenzen-wert/, /kruegerrand-wert/, /silberrechner/, /silberbesteck-wert/, /silbermuenzen-wert/, /silberpreis-pro-gramm/, /silber-verkaufen/, /platin-verkaufen/
 

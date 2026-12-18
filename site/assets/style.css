@@ -148,7 +148,7 @@ table caption { caption-side: bottom; text-align: left; font-size: .82rem; color
   .nav::-webkit-scrollbar { display: none; }
   .nav a { white-space: nowrap; }
   .nav { -webkit-mask-image: linear-gradient(90deg, #000 85%, transparent); mask-image: linear-gradient(90deg, #000 85%, transparent); }
-  th, td { padding: 8px; }
+  th, td { padding: 10px; }
   th.num { white-space: normal; }
   table { font-size: .85rem; }
   .sticky-result.offscreen-only { display: none !important; }
@@ -228,6 +228,7 @@ pre.code { white-space: pre-wrap; word-break: break-all; background: var(--surfa
 @media (max-width: 960px) {
   .result { container-type: inline-size; }
   .result .big { font-size: min(2.2rem, 7.6cqi); white-space: nowrap; }
+  .result .big.long { font-size: min(2.2rem, 6.6cqi); }
   .result .row > span:last-child { white-space: nowrap; }
   .rate-val b { white-space: nowrap; }
   select { font-size: .85rem; padding-inline: 10px; text-overflow: ellipsis; }
