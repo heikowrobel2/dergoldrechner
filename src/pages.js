@@ -4,22 +4,6 @@
 const de = (x) => x.toLocaleString('de-DE');
 const C = require('../site/assets/calc.js');
 const band = (k) => `${Math.round(C.PAYOUT[k].min * 1000) / 10} – ${Math.round(C.PAYOUT[k].max * 1000) / 10} %`.replace(/\./g, ',');
-const howText = {
-  '333': ['eine Goldkette aus 333er Gold mit 8 g', 'Bei 333er Gold landet nur ein Drittel des Gewichts als Gold in der Rechnung – deshalb wirkt der Wert im Vergleich zum Gewicht oft gering.',
-    'Wie Ankäufer ihren Preis für Altgold kalkulieren und wie Sie Angebote vergleichen, zeigt der <a href="/goldankauf-rechner/">Goldankauf-Rechner</a>.'],
-  '585': ['ein 585er Goldring mit 4 g', 'Für die meisten Eheringe, Ketten und Ohrringe in Deutschland ist das die passende Rechnung.',
-    'Wie viel Händler für 585er Schmuck tatsächlich auszahlen und wie Sie Angebote vergleichen, erklärt der <a href="/goldankauf-rechner/">Goldankauf-Rechner</a>.'],
-  '750': ['ein 750er Armband mit 15 g', 'Durch den hohen Goldanteil steigt der Wert von 750er Gold mit jedem Gramm deutlich schneller als bei <a href="/333-gold-wert/">333er</a> oder <a href="/585-gold-wert/">585er Gold</a>.',
-    'Was Ankäufer für 750er Schmuck auszahlen und worauf Sie beim Verkauf achten sollten, erklärt der <a href="/goldankauf-rechner/">Goldankauf-Rechner</a>.'],
-  '900': ['ein Goldstück mit 8 g', 'Bei 900er Gold sind neun Zehntel des Gewichts Feingold – typisch für ältere Goldmünzen.',
-    'Wie Ankäufer ihren Preis für Altgold kalkulieren und wie Sie Angebote vergleichen, zeigt der <a href="/goldankauf-rechner/">Goldankauf-Rechner</a>.']
-};
-const how = (fin) => {
-  const [ex, note, buyer] = howText[fin];
-  const g = Number(ex.match(/(\d+) g/)[1]);
-  return `<p>Gerechnet wird mit <strong>Gewicht × ${de(Number(fin) / 1000)} × Goldpreis pro Gramm</strong>. Beispiel: ${ex} enthält ${de(Math.round(g * Number(fin)) / 1000)} g Feingold. ${note} Den aktuellen <a href="/goldpreis-pro-gramm/">Goldpreis pro Gramm</a> für jeden Feingehalt finden Sie auf einer eigenen Seite.</p>
-<p>${buyer}</p>`;
-};
 module.exports = [
   {
     slug: '',
@@ -28,16 +12,15 @@ module.exports = [
     title: 'Goldrechner: Was ist mein Gold wert? Sofort berechnen',
     description: 'Kostenloser Goldrechner mit aktuellen Goldpreisen: Gewicht und Feingehalt eingeben und den Goldwert von Altgold, Schmuck und Zahngold sofort sehen.',
     h1: 'Goldrechner: Was ist Ihr Gold heute wert?',
-    intro: 'Ein Gramm 585er Gold besteht zu 58,5 % aus Feingold, ein Gramm 333er zu einem Drittel. Der Goldrechner setzt Gewicht und Stempel von Schmuck, Zahngold und Münzen mit dem aktuellen Börsenkurs in Euro um.',
+    intro: 'Der Goldrechner setzt Gewicht und Stempel von Schmuck, Zahngold und Münzen mit dem aktuellen Börsenkurs in Euro um.',
     calc: { type: 'gold', preset: '585', weight: 10 },
     sections: [],
     faq: [
-      ['Wie viel ist Gold wert?', 'Das hängt von Gewicht und Feingehalt ab. Ein Gramm reines Gold (999) ist so viel wert wie der aktuelle Goldpreis pro Gramm, ein Gramm 585er Gold 58,5 % davon, 333er Gold ein Drittel. Bei einem Goldpreis von 110 € je Gramm Feingold (Beispiel) sind das für ein Gramm 585er Gold 64,35 € und für ein Gramm 333er Gold 36,63 €.'],
+      ['Wie viel ist Gold wert?', 'Das hängt vom Gewicht und vom Feingehalt im Stempel ab. Der Goldrechner multipliziert beides mit dem Börsenkurs und zieht für den Ankaufs-Richtwert die übliche Händlerspanne ab. Beispiel: 10 g Schmuck mit 333er Stempel enthalten 3,33 g Feingold, bei 110 € je Gramm also 366,30 € Materialwert.'],
       ['Wie funktioniert der Goldrechner?', 'Sie geben das Gewicht und den Feingehalt (zum Beispiel 333, 585 oder 750) ein. Der Goldrechner multipliziert beides mit dem aktuellen Goldpreis pro Gramm und zeigt den Materialwert sowie einen unverbindlichen Ankaufs-Richtwert.'],
       ['Kann ich mit dem Gold-Rechner auch Zahngold, Münzen und Silber berechnen?', 'Ja. Für Zahngold, Goldmünzen wie den Krügerrand und für Silber gibt es eigene Rechner mit passenden Einstellungen, zum Beispiel Keramikanteil bei Zahngold oder die Münze aus einer Liste. Alle Rechner finden Sie im Menü und unten auf jeder Seite.'],
       ['Wie kann ich den Goldwert berechnen, wenn kein Stempel zu sehen ist?', 'Dann ist der Feingehalt unbekannt. Rechnen Sie zur Orientierung mit 333 und 585 und vergleichen Sie beide Werte. Den genauen Gehalt kann nur eine Prüfung beim Ankäufer oder Goldschmied feststellen.'],
       ['Wie genau ist der Goldrechner?', 'Der Materialwert ist so genau wie Gewicht, Feingehalt und Goldkurs. Der Ankaufs-Richtwert ist eine Spanne, weil jeder Ankäufer andere Abzüge hat. Ein verbindliches Angebot bekommen Sie nur vom Ankäufer nach Prüfung.'],
-      ['Warum ist der Goldpreis hier so viel niedriger als an der Börse?', 'Der Preis ist derselbe, nur die Einheit unterscheidet sich: Börsen nennen ihn je Feinunze (31,1035 g), wir je Gramm, weil Schmuck in Gramm gewogen wird. Beide Werte stehen oben auf der Seite nebeneinander.'],
       ['Woher kommt der Goldpreis?', 'Wir verwenden den internationalen Spotpreis für Feingold und Feinsilber in Euro, aktualisieren ihn stündlich und gleichen ihn mit einer zweiten, unabhängigen Kursquelle ab. Unter jedem Ergebnis steht, von wann der Kurs ist.'],
       ['Zahlt mir ein Ankäufer den angezeigten Börsenkurs?', 'Nein. Der Börsenkurs gilt für reines Feingold in großen Mengen. Für Schmuck und Altgold zahlen Ankäufer einen Teil davon. Der Rechner zeigt dafür zusätzlich eine Spanne als Richtwert.'],
       ['Ist dieser Rechner ein Angebot?', 'Nein. Wir kaufen kein Gold an. Der Rechner liefert nur einen unverbindlichen Richtwert zur Orientierung.']
@@ -47,41 +30,47 @@ module.exports = [
     slug: 'goldpreis-pro-gramm',
     nav: 'Goldpreis',
     tile: 'Aktueller Preis je Gramm',
-    keywords: 'gold gramm preis 18.100 (KD 22) · goldpreis rechner 18.100 (KD 17) · goldpreis pro gramm 9.900 (KD 13) · goldpreis 100 gramm 2.400 · goldpreis berechnen 4.400 · was kosten heute 100 g gold 260 (KD 16)',
-    title: 'Goldpreis pro Gramm heute: 1 g bis 100 g, alle Feingehalte',
-    description: 'Aktueller Goldpreis pro Gramm in Euro für 333er, 585er, 750er und 999er Gold. Goldpreis berechnen mit dem Goldpreis-Rechner – inklusive Ankaufs-Richtwert.',
-    h1: 'Goldpreis pro Gramm: aktueller Goldpreis für jeden Feingehalt',
-    intro: 'Der Goldpreis wird an der Börse für reines Feingold angegeben. Was ein Gramm Ihres Schmucks wert ist, hängt vom Feingehalt ab – die Tabelle rechnet es für Sie um.',
+    keywords: 'gold gramm preis 60.500 (KD 33) · 1g gold preis 49.500 (KD 24) · 1 gramm gold 27.100 · was kostet ein gramm gold 18.100 (KD 23) · goldpreis rechner 18.100 · was kostet 1 gramm gold 12.100 (KD 6) · goldpreis pro gramm 9.900 · gold 1 gramm preis 9.900 · wieviel ist 1 gramm gold wert 5.400 · goldpreis berechnen 4.400 (DataForSEO 12/2026; 100 g und Kilo haben eigene Seiten)',
+    title: 'Goldpreis pro Gramm heute: Was kostet 1 g Gold?',
+    description: 'Was kostet 1 Gramm Gold heute? Aktueller Goldpreis pro Gramm in Euro für Feingold sowie 333er, 585er und 750er Gold, stündlich aktualisiert.',
+    h1: 'Goldpreis pro Gramm: Was kostet 1 Gramm Gold heute?',
+    intro: '1 Gramm Feingold kostet heute {goldw1} an der Börse, eine Feinunze {goldozv}. Darunter steht der Preis je Gramm für jeden Feingehalt von 333 bis 999.',
     calc: { type: 'gold', preset: '999', weight: 1 },
     priceTable: true,
     sections: [
       {
-        h: 'So entsteht der Goldpreis pro Gramm',
-        html: `<p>Aktuell kostet eine Feinunze Gold <strong data-price="goldozv">–</strong>, ein Gramm Feingold <strong data-price="gold">–</strong>.</p>
-<p>Gold wird international in US-Dollar je Feinunze gehandelt. Eine Feinunze sind 31,1035 Gramm. Rechnet man den Preis in Euro um und teilt ihn durch 31,1035, erhält man den <strong>Goldpreis pro Gramm Feingold</strong> (999,9).</p>
-<p>Schmuckgold ist fast nie rein. Für 585er Gold sind deshalb nur 58,5 % dieses Grammpreises anzusetzen, für 333er Gold ein Drittel. Genau das zeigt die Tabelle oben – automatisch mit dem aktuellen Kurs.</p>`
+        h: 'Was kostet 1 Gramm Gold?',
+        html: `<p>Ein Gramm Feingold ist heute <strong data-price="goldw1">–</strong> wert. Diese Zahl ist der Weltmarktpreis je Feinunze (<span data-price="goldozv">–</span>) geteilt durch 31,1035, denn so viele Gramm hat eine Feinunze.</p>
+<p>Wer ein einzelnes Gramm kauft, zahlt mehr als diesen Börsenwert. Bei einem 1-g-Barren kosten Prägung, Zertifikat und Blisterkarte fast so viel wie bei einem 10-g-Barren, der Aufschlag je Gramm ist deshalb bei den kleinsten Barren am höchsten. Wer verkauft, bekommt weniger: Für Schmuck zahlen Ankäufer 78 bis 93 % des Materialwerts, für Barren und Anlagemünzen 90 bis 99 %.</p>`
       },
       {
-        h: 'Was kosten 1 g, 10 g und 100 g Gold?',
-        html: `<div class="table-wrap"><table><thead><tr><th>Menge Feingold (999)</th><th class="num">Materialwert heute</th></tr></thead><tbody>
+        h: 'Goldpreis für 1 g bis 50 g Feingold',
+        html: `<div class="table-wrap"><table><thead><tr><th>Menge Feingold (999,9)</th><th class="num">Börsenwert heute</th></tr></thead><tbody>
 <tr><td>1 g</td><td class="num"><span data-price="goldw1">–</span></td></tr>
+<tr><td>2 g</td><td class="num"><span data-price="goldw2">–</span></td></tr>
+<tr><td>5 g</td><td class="num"><span data-price="goldw5">–</span></td></tr>
 <tr><td>10 g</td><td class="num"><span data-price="goldw10">–</span></td></tr>
-<tr><td>100 g</td><td class="num"><span data-price="goldw100">–</span></td></tr>
+<tr><td>20 g</td><td class="num"><span data-price="goldw20">–</span></td></tr>
+<tr><td>50 g</td><td class="num"><span data-price="goldw50">–</span></td></tr>
 </tbody></table></div>
-<p>Preise je Unze und je Kilo finden Sie unter <a href="/goldpreis-pro-unze/">Goldpreis pro Unze</a>. Das ist der reine Börsenwert des Feingolds. Barren und Münzen kosten beim Kauf etwas mehr (Prägekosten, Händlermarge), beim Verkauf von Schmuck erhalten Sie weniger, je nach Ankäufer etwa 78 bis 93 % des Materialwerts.</p>`
+<p>Das sind die üblichen Stückelungen kleiner Goldbarren. Für die Feinunze gibt es eine eigene Seite: <a href="/goldpreis-pro-unze/">Goldpreis pro Unze</a>.</p>`
       },
       {
-        h: 'Goldpreis und Ankaufspreis sind zwei verschiedene Dinge',
-        html: `<p>Der Börsenpreis gilt für große Barren zwischen Banken und Händlern. Wer Altgold verkauft, erhält einen Ankaufspreis, der darunter liegt: Das Gold muss geprüft, eingeschmolzen und getrennt werden. Die rechte Spalte der Tabelle zeigt deshalb einen vorsichtig geschätzten Richtwert. Wie Ankäufer ihren Preis kalkulieren, erklärt der <a href="/goldankauf-rechner/">Goldankauf-Rechner</a>.</p>
-<p>Der Goldpreis ändert sich an jedem Handelstag. Vergleichen Sie Angebote deshalb möglichst am selben Tag.</p>`
+        h: 'Wie der Preis pro Gramm für Schmuckgold entsteht',
+        html: `<p>Gold wird von Sonntagabend bis Freitagabend fast ohne Pause gehandelt, in US-Dollar je Feinunze. Wir rechnen den Kurs jede Stunde in Euro um und teilen ihn durch 31,1035. Am Wochenende ruht der Handel, dann bleibt der letzte Kurs vom Freitag stehen.</p>
+<p>Schmuck ist nie reines Gold. Der Stempel nennt den Goldanteil in Tausendsteln, und nur dieser Anteil zählt: Ein Gramm mit Stempel 585 enthält 0,585 g Feingold und ist damit 58,5 % des Grammpreises wert. Die Feingehalt-Tabelle unter dem Rechner zeigt das für alle Stempel. Ausführlich mit Rechner: <a href="/333-gold-wert/">333er Gold</a>, <a href="/585-gold-wert/">585er Gold</a>, <a href="/750-gold-wert/">750er Gold</a>, <a href="/900-gold-wert/">900er Gold</a>, <a href="/21-karat-gold-preis/">21 Karat</a> und <a href="/22-karat-gold-preis/">22 Karat</a>.</p>`
+      },
+      {
+        h: 'Börsenpreis und Ankaufspreis',
+        html: `<p>Der Börsenpreis gilt für große Barren im Handel zwischen Banken und Händlern. Altgold muss erst geprüft, geschmolzen und in der Scheideanstalt getrennt werden, diese Kosten zieht der Ankäufer ab. Die rechte Spalte der Feingehalt-Tabelle zeigt deshalb eine Spanne. Wie Ankäufer kalkulieren, erklärt der <a href="/goldankauf-rechner/">Goldankauf-Rechner</a>.</p>`
       }
     ],
     faq: [
-      ['Wie viel ist 1 Gramm Gold heute wert?', 'Ein Gramm Feingold (999,9) ist so viel wert wie der aktuelle Goldpreis pro Gramm in der Tabelle oben. Für Schmuckgold wird dieser Wert mit dem Feingehalt multipliziert, bei 585er Gold also mit 0,585.'],
-      ['Was kosten heute 100 g Gold?', '100 g Feingold sind hundertmal so viel wert wie der Goldpreis pro Gramm. Den aktuellen Betrag zeigt die Tabelle „Was kosten 1 g, 10 g und 100 g Gold?“ auf dieser Seite.'],
-      ['Was kostet 1 Gramm 585er Gold?', 'Ein Gramm 585er Gold enthält 0,585 g Feingold. Sein Materialwert beträgt 58,5 % des Goldpreises pro Gramm; der aktuelle Betrag steht in der Tabelle.'],
-      ['Warum ist der Goldpreis hier so viel niedriger als an der Börse?', 'Ist er nicht – er ist nur in einer anderen Einheit angegeben. Börsen und Finanzportale nennen den Preis je Feinunze (31,1035 g), wir rechnen ihn auf ein Gramm um, weil Schmuck in Gramm gewogen wird. Kostet die Unze zum Beispiel 3.500 €, ist ein Gramm Feingold rund 112,50 € wert. Oben auf der Seite stehen beide Werte nebeneinander.'],
-      ['Warum unterscheidet sich der Goldpreis auf verschiedenen Seiten?', 'Manche Seiten zeigen den Verkaufspreis von Händlern inklusive Aufschlag, andere den Börsenkurs oder einen Ankaufspreis. Wir zeigen den Börsenkurs und getrennt davon einen Ankaufs-Richtwert.']
+      ['Wie viel ist 1 Gramm Gold wert?', 'So viel wie der Börsenkurs je Feinunze geteilt durch 31,1035. Bei 3.420 € je Unze sind das 109,96 € je Gramm Feingold.'],
+      ['Was kostet ein 1-g-Goldbarren?', 'Spürbar mehr als den Börsenwert von einem Gramm, beim Rückverkauf aber nur etwa 90 bis 97 % davon. Wer 10 g Gold anlegen will, fährt mit einem 10-g-Barren günstiger als mit zehn 1-g-Barren.'],
+      ['Warum ist der Goldpreis hier so viel niedriger als an der Börse?', 'Er ist nur in einer anderen Einheit angegeben. Börsen und Finanzportale nennen den Preis je Feinunze (31,1035 g), wir rechnen ihn auf ein Gramm um, weil Schmuck in Gramm gewogen wird. Kostet die Unze 3.500 €, ist ein Gramm Feingold rund 112,53 € wert. Oben auf der Seite stehen beide Werte nebeneinander.'],
+      ['Warum unterscheidet sich der Goldpreis auf verschiedenen Seiten?', 'Händler zeigen ihren Verkaufspreis mit Aufschlag, andere Seiten den Börsenkurs oder einen Ankaufspreis. Wir zeigen den Börsenkurs und getrennt davon einen Ankaufs-Richtwert.'],
+      ['Wann ändert sich der Goldpreis?', 'Laufend, solange irgendwo auf der Welt gehandelt wird. Größere Sprünge gibt es oft am Nachmittag, wenn die US-Börsen öffnen und Konjunkturdaten erscheinen.']
     ]
   },
   {
@@ -119,7 +108,7 @@ module.exports = [
       }
     ],
     faq: [
-      ['Was kostet eine Feinunze Gold heute?', 'Bei einem Börsenkurs von 3.400 € je Unze (Beispiel) kostet eine Feinunze 3.400 €, ein Gramm Feingold rund 109,31 €. Den aktuellen Preis zeigt die Tabelle. Er wird aus dem internationalen Börsenkurs berechnet und stündlich aktualisiert.'],
+      ['Was kostet eine Feinunze Gold heute?', 'Bei 3.400 € je Unze (Beispiel) kostet ein Gramm Feingold rund 109,31 €. Den aktuellen Preis zeigt die Tabelle. Er wird aus dem internationalen Börsenkurs berechnet und stündlich aktualisiert.'],
       ['Wie viel ist eine Unze Gold wert?', 'Eine Feinunze Gold ist so viel wert wie der aktuelle Goldpreis pro Unze. Beim Verkauf einer Anlagemünze oder eines Barrens zahlen Händler meist etwas weniger als diesen Börsenwert.'],
       ['Warum ist der Goldpreis auf manchen Seiten so viel niedriger als an der Börse?', 'Meist liegt es nur an der Einheit: Börsen nennen den Preis je Feinunze (31,1035 g), Rechner für Schmuck je Gramm. Teilen Sie den Unzenpreis durch 31,1035, erhalten Sie den Preis pro Gramm.'],
       ['Was kostet ein Kilo Gold in Euro?', 'Ein Kilogramm Feingold entspricht rund 32,15 Feinunzen. Bei 3.400 € je Unze (Beispiel) sind das rund 109.300 €. Den aktuellen Wert nennt die Tabelle in der Zeile „1 kg“.']
@@ -157,7 +146,7 @@ module.exports = [
 <li><strong>Münzen und Barren separat anbieten:</strong> Sie werden nah am Goldwert angekauft und sollten nicht im Schmuckposten verschwinden.</li>
 <li><strong>Sammlerwert prüfen:</strong> Markenschmuck, Antikes und seltene Münzen können mehr wert sein als ihr Gold.</li>
 <li><strong>Mehrere Angebote einholen:</strong> Die Unterschiede zwischen Ankäufern sind groß. Prüfen Sie, ob der Anbieter seinen Preis vorab nennt und die Ware bei Ablehnung kostenlos zurückschickt.</li>
-<li><strong>Ausweis bereithalten:</strong> Ankäufer lassen sich den Ausweis zeigen; bei Barzahlungen ab 2.000 € schreibt das Geldwäschegesetz es vor.</li>
+<li><strong>Ausweis bereithalten:</strong> Ankäufer lassen sich in der Regel den Ausweis zeigen; bei Barzahlungen ab 2.000 € schreibt das Geldwäschegesetz es vor.</li>
 </ul>`
       },
       {
@@ -215,9 +204,9 @@ module.exports = [
     ],
     faq: [
       ['Wo verkaufe ich Gold am besten?', 'Dort, wo Sie den Preis je Gramm und Feingehalt vorher erfahren und mehrere Angebote vergleichen können, im Ladengeschäft oder online per Post. Für Goldmünzen und Barren ist ein Münzhändler oft die beste Wahl, für Zahngold eine Scheideanstalt.'],
-      ['Wie viel bekomme ich für 1 Gramm Gold beim Verkauf?', 'Das hängt vom Feingehalt ab. Ein Gramm 585er Gold enthält 0,585 g Feingold; Bei einem Goldpreis von 110 € je Gramm Feingold (Beispiel) sind das 64,35 € Materialwert. Ankäufer zahlen davon 78 bis 93 %, also 50,19 bis 59,85 €.'],
+      ['Wie viel bekomme ich für 1 Gramm Gold beim Verkauf?', 'Das hängt vom Feingehalt ab. Ein Gramm 585er Gold enthält 0,585 g Feingold. Bei einem Goldpreis von 110 € je Gramm Feingold (Beispiel) sind das 64,35 € Materialwert. Ankäufer zahlen davon 78 bis 93 %, also 50,19 bis 59,85 €.'],
       ['Muss ich Steuern zahlen, wenn ich Gold verkaufe?', 'Für Privatpersonen ist der Verkauf von physischem Gold in Deutschland nach einer Haltedauer von mehr als einem Jahr steuerfrei (§ 23 EStG). Bei kürzerer Haltedauer ist ein Gewinn steuerpflichtig, sofern alle privaten Veräußerungsgewinne des Jahres die Freigrenze von 1.000 € erreichen. Geerbtes Gold übernimmt die Haltedauer des Erblassers. Im Zweifel fragen Sie eine Steuerberatung.'],
-      ['Brauche ich beim Goldverkauf einen Ausweis?', 'Ankäufer verlangen einen Ausweis. Bei Barzahlungen ab 2.000 € ist die Prüfung der Identität nach dem Geldwäschegesetz vorgeschrieben.'],
+      ['Brauche ich beim Goldverkauf einen Ausweis?', 'Ankäufer verlangen in der Regel einen Ausweis. Bei Barzahlungen ab 2.000 € ist die Prüfung der Identität nach dem Geldwäschegesetz vorgeschrieben.'],
       ['Ist es sicher, Gold online zu verkaufen?', 'Ja, wenn der Anbieter versichert versendet, im Labor nachvollziehbar prüft, vor der Auszahlung ein schriftliches Angebot macht und bei Ablehnung kostenlos zurückschickt.']
     ]
   },
@@ -301,114 +290,125 @@ module.exports = [
     nav: '333er Gold',
     inNav: false,
     tile: '8 Karat · 33,3 % Gold',
-    keywords: '333 gold wert 2.900 (KD 22) · goldpreis 333 pro gramm 1.000 (KD 20) · 333 gold rechner 40 · 333 gold preis pro gramm 70 · 8 karat gold wert 20',
-    title: '333 Gold Preis pro Gramm heute – 8 Karat Wert berechnen',
-    description: 'Was ist 333er Gold wert? Gewicht eingeben und den Wert von 8-Karat-Gold mit aktuellem Goldpreis sehen – inklusive Preis pro Gramm und Ankaufs-Richtwert.',
-    h1: '333 Gold Wert: Was ist 333er Gold heute wert?',
-    intro: '333er Gold enthält 33,3 % reines Gold, das entspricht 8 Karat. Geben Sie das Gewicht ein und Sie sehen sofort, was Ihr Schmuck nach aktuellem Goldkurs wert ist.',
+    keywords: '333 gold preis 14.800 (KD 0) · 333 gold wert 2.900 (KD 0) · goldpreis 333 pro gramm 1.000 · 333 gold rechner 40 · 333 gold preis pro gramm 70 · 8 karat gold wert 20 (DataForSEO 12/2026)',
+    title: '333 Gold Preis pro Gramm heute: 8 Karat berechnen',
+    description: 'Aktueller 333 Gold Preis pro Gramm in Euro für 8 Karat Gold. Rechner mit Werten nach Gewicht und Ankaufs-Richtwert für Ketten, Ringe und Armbänder.',
+    h1: '333 Gold: Was ist 8 Karat Gold pro Gramm wert?',
+    intro: 'In 333er Gold steckt ein Drittel Feingold, 1 Gramm ist heute {goldq333} wert. Den Stempel tragen vor allem ältere Alltagsketten, Armbänder und Schmuck aus DDR-Produktion.',
     calc: { type: 'gold', preset: '333', weight: 10 },
     example: { fineness: '333', metal: 'gold' },
     sections: [
-      { h: 'So berechnen Sie den Wert von 333er Gold', html: how('333') },
       {
-        h: 'Goldpreis 333 pro Gramm',
-        html: `<p>Aktuell ist ein Gramm 333er Gold (8 Karat) als Material <strong data-price="g333">–</strong> wert. Das ist der Goldpreis pro Gramm Feingold multipliziert mit ${de(Number('333') / 1000)}. Ankäufer zahlen davon einen Teil – die Tabelle oben zeigt Materialwert und Ankaufs-Richtwert für verschiedene Gewichte. Alle Feingehalte im Vergleich finden Sie unter <a href="/goldpreis-pro-gramm/">Goldpreis pro Gramm</a>.</p>`,
+        h: 'Goldpreis 333 pro Gramm heute',
+        html: `<p>Heute bringt ein Gramm 333er Gold als Material <strong data-price="goldq333">–</strong>, gerechnet als <a href="/goldpreis-pro-gramm/">Feingoldpreis pro Gramm</a> mal 0,333. Ankäufer zahlen ${band('goldLow')} davon, das sind <span data-price="goldq260">–</span> bis <span data-price="goldq310">–</span> je Gramm.</p>
+<p>Zum Vergleich: Ein Gramm <a href="/585-gold-wert/">585er Gold</a> enthält 1,76-mal so viel Feingold.</p>`
       },
       {
-        h: '333er Gold: günstiges Alltagsgold mit niedrigem Goldanteil',
-        html: `<p>Bei 333er Gold ist nur ein Drittel des Gewichts Gold, der Rest sind vor allem Silber und Kupfer. Die Legierung ist hart, kratzfest und preiswert und wurde deshalb häufig für Alltagsschmuck wie Ketten, Armbänder und einfache Ringe verwendet. Typisch ist ein etwas blasserer, leicht rötlicher Farbton; mit der Zeit kann 333er Gold dunkler anlaufen.</p>
-<p>In Deutschland darf 333er Gold als Gold verkauft werden. In einigen anderen Ländern gilt erst ein höherer Feingehalt als „Gold“ – Schmuck aus dem Ausland ist deshalb seltener 333 gestempelt. Steht <strong>585</strong> im Stempel, nutzen Sie den <a href="/585-gold-wert/">Rechner für 585er Gold</a>.</p>`
+        h: 'Woher 333er Gold kommt',
+        html: `<p>333 ist in Deutschland ein zulässiger Feingehalt für Gold. Andere Länder setzen die Grenze höher: In Großbritannien beginnt Gold bei 9 Karat (375), in den USA bei 10 Karat (417). Viel 333er Schmuck stammt deshalb aus Deutschland, ein großer Teil aus der DDR.</p>
+<p>Zwei Drittel der Legierung sind Silber und Kupfer. Das macht sie hart und günstig, daher wurde sie gern für Gliederketten und Armbänder genommen, die täglich getragen werden. Der hohe Kupferanteil lässt 333er Gold mit den Jahren dunkler werden. Am Goldgehalt ändert die Verfärbung nichts.</p>`
       },
       {
         h: 'Lohnt sich der Verkauf von 333er Gold?',
-        html: `<p>Das hängt vor allem von der Menge ab: Weil nur ein Drittel Gold enthalten ist, kommt bei wenigen Gramm kein großer Betrag zusammen. Gute Ankäufer zahlen für 333er Gold aber einen ähnlichen Anteil am Materialwert wie für <a href="/585-gold-wert/">585er</a> oder <a href="/750-gold-wert/">750er Gold</a>. Vergleichen Sie mehrere Angebote und bieten Sie 333er Schmuck getrennt von höherwertigem Gold an, damit er nicht zum niedrigsten Feingehalt im Posten bewertet wird.</p>`
+        html: `<p>Bei kleinen Mengen kommt wenig zusammen. Eine Kette mit 8 g enthält 2,66 g Feingold, ihr Materialwert liegt heute bei <span data-price="goldq2664">–</span>. Die übliche Ankaufsspanne ist dieselbe wie bei 585er Gold, der Betrag bleibt aber klein.</p>
+<p>Wiegen Sie 333er Stücke getrennt und nennen Sie dem Ankäufer beide Posten einzeln. Wird alles zusammen gewogen, rechnen manche Händler den ganzen Posten zum niedrigsten Feingehalt ab. Für gemischte Stücke gibt es den <a href="/altgold-verkaufen/">Altgold-Rechner für mehrere Stücke</a>.</p>`
       },
       {
-        h: '333er Gold Armband und Kette: Preis nach Gewicht',
-        html: `<p>Ein 333er Goldarmband wiegt meist 3 bis 10 g, eine Kette 5 bis 15 g. Weil nur 33,3 % Gold enthalten sind, liegt der Materialwert pro Gramm bei einem Drittel des Feingoldpreises. Wiegen Sie das Stück, geben Sie das Gewicht im Rechner oben ein und vergleichen Sie mit der Tabelle. Armbänder aus <a href="/585-gold-wert/">585er</a> oder <a href="/750-gold-wert/">750er Gold</a> sind pro Gramm deutlich mehr wert.</p>`
+        h: 'Ist 333er Gold echtes Gold?',
+        html: `<p>Ja, eine Goldlegierung mit 33,3 % Feingold. Davon zu unterscheiden sind Stücke mit Stempeln wie „Doublé“, „GF“ (gold filled) oder „vergoldet“: Dort liegt nur eine dünne Goldschicht auf Messing oder Silber, Ankäufer zahlen dafür wenig bis nichts. Was die übrigen Zahlen und Zeichen bedeuten, steht unter <a href="/gold-stempel-bedeutung/">Goldstempel</a>.</p>`
       }
     ],
     faq: [
-      ['Wie viel ist 1 Gramm 333er Gold wert?', 'Ein Gramm 333er Gold enthält 0,333 g Feingold. Sein Materialwert ist also ein Drittel des aktuellen Goldpreises pro Gramm. Den genauen Betrag zeigt die Tabelle oben mit dem aktuellen Kurs.'],
-      ['Ist 333er Gold echtes Gold?', 'Ja. 333er Gold ist eine Goldlegierung mit einem Drittel Feingold. Vergoldeter Schmuck oder Doublé ist dagegen nur mit einer dünnen Goldschicht überzogen und hat kaum Materialwert.'],
-      ['Wie viel Karat hat 333er Gold?', '333er Gold entspricht 8 Karat. 24 Karat stehen für reines Gold, 8 von 24 Teilen sind ein Drittel.'],
-      ['Was ist ein 333er Goldarmband wert?', 'Der Wert ergibt sich aus Gewicht × 0,333 × Goldpreis pro Gramm. Ein 333er Armband mit 6 g enthält rund 2 g Feingold. Wiegen Sie Ihr Armband und geben Sie das Gewicht im Rechner oben ein.']
+      ['Was ist 1 Gramm 333er Gold wert?', 'Bei einem Feingoldpreis von 110 € je Gramm sind es 36,63 €. Ankäufer zahlen dafür etwa 28,57 bis 34,07 €.'],
+      ['Wie viel Karat hat 333er Gold?', '8 Karat: 8 von 24 Teilen sind Gold. In Großbritannien beginnt Schmuckgold erst bei 9 Karat (375), in den USA bei 10 Karat.'],
+      ['Was ist ein 333er Goldarmband mit 6 g wert?', 'Es enthält rund 2 g Feingold. Bei 110 € je Gramm Feingold sind das knapp 220 € Materialwert, beim Ankauf etwa 171 bis 204 €.'],
+      ['Warum wird 333er Gold dunkel?', 'Zwei Drittel der Legierung sind Silber und Kupfer, und beide reagieren mit Luft und Haut. Die Verfärbung sitzt nur an der Oberfläche und senkt den Goldwert nicht.']
     ]
   },
   {
     slug: '585-gold-wert',
     nav: '585er Gold',
     tile: '14 Karat · 58,5 % Gold',
-    keywords: 'goldwert 585 5.400 (KD 30) · 14 karat gold wert 1.300 (KD 28) · 585 gold wert 4.400 (KD 35) · goldpreis 585 pro gramm 1.300 (KD 28) · 14 karat gold wert 1.600 (KD 25) · 585 gold rechner 480 · 585 gold preis pro gramm 110',
-    title: '585 Gold Preis pro Gramm heute – 14 Karat Wert berechnen',
-    description: 'Was ist 585er Gold (14 Karat) wert? Gewicht eingeben und den Wert mit aktuellem Goldpreis sehen – für Gelb-, Rot- und Weißgold.',
-    h1: '585 Gold Wert: Was ist 585er Gold (14 Karat) heute wert?',
-    intro: '585er Gold enthält 58,5 % reines Gold und entspricht 14 Karat. Es ist der häufigste Feingehalt bei Schmuck in Deutschland – vom Ehering bis zur Halskette.',
+    keywords: '585 gold preis 22.200 (KD 13) · goldpreis aktuell 585 rechner 9.900 · goldpreis 585 aktuell rechner 9.900 · 585 gold wert 5.400 (KD 13) · 14k gold 1.600 · 14 karat gold wert 1.600 · goldpreis 585 pro gramm 1.300 · 585 gold rechner 480 (DataForSEO 12/2026)',
+    title: '585 Gold Preis pro Gramm heute: Rechner für 14 Karat',
+    description: 'Aktueller 585 Gold Preis pro Gramm in Euro, stündlich aktualisiert. Rechner für Ringe, Ketten und Armbänder aus 14 Karat Gold mit Ankaufs-Richtwert.',
+    h1: '585 Gold Preis: Was ist 14 Karat Gold heute wert?',
+    intro: '1 Gramm 585er Gold enthält 0,585 g Feingold und ist heute {goldq585} wert. Der Rechner gilt für Gelb-, Rot- und Weißgold mit dem Stempel 585 oder 14K.',
     calc: { type: 'gold', preset: '585', weight: 10 },
     example: { fineness: '585', metal: 'gold' },
     sections: [
-      { h: 'So berechnen Sie den Wert von 585er Gold', html: how('585') },
       {
-        h: 'Goldpreis 585 pro Gramm',
-        html: `<p>Aktuell ist ein Gramm 585er Gold (14 Karat) als Material <strong data-price="g585">–</strong> wert. Das ist der Goldpreis pro Gramm Feingold multipliziert mit ${de(Number('585') / 1000)}. Ankäufer zahlen davon einen Teil – die Tabelle oben zeigt Materialwert und Ankaufs-Richtwert für verschiedene Gewichte. Alle Feingehalte im Vergleich finden Sie unter <a href="/goldpreis-pro-gramm/">Goldpreis pro Gramm</a>.</p>`,
+        h: 'Goldpreis 585 aktuell: Preis pro Gramm',
+        html: `<p>Ein Gramm 585er Gold hat heute einen Materialwert von <strong data-price="goldq585">–</strong>. Das ist der <a href="/goldpreis-pro-gramm/">Goldpreis pro Gramm</a> für Feingold mal 0,585. Ankäufer zahlen für Schmuck ${band('goldMid')} davon, also <span data-price="goldq456">–</span> bis <span data-price="goldq544">–</span> je Gramm.</p>`
       },
       {
-        h: '14 Karat Gold Wert: 585 und 14K sind dasselbe',
-        html: `<p>Karat beschreibt den Goldanteil in 24 Teilen: 24 Karat sind reines Gold, 14 Karat sind 14/24 = 58,3 %. In Deutschland wird dafür der Stempel <strong>585</strong> verwendet, international oft <strong>14K</strong> oder <strong>14 kt</strong>. Für den Goldwert rechnen Sie beides gleich – geben Sie im Rechner einfach 585er Gold an. Schmuck mit 18 Karat bewerten Sie mit dem <a href="/750-gold-wert/">Rechner für 750er Gold</a>.</p>`
+        h: 'Was ist ein 585er Goldring wert?',
+        html: `<p>Trauringe werden in Deutschland häufig aus 585er Gold gefertigt. Ein schmaler Damenring wiegt 3 bis 4 g, ein breiter Herrenring 6 bis 8 g. Ein Ring mit 5 g enthält 2,93 g Feingold und ist heute <span data-price="goldq2925">–</span> wert.</p>
+<p>Kleine Brillanten verändern das Gewicht kaum: Ein Stein mit 0,1 Karat wiegt 0,02 g. Große Steine, Perlen oder Uhrwerke wiegt der Ankäufer heraus oder zieht sie ab. Gravuren und Kratzer spielen beim Materialwert keine Rolle.</p>`
       },
       {
-        h: '585er Gelbgold, Rotgold und Weißgold',
-        html: `<p>Die Farbe entsteht durch die übrigen 41,5 % der Legierung: Mehr Kupfer ergibt Rotgold, Silber Gelbgold, Palladium oder Silber Weißgold. Der <strong>Goldanteil bleibt bei allen gleich</strong>. 585er Weißgold ist deshalb genauso viel Gold wert wie 585er Gelbgold; manche Ankäufer vergüten bei Weißgold zusätzlich enthaltenes Palladium.</p>`
+        h: 'Stempel 585, 14K, 583: so erkennen Sie 14 Karat',
+        html: `<p>Der deutsche Stempel 585 garantiert 58,5 % Gold. Amerikanischer und asiatischer Schmuck trägt stattdessen <strong>14K</strong> oder <strong>14 kt</strong>, rechnerisch 58,3 %. Schmuck aus der Sowjetunion ist oft mit <strong>583</strong> gestempelt. Für alle drei können Sie im Rechner 585 wählen.</p>
+<p>Vorsicht bei Zusätzen: „14K GF“ steht für gold filled, „14K GP“ für vergoldet. Darunter liegt unedles Metall mit einer dünnen Goldschicht. 18 Karat rechnen Sie mit dem <a href="/750-gold-wert/">Rechner für 750er Gold</a>.</p>`
       },
       {
-        h: '585er Goldarmband, Kette und Ring: Preis nach Gewicht',
-        html: `<p>Ein 585er Goldarmband wiegt meist 5 bis 15 g, eine Halskette 8 bis 25 g und ein Ring 2 bis 10 g. Der Materialwert ergibt sich aus Gewicht × 0,585 × Goldpreis pro Gramm. Ziehen Sie bei Steinen oder Schlössern aus anderem Metall deren Gewicht grob ab und geben Sie den Rest im Rechner oben ein. Welcher Preis pro Gramm aktuell gilt, steht im Abschnitt „Goldpreis 585 pro Gramm“ und in der <a href="/goldpreis-pro-gramm/">Übersicht aller Feingehalte</a>.</p>`
+        h: 'Gelbgold, Rotgold, Weißgold: gleicher Goldwert',
+        html: `<p>Die Farbe kommt von den übrigen 41,5 % der Legierung. Mehr Kupfer ergibt Rotgold, mehr Silber Gelbgold, Palladium oder Nickel Weißgold. Der Goldanteil bleibt bei allen gleich, 585er Weißgold ist also genauso viel Gold wert wie 585er Gelbgold. Für palladiumhaltiges Weißgold zahlen einzelne Ankäufer einen kleinen Zuschlag.</p>`
+      },
+      {
+        h: '585er Gold im Rechner bewerten',
+        html: `<ol>
+<li><strong>Wiegen:</strong> Eine Briefwaage mit 0,1 g Teilung reicht. Steine und Fremdteile wie Stahlfedern im Verschluss grob abziehen.</li>
+<li><strong>Stempel prüfen:</strong> Er steht innen im Ring, am Verschluss der Kette oder an der Öse. Eine Lupe hilft.</li>
+<li><strong>Eingeben:</strong> Gewicht oben eintragen, 585 ist schon gewählt. Stücke mit anderem Stempel rechnen Sie im <a href="/altgold-verkaufen/">Altgold-Rechner</a> zusammen.</li>
+</ol>`
       }
     ],
     faq: [
-      ['Was ist 585 Gold wert?', '585er Gold besteht zu 58,5 % aus reinem Gold. Sein Wert ist Gewicht × 0,585 × Goldpreis pro Gramm – der Rechner oben zeigt den aktuellen Betrag für Ihr Gewicht.'],
-      ['Wie viel ist 1 Gramm 585er Gold wert?', 'Ein Gramm 585er Gold enthält 0,585 g Feingold, also 58,5 % des Goldpreises pro Gramm. Die Tabelle oben zeigt den Wert mit dem aktuellen Kurs.'],
-      ['Was ist ein 585er Goldring wert?', 'Ein schmaler Ring wiegt oft 2 bis 4 g, ein breiter Ehering 5 bis 10 g und mehr. Wiegen Sie Ihren Ring und geben Sie das Gewicht oben ein – Steine sollten Sie möglichst abziehen.'],
-      ['Ist 14 Karat Gold dasselbe wie 585er Gold?', 'Ja. 14 Karat entsprechen rechnerisch 58,3 % Gold; in Deutschland wird der Feingehalt mit 585 gestempelt.'],
-      ['Was ist ein 585er Goldarmband wert?', 'Der Wert ergibt sich aus Gewicht × 0,585 × Goldpreis pro Gramm. Ein 585er Armband mit 10 g enthält 5,85 g Feingold. Wiegen Sie das Armband und geben Sie das Gewicht im Rechner oben ein; Ankäufer zahlen davon einen Teil.']
+      ['Was ist 585 Gold wert?', 'Bei einem Feingoldpreis von 110 € je Gramm ist ein Gramm 585er Gold 64,35 € wert. 10 g Schmuck kommen damit auf 643,50 € Materialwert, ein Ankäufer zahlt davon 78 bis 93 %, also rund 502 bis 598 €.'],
+      ['Ist 14 Karat dasselbe wie 585er Gold?', 'Praktisch ja. 14 Karat sind 14 von 24 Teilen Gold, also 58,3 %. Der deutsche Stempel 585 legt 58,5 % fest. Für den Wert rechnen Sie beide gleich.'],
+      ['Wie viel ist ein 585er Goldring mit 5 g wert?', 'Der Ring enthält 2,93 g Feingold. Bei 110 € je Gramm Feingold sind das 321,75 € Materialwert, beim Ankauf je nach Händler etwa 251 bis 299 €.'],
+      ['Was ist ein 585er Goldarmband wert?', 'Gliederarmbänder aus 585er Gold wiegen meist 5 bis 15 g. Ein Armband mit 12 g enthält 7,02 g Feingold, bei 110 € je Gramm also 772,20 € Materialwert.'],
+      ['Ist 585er Weißgold weniger wert als Gelbgold?', 'Nein. Beide enthalten 58,5 % Gold. Die weiße Rhodiumschicht vieler Weißgoldringe wiegt nur Bruchteile eines Gramms und zählt nicht.']
     ]
   },
   {
     slug: '750-gold-wert',
     nav: '750er Gold',
     tile: '18 Karat · 75 % Gold',
-    keywords: '750 gold preis 8.100 (KD 29) · goldpreis 750 3.600 (KD 20) · 750 gold wert 2.400 (KD 26) · goldpreis 750 pro gramm 1.000 (KD 22) · 18 karat gold wert 480 (KD 23) · weißgold wert 480 (KD 10) · 750 gold rechner 20',
-    title: '750 Gold Preis pro Gramm heute – 18 Karat Wert berechnen',
-    description: 'Was ist 750er Gold (18 Karat) wert? Gewicht eingeben und den Goldwert mit aktuellem Kurs sehen – auch für 750er Weißgold, Uhren und Markenschmuck.',
-    h1: '750 Gold Wert: Was ist 750er Gold (18 Karat) heute wert?',
-    intro: '750er Gold besteht zu drei Vierteln aus reinem Gold und entspricht 18 Karat. Es ist der Feingehalt für hochwertigen Schmuck, Uhrengehäuse und viele Weißgold-Stücke.',
+    keywords: '750 gold preis 12.100 (KD 1) · goldpreis 750 aktuell 3.600 · 750 gold wert 2.400 (KD 0) · 750 goldpreis pro gramm 1.900 · goldpreis 750 gold 1.000 · 18k gold preis 1.000 · 18 karat gold wert 480 · weißgold wert 480 (DataForSEO 12/2026)',
+    title: '750 Gold Preis pro Gramm heute: 18 Karat berechnen',
+    description: 'Aktueller 750 Gold Preis pro Gramm in Euro für 18 Karat Gelb- und Weißgold. Mit Rechner, Werten nach Gewicht und Ankaufs-Richtwert.',
+    h1: '750 Gold Preis: Was ist 18 Karat Gold pro Gramm wert?',
+    intro: '750er Gold besteht zu drei Vierteln aus Feingold, 1 Gramm ist heute {goldq750} wert. Goldene Uhrengehäuse, Brillantringe und Schmuck aus Italien tragen meist diesen Stempel.',
     calc: { type: 'gold', preset: '750', weight: 10 },
     example: { fineness: '750', metal: 'gold' },
     sections: [
-      { h: 'So berechnen Sie den Wert von 750er Gold', html: how('750') },
       {
-        h: 'Goldpreis 750 pro Gramm',
-        html: `<p>Aktuell ist ein Gramm 750er Gold (18 Karat) als Material <strong data-price="g750">–</strong> wert. Das ist der Goldpreis pro Gramm Feingold multipliziert mit ${de(Number('750') / 1000)}. Ankäufer zahlen davon einen Teil – die Tabelle oben zeigt Materialwert und Ankaufs-Richtwert für verschiedene Gewichte. Alle Feingehalte im Vergleich finden Sie unter <a href="/goldpreis-pro-gramm/">Goldpreis pro Gramm</a>.</p>`,
+        h: 'Goldpreis 750 aktuell: Preis pro Gramm',
+        html: `<p>Ein Gramm 750er Gold ist heute <strong data-price="goldq750">–</strong> wert, gerechnet als <a href="/goldpreis-pro-gramm/">Feingoldpreis pro Gramm</a> mal 0,75. Beim Verkauf von Schmuck zahlen Ankäufer ${band('goldMid')} davon: <span data-price="goldq585">–</span> bis <span data-price="goldq698">–</span> je Gramm.</p>
+<p>Gegenüber <a href="/585-gold-wert/">585er Gold</a> steckt in jedem Gramm 28 % mehr Feingold. Eine Kette mit 20 g enthält 15 g Feingold statt 11,7 g bei 585er Gold.</p>`
       },
       {
-        h: '18 Karat Gold Wert',
-        html: `<p>18 von 24 Karat entsprechen genau 75 % Gold – deshalb der Stempel <strong>750</strong>, international auch <strong>18K</strong>. 750er Gold ist weicher und farbintensiver als <a href="/585-gold-wert/">585er Gold</a> und wird vor allem für Schmuck mit Edelsteinen, Trauringe gehobener Preisklassen und Uhrengehäuse verwendet.</p>`
+        h: 'Uhren und Markenschmuck aus 18 Karat',
+        html: `<p>Goldene Gehäuse von Schweizer Uhren sind meist aus 18 Karat Gold. Für den Materialwert zählt nur das Gold: Uhrwerk, Glas, Zifferblatt und ein Lederband werden nicht mitgewogen. Eine funktionierende Markenuhr ist als Uhr meist mehr wert als ihr Gehäuse als Altgold. Lassen Sie sie deshalb zuerst bei einem Uhrenhändler schätzen.</p>
+<p>Dasselbe gilt für signierten Schmuck bekannter Juweliere. Für unsignierte Ketten, Ringe und Bruchgold gilt der Materialwert aus dem Rechner.</p>`
       },
       {
-        h: 'Weißgold Wert: 750er Weißgold richtig bewerten',
-        html: `<p>Weißgold ist echtes Gold, das mit hellen Metallen wie Palladium oder Silber legiert ist. Viele Stücke sind zusätzlich <strong>rhodiniert</strong> – eine hauchdünne Schicht, die sie strahlend weiß macht, am Wert aber nichts ändert. Entscheidend ist der Stempel: 750er Weißgold enthält genauso 75 % Gold wie Gelbgold. Weißgold gibt es auch als 585er Legierung.</p>
-<p>Bei Markenschmuck und Uhren kann der Wiederverkaufswert deutlich über dem reinen Goldwert liegen. Lassen Sie solche Stücke vor dem Einschmelzen einschätzen.</p>`
+        h: 'Weißgold 750: gleicher Goldwert, andere Beimischung',
+        html: `<p>Weißgold ist echtes Gold, legiert mit Palladium, Silber oder Nickel. Die meisten Stücke sind zusätzlich <strong>rhodiniert</strong>: Eine hauchdünne Rhodiumschicht macht sie strahlend weiß. 750er Weißgold enthält dieselben 75 % Gold wie Gelbgold und wird gleich bewertet. Weißgold gibt es auch als 585er Legierung, dann gilt der niedrigere Preis.</p>`
       },
       {
-        h: '750er Goldarmband und Schmuck: Preis nach Gewicht',
-        html: `<p>Ein 750er Goldarmband wiegt meist 5 bis 20 g, ein Collier oder eine schwere Kette auch deutlich mehr. Der Materialwert ergibt sich aus Gewicht × 0,75 × Goldpreis pro Gramm. Wiegen Sie das Stück, ziehen Sie Edelsteine grob ab und geben Sie das Gewicht im Rechner oben ein. Zum Vergleich: <a href="/585-gold-wert/">585er Gold</a> enthält pro Gramm nur 58,5 % Gold.</p>`
+        h: 'Stempel 750, 18K und Adlerkopf: so erkennen Sie 18 Karat',
+        html: `<p>Deutscher Schmuck trägt die Zahl <strong>750</strong>, englischer und amerikanischer <strong>18K</strong> oder <strong>18 ct</strong>. Italienischer Schmuck hat neben 750 oft ein Herstellerzeichen mit Stern, Nummer und Provinzkürzel, etwa „AR“ für Arezzo. In Frankreich steht für 18 Karat ein kleiner Adlerkopf als Punze.</p>
+<p>Steht nur „18K GP“ oder „18K HGE“ auf dem Stück, ist es vergoldet. Mehr Stempel erklärt die Seite <a href="/gold-stempel-bedeutung/">Goldstempel</a>.</p>`
       }
     ],
     faq: [
-      ['Wie viel ist 1 Gramm 750er Gold wert?', 'Ein Gramm 750er Gold enthält 0,75 g Feingold, also drei Viertel des Goldpreises pro Gramm. Den aktuellen Wert sehen Sie in der Tabelle oben.'],
-      ['Ist 750er Gold 18 Karat?', 'Ja. 750er Gold besteht zu 75 % aus Gold, das entspricht 18 von 24 Karat.'],
-      ['Ist Weißgold weniger wert als Gelbgold?', 'Nein. Bei gleichem Feingehalt enthält Weißgold genauso viel Gold. 750er Weißgold hat denselben Goldwert wie 750er Gelbgold.'],
-      ['Was ist ein 750er Goldarmband wert?', 'Der Wert ergibt sich aus Gewicht × 0,75 × Goldpreis pro Gramm. Ein 750er Armband mit 10 g enthält 7,5 g Feingold. Geben Sie das Gewicht im Rechner oben ein, um den aktuellen Betrag zu sehen.']
+      ['Was kostet 1 Gramm 750er Gold?', 'Der Materialwert ist der Feingoldpreis mal 0,75. Bei 110 € je Gramm Feingold sind das 82,50 €, beim Ankauf von Schmuck rund 64 bis 77 €.'],
+      ['Ist 750er Gold 18 Karat?', 'Ja. 18 von 24 Teilen sind Gold, genau 75 %. Im Ausland steht dafür 18K oder 18 ct, in Frankreich ein Adlerkopf als Punze.'],
+      ['Was ist eine 750er Goldkette mit 20 g wert?', '20 g enthalten 15 g Feingold. Bei 110 € je Gramm ergibt das 1.650 € Materialwert, Ankäufer zahlen davon rund 1.287 bis 1.535 €.'],
+      ['Zahlt ein Ankäufer für eine 18-Karat-Uhr nur den Goldwert?', 'Ein Edelmetallankäufer ja, er wiegt nur das Gehäuse. Ein Uhrenhändler bewertet Marke, Modell und Zustand und zahlt für funktionierende Markenuhren meist deutlich mehr.']
     ]
   },
   {
@@ -690,7 +690,7 @@ module.exports = [
     title: 'Britannia Gold: Wert heute in Euro, 1 bis 1/10 Unze',
     description: 'Was ist eine Britannia aus Gold wert? Aktueller Goldwert der britischen Anlagemünze, Unterschiede alter und neuer Jahrgänge und was Händler zahlen.',
     h1: 'Britannia Gold: Was ist die Münze heute wert?',
-    intro: 'Die Britannia der Royal Mint enthält pro Unzen-Münze 31,1035 g Feingold. Jahrgänge bis 2012 bestehen aus 22-karätigem Gold und wiegen 34,05 g, seit 2013 aus Feingold mit 31,1035 g Gesamtgewicht.',
+    intro: 'Die Britannia der Royal Mint enthält pro Unzen-Münze 31,1035 g Feingold. Jahrgänge bis 2012 bestehen aus 22-karätigem Gold und wiegen 34,05 g, seit 2013 aus Feingold (999,9).',
     calc: { type: 'coins', preset: 'britannia' },
     sections: [
       { h: 'Britannia: Daten und Größen', html: `<p>Eine Britannia zu 1 Unze enthält 31,1 g Feingold und ist heute rund <span data-price="goldozv">–</span> wert (reiner Goldwert).</p>
@@ -861,7 +861,7 @@ module.exports = [
       },
       {
         h: '800 Silber und Silberbesteck',
-        html: `<p>Deutsches Silberbesteck ist häufig mit <strong>800</strong> gestempelt, oft zusammen mit Halbmond und Krone. Es enthält 80 % Silber. Für den Wert zählt das Gesamtgewicht; bei Messern betrachten Sie den Griff getrennt, denn die Klinge ist aus Stahl und der Griff mit Füllmasse gefüllt. Ausführlich: <a href="/silberbesteck-wert/">Silberbesteck bewerten und verkaufen</a>. Für Münzen gibt es den Rechner für <a href="/silbermuenzen-wert/">Silbermünzen</a>.</p>`
+        html: `<p>Deutsches Silberbesteck ist häufig mit <strong>800</strong> gestempelt, oft zusammen mit Halbmond und Krone. Es enthält 80 % Silber. Für den Wert zählt das Gesamtgewicht; bei Messern betrachten Sie den Griff getrennt, denn die Klinge ist meist aus Stahl und der Hohlgriff oft mit Kitt beschwert. Ausführlich: <a href="/silberbesteck-wert/">Silberbesteck bewerten und verkaufen</a>. Für Münzen gibt es den Rechner für <a href="/silbermuenzen-wert/">Silbermünzen</a>.</p>`
       },
       {
         h: 'Echtes Silber oder versilbert?',
@@ -1097,15 +1097,15 @@ module.exports = [
     title: '5 DM Münzen Wert: Tabelle für Silberadler und Gedenkmünzen',
     description: 'Was sind 5-DM-Münzen wert? Tabelle mit Silberwert für Silberadler und silberne Gedenkmünzen, welche Stücke kein Silber enthalten und Hinweise zu Sammlerwerten.',
     h1: '5 DM Münzen Wert: Was ist mein 5-Mark-Stück heute wert?',
-    intro: 'Der silberne 5-DM-Adler bis 1974 und die Gedenkmünzen bis 1979 wiegen 11,2 g und enthalten 7 g Feinsilber (625er). Spätere 5-DM-Stücke bestehen aus Kupfernickel und haben keinen Silberwert.',
+    intro: 'Der silberne 5-DM-Adler bis 1974 und die Gedenkmünzen bis 1978 wiegen 11,2 g und enthalten 7 g Feinsilber (625er). Spätere 5-DM-Stücke bestehen aus Kupfernickel und haben keinen Silberwert.',
     calc: { type: 'silvercoins', preset: '5dm-adler' },
     sections: [
       { h: '5 DM Münzen: Wert-Tabelle', html: `<p>Ein silberner 5-DM-Adler oder eine 5-DM-Gedenkmünze aus Silber ist heute rund <span data-price="silverq7000">–</span> wert (Silberwert).</p>
 <div class="table-wrap"><table><thead><tr><th>Ausgabe</th><th>Silber</th><th class="num">Fein</th><th class="num">Wert heute</th></tr></thead><tbody><tr><td>5 DM Silberadler 1951–1974</td><td>625er, 11,2&nbsp;g</td><td class="num">7,0 g</td><td class="num"><span data-price="silverq7000">–</span></td></tr><tr><td>5 DM Gedenkmünzen 1952–1979</td><td>625er, 11,2&nbsp;g</td><td class="num">7,0 g</td><td class="num"><span data-price="silverq7000">–</span></td></tr><tr><td>5 DM Kursmünze ab 1975</td><td>keins</td><td class="num">–</td><td class="num">–</td></tr><tr><td>5 DM Gedenkmünzen ab 1979 (Otto Hahn)</td><td>keins</td><td class="num">–</td><td class="num">–</td></tr></tbody></table></div>` },
-      { h: 'Welche 5-DM-Münzen sind aus Silber?', html: `<p>Silber enthalten der 5-DM-Adler bis zum Jahrgang 1974 und die Gedenkmünzen bis 1979. Die Otto-Hahn-Münze von 1979 ist dagegen bereits aus Kupfernickel, ebenso alle späteren Stücke. Ein Test ist das Gewicht: Silberne Stücke wiegen 11,2 g, Kupfernickel-Münzen 10 g. Einige Jahrgänge und Prägestätten, etwa der Gedenkmünzen von 1952 und 1957, sind bei Sammlern deutlich mehr wert als ihr Silber.</p>` },
+      { h: 'Welche 5-DM-Münzen sind aus Silber?', html: `<p>Silber enthalten der 5-DM-Adler bis zum Jahrgang 1974 und die Gedenkmünzen bis 1978. Die Otto-Hahn-Münze von 1979 ist dagegen bereits aus Kupfernickel, ebenso alle späteren Stücke. Ein Test ist das Gewicht: Silberne Stücke wiegen 11,2 g, Kupfernickel-Münzen 10 g. Einige Jahrgänge und Prägestätten, etwa der Gedenkmünzen von 1952 und 1957, sind bei Sammlern deutlich mehr wert als ihr Silber.</p>` },
       { h: '5 Mark aus dem Kaiserreich', html: `<p>Die 5-Mark-Stücke aus dem Kaiserreich (1871–1918) sind eine andere Münze: Sie bestehen aus 900er Silber und enthalten 25 g Feinsilber, rund <span data-price="silverq25000">–</span> Silberwert. Wählen Sie diese Münze im Rechner aus der Liste. Weitere Silbermünzen finden Sie im <a href="/silbermuenzen-wert/">Silbermünzen-Rechner</a> und unter <a href="/10-dm-silbermuenzen-wert/">10 DM Silbermünzen</a>.</p>` }
     ],
-    faq: [['Wie viel Silber ist in einem 5-DM-Stück?','Der 5-DM-Silberadler und die silbernen Gedenkmünzen bis 1979 enthalten je 7 g Feinsilber.'],['Sind alle 5-DM-Münzen aus Silber?','Nein. Die Kursmünze ab 1975 und die Gedenkmünzen ab der Otto-Hahn-Münze von 1979 bestehen aus Kupfernickel.'],['Kann man 5-DM-Münzen noch umtauschen?','Ja, die Bundesbank tauscht DM-Münzen zeitlich unbegrenzt zum Kurs von 1,95583 DM je Euro. Silberstücke sind beim Silberankauf meist mehr wert.']]
+    faq: [['Wie viel Silber ist in einem 5-DM-Stück?','Der 5-DM-Silberadler und die silbernen Gedenkmünzen bis 1978 enthalten je 7 g Feinsilber.'],['Sind alle 5-DM-Münzen aus Silber?','Nein. Die Kursmünze ab 1975 und die Gedenkmünzen ab der Otto-Hahn-Münze von 1979 bestehen aus Kupfernickel.'],['Kann man 5-DM-Münzen noch umtauschen?','Ja, die Bundesbank tauscht DM-Münzen zeitlich unbegrenzt zum Kurs von 1,95583 DM je Euro. Silberstücke sind beim Silberankauf meist mehr wert.']]
   },
   {
     slug: '10-dm-silbermuenzen-wert',
@@ -1135,7 +1135,7 @@ module.exports = [
     title: 'Schilling Silbermünzen Wert: 25, 50, 100 und 500 Schilling',
     description: 'Was sind österreichische Schilling-Silbermünzen wert? Silberwert für 10, 25, 50, 100 und 500 Schilling als Tabelle nach Jahrgang und aktuellem Silberkurs.',
     h1: 'Schilling Silbermünzen Wert: Was sind 100 und 50 Schilling wert?',
-    intro: 'Österreich gab von 1955 bis 2001 zahlreiche Gedenkmünzen aus Silber aus: Eine 100-Schilling-Münze enthält je nach Jahrgang 15,36 oder 18 g Feinsilber, eine 500-Schilling-Münze 22,2 g.',
+    intro: 'Österreich gab von 1955 bis 2001 zahlreiche Gedenkmünzen aus Silber aus: Eine 100-Schilling-Münze enthält je nach Jahrgang 15,36 oder 18 g Feinsilber, eine 500-Schilling-Münze ab 1983 22,2 g.',
     calc: { type: 'silvercoins', preset: 's100-640' },
     sections: [
       { h: 'Schilling-Silbermünzen: Wert-Tabelle', html: `<p>Eine 100-Schilling-Silbermünze ist je nach Jahrgang heute rund <span data-price="silverq15360">–</span> bis <span data-price="silverq18000">–</span> wert (Silberwert).</p>
@@ -1588,33 +1588,43 @@ module.exports = [
     nav: '900er Gold',
     inNav: false,
     tile: '21,6 Karat · 90 % Gold',
-    keywords: '900 gold preis 720 (KD 8–26) · gold 900 preis 590 · 900 gold 210 · 900er gold wert · 21,6 karat gold',
-    title: '900 Gold Wert: Preis pro Gramm heute – 21,6 Karat',
-    description: 'Was ist 900er Gold wert? Gewicht eingeben und den Wert mit aktuellem Goldpreis sehen – für Goldmünzen, Zahngold und Altgold mit 900-Stempel.',
-    h1: '900 Gold Wert: Was ist 900er Gold heute wert?',
-    intro: '900er Gold enthält 90 % reines Gold, das sind 21,6 Karat. Geben Sie das Gewicht ein und Sie sehen sofort den Materialwert nach aktuellem Goldkurs.',
+    keywords: '900 gold preis 880 (KD 0) · gold 900 preis 590 · 900 gold 210 · 900er gold wert · 21,6 karat gold',
+    title: '900 Gold Preis pro Gramm heute: Münzgold berechnen',
+    description: 'Aktueller Preis für 900er Gold pro Gramm in Euro. Rechner für Münzgold mit 21,6 Karat: 20 Mark, Vreneli, 20 Francs und Altgold mit 900-Stempel.',
+    h1: '900 Gold: Was ist Münzgold mit 21,6 Karat wert?',
+    intro: '900er Gold enthält 90 % Feingold und steckt vor allem in historischen Goldmünzen wie 20 Mark oder Vreneli. 1 Gramm ist heute {goldq900} wert.',
     calc: { type: 'gold', preset: '900', weight: 10 },
     example: { fineness: '900', metal: 'gold' },
     sections: [
-      { h: 'So berechnen Sie den Wert von 900er Gold', html: how('900') },
       {
         h: 'Goldpreis 900 pro Gramm',
-        html: `<p>Aktuell ist ein Gramm 900er Gold als Material <strong data-price="g900">–</strong> wert. Das ist der Goldpreis pro Gramm Feingold multipliziert mit 0,9. Ankäufer zahlen davon nur einen Teil – die Tabelle oben zeigt Materialwert und Ankaufs-Richtwert für verschiedene Gewichte. Alle Feingehalte im Vergleich finden Sie unter <a href="/goldpreis-pro-gramm/">Goldpreis pro Gramm</a>.</p>`,
+        html: `<p>Ein Gramm 900er Gold ist heute <strong data-price="goldq900">–</strong> wert. Für gängige Münzen und Altgold mit diesem Feingehalt zahlen Ankäufer ${band('goldHigh')} des Materialwerts, also <span data-price="goldq765">–</span> bis <span data-price="goldq864">–</span> je Gramm. Die übrigen 10 % der Legierung sind fast immer Kupfer.</p>`
       },
       {
-        h: 'Wo kommt 900er Gold vor?',
-        html: `<p>900er Gold besteht zu 90 % aus Gold, der Rest ist meist Kupfer. Diese Legierung ist hart und wurde deshalb lange für Umlaufmünzen aus Gold verwendet. Typische Beispiele sind die <a href="/20-mark-gold-wert/">20-Mark-Stücke des Kaiserreichs</a> und das <a href="/vreneli-wert/">Schweizer Vreneli</a>. Zahngold hat dagegen sehr unterschiedliche Feingehalte, oft unter 900 – Näheres im <a href="/zahngold-wert/">Zahngold-Rechner</a>.</p>
-<p>Bei Schmuck ist 900er Gold dagegen selten. Dort sind <a href="/333-gold-wert/">333</a>, <a href="/585-gold-wert/">585</a> und <a href="/750-gold-wert/">750</a> üblich. Weitere Münzen finden Sie im <a href="/goldmuenzen-wert/">Goldmünzen-Rechner</a>.</p>`
+        h: 'Welche Goldmünzen bestehen aus 900er Gold?',
+        html: `<p>Die Legierung war im 19. und frühen 20. Jahrhundert Standard für Umlaufmünzen aus Gold, weil sie härter ist als Feingold und sich weniger abnutzt.</p>
+<div class="table-wrap"><table><thead><tr><th>Münze</th><th class="num">Gewicht</th><th class="num">Feingold</th></tr></thead><tbody>
+<tr><td><a href="/20-mark-gold-wert/">20 Mark</a> Kaiserreich (1871–1915)</td><td class="num">7,965 g</td><td class="num">7,168 g</td></tr>
+<tr><td>10 Mark Kaiserreich</td><td class="num">3,982 g</td><td class="num">3,584 g</td></tr>
+<tr><td><a href="/vreneli-wert/">20 Franken Vreneli</a> (1897–1949)</td><td class="num">6,452 g</td><td class="num">5,806 g</td></tr>
+<tr><td>20 Francs Frankreich (Napoléon, Marianne)</td><td class="num">6,452 g</td><td class="num">5,806 g</td></tr>
+<tr><td>20 Dollar Double Eagle (USA)</td><td class="num">33,436 g</td><td class="num">30,093 g</td></tr>
+</tbody></table></div>
+<p>Krügerrand und Sovereign bestehen dagegen aus 916er Gold (<a href="/22-karat-gold-preis/">22 Karat</a>), der österreichische <a href="/dukat-gold-wert/">Dukat</a> aus 986er Gold.</p>`
       },
       {
-        h: 'Lohnt sich der Verkauf von 900er Gold?',
-        html: `<p>Bei 900er Gold ist der Goldanteil hoch, der Materialwert liegt also nah am Wert von Feingold. Bei Goldmünzen kann zusätzlich ein Sammlerwert über dem Materialwert liegen, vor allem bei seltenen Jahrgängen und gutem Zustand. Lassen Sie Münzen deshalb vor dem Verkauf von einem Münzhändler einschätzen. Wie Sie Angebote für Altgold vergleichen, zeigt der <a href="/goldankauf-rechner/">Goldankauf-Rechner</a>.</p>`
+        h: 'Wann eine Münze mehr bringt als ihr Goldwert',
+        html: `<p>Gängige Jahrgänge von 20 Mark, Vreneli und 20 Francs werden knapp über dem Goldwert gehandelt. Seltene Münzzeichen, kleine Auflagen und Stücke in Stempelglanz erzielen bei Münzhändlern deutlich mehr. Welche Jahrgänge das sind, steht auf den Seiten zu <a href="/20-mark-gold-wert/">20 Mark</a> und <a href="/vreneli-wert/">Vreneli</a>. Eine Übersicht aller Münzen bietet der <a href="/goldmuenzen-wert/">Goldmünzen-Rechner</a>.</p>`
+      },
+      {
+        h: '900-Stempel auf Schmuck: Gold, Platin oder Silber?',
+        html: `<p>Goldschmuck mit 900 ist selten. Häufiger steht die Zahl auf Platinschmuck (Pt 900, verbreitet in Japan) oder auf altem Münzsilber. Achten Sie darauf, ob neben der Zahl „Au“, „Pt“ oder „Ag“ steht. Platin rechnen Sie mit dem <a href="/platinpreis-pro-gramm/">Platinpreis</a>, Silber mit dem <a href="/silberrechner/">Silberrechner</a>.</p>`
       }
     ],
     faq: [
-      ['Wie viel ist 1 Gramm 900er Gold wert?', 'Ein Gramm 900er Gold enthält 0,9 g Feingold. Sein Materialwert ist also 90 % des aktuellen Goldpreises pro Gramm. Den genauen Betrag zeigt die Tabelle oben mit dem aktuellen Kurs.'],
-      ['Wie viel Karat hat 900er Gold?', '900er Gold entspricht 21,6 Karat. Der Wert ergibt sich aus 900 / 1.000 × 24.'],
-      ['Ist 900er Gold echtes Gold?', 'Ja. 900er Gold ist eine Goldlegierung mit 90 % Feingold, meist mit Kupfer. Vergoldeter Schmuck hat dagegen nur eine dünne Goldschicht und kaum Materialwert.']
+      ['Was ist 1 Gramm 900er Gold wert?', 'Bei 110 € je Gramm Feingold sind es 99 €. Ankäufer zahlen für Altgold dieses Feingehalts rund 84 bis 95 € je Gramm.'],
+      ['Wie viel Karat hat 900er Gold?', '21,6 Karat, gerechnet als 900 ÷ 1.000 × 24.'],
+      ['Wie viel Feingold steckt in einer 900er Goldmünze?', 'Gewicht mal 0,9. Ein 20-Mark-Stück mit 7,965 g enthält 7,168 g Feingold, ein Vreneli mit 6,452 g 5,806 g.']
     ]
   },
   {

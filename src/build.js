@@ -233,6 +233,8 @@ function bandImage(p) {
   if (/zahngold|altgold/.test(p.slug)) return ['altgold-tiegel', '55% 50%', 1, '50% 50%', 'bright'];
   return ['goldschmuck', '55% 55%', 1, '50% 50%', true];
 }
+// Intro is plain text; {key} becomes a live price slot (same keys as data-price), e.g. {goldq585}
+const introHtml = (t) => esc(t).replace(/\{(\w+)\}/g, '<b data-price="$1">–</b>');
 function band(p) {
   const pick = bandImage(p);
   const [img, pos, zoom = 1, origin = '50% 50%', light = false, m = {}] = pick || [];
@@ -244,7 +246,7 @@ function band(p) {
     (pick ? `<picture class="band-bg"><source type="image/webp" srcset="/assets/img/${img}-800.webp 800w, /assets/img/${img}-1600.webp 1600w" sizes="100vw">` +
     `<img src="/assets/img/${img}-1600.jpg" srcset="/assets/img/${img}-800.jpg 800w, /assets/img/${img}-1600.jpg 1600w" sizes="100vw" alt="" fetchpriority="high" decoding="async"${light ? ` class="${{ strong: 'tone-strong', blur: 'tone-blur', soft: 'tone-soft', bright: 'tone-bright', cool: 'tone-cool' }[light] || 'tone'}"` : ''} style="${imgStyle}"></picture>
 ` : '') +
-    `<div class="wrap band-in">${crumbs(p)}<h1>${h1}</h1><p>${esc(p.intro)}</p></div>
+    `<div class="wrap band-in">${crumbs(p)}<h1>${h1}</h1><p>${introHtml(p.intro)}</p></div>
 </section>`;
 }
 
@@ -380,7 +382,7 @@ for (const p of pages) {
     continue;
   }
   const withBand = BAND_PAGES.has(p.slug);
-  const body = `${withBand ? '' : `${crumbs(p)}\n<div class="hero"><h1>${esc(p.h1)}</h1><p>${esc(p.intro)}</p></div>`}
+  const body = `${withBand ? '' : `${crumbs(p)}\n<div class="hero"><h1>${esc(p.h1)}</h1><p>${introHtml(p.intro)}</p></div>`}
 ${p.calc ? form(p.calc) : ''}
 ${p.priceTable ? priceTable(p.priceTable) : ''}
 ${p.example ? exampleTable(p.example) : ''}

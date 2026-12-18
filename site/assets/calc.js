@@ -60,7 +60,7 @@
     { id: '5dm-adler', label: '5 DM Silberadler (1951–1974)', fineG: 7.0 },
     { id: '10dm-625', label: '10 DM (1987–1997, 625er)', fineG: 9.688 },
     { id: '10dm-925', label: '10 DM (1998–2001, 925er)', fineG: 14.338 },
-    { id: '5dm-gedenk', label: '5 DM Gedenkmünze (1952–1979, 625er)', fineG: 7.0 },
+    { id: '5dm-gedenk', label: '5 DM Gedenkmünze (1952–1978, 625er)', fineG: 7.0 },
     { id: '10dm-olympia', label: '10 DM Olympia 1972 (625er)', fineG: 9.6875 },
     { id: '5mark-kaiser', label: '5 Mark Kaiserreich (900er)', fineG: 25.0 },
     { id: 'mtt', label: 'Maria-Theresien-Taler (833er)', fineG: 23.389 },
