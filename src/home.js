@@ -20,7 +20,7 @@ module.exports = function homeBody(faqHtml) {
   <div class="wrap h-hero-grid">
     <div class="h-hero-text">
       <h1 class="h-title"><span class="h-eyebrow h-h1-kicker">Goldrechner<span class="hide-sm"> · kostenlos · ohne Anmeldung</span></span> <span class="line"><span>Was ist Ihr Gold</span></span> <span class="line"><span><em>heute</em> wert?</span></span></h1>
-      <p class="h-lead reveal">Gewicht eingeben, Stempel wählen – und sofort sehen, was Schmuck, Zahngold oder Münzen nach aktuellem <span class="nw">Börsenkurs wert sind.</span><span class="h-lead-bsp">Materialwert von <span class="nw">10&nbsp;g 585er Gold:</span> <span class="nw">derzeit rund <b data-price="goldq5850">–</b></span></span></p>
+      <p class="h-lead reveal">Gewicht eingeben, Stempel wählen, sofort sehen, was Schmuck, Zahngold oder Münzen nach aktuellem <span class="nw">Börsenkurs wert sind.</span><span class="h-lead-bsp">Materialwert von <span class="nw">10&nbsp;g 585er Gold:</span> <span class="nw">derzeit rund <b data-price="goldq5850">–</b></span></span></p>
       <p class="h-live reveal"><span class="live"><span class="dot"></span>Live</span><span class="m"><span class="k k-gold">Gold</span><b data-price="goldoz">–</b> <small data-price="gold"></small></span><span class="sep">·</span><span class="m"><span class="k k-silver">Silber</span><b data-price="silveroz">–</b> <small data-price="silver"></small></span></p>
     </div>
     <form class="h-calc reveal" id="rechner" data-calc="gold" novalidate>
@@ -58,7 +58,7 @@ module.exports = function homeBody(faqHtml) {
   <ol>
     <li class="reveal"><span class="h-num">01</span><h3>Wiegen</h3><p>Eine Küchenwaage reicht. Steine und Keramik möglichst abziehen.</p></li>
     <li class="reveal"><span class="h-num">02</span><h3>Stempel lesen</h3><p>333, 585 oder 750 steht meist innen im Ring oder am Verschluss.</p></li>
-    <li class="reveal"><span class="h-num">03</span><h3>Wert sehen</h3><p>Materialwert und Ankaufs-Richtwert erscheinen sofort – mit offener Annahme.</p></li>
+    <li class="reveal"><span class="h-num">03</span><h3>Wert sehen</h3><p>Materialwert und Ankaufs-Richtwert erscheinen sofort, die Annahme steht offen daneben.</p></li>
   </ol>
 </section>
 
@@ -93,8 +93,8 @@ module.exports = function homeBody(faqHtml) {
   <div class="h-head reveal"><p class="h-kicker">Ehrlich gerechnet</p><h2>Ein Richtwert, kein Lockangebot.</h2></div>
   <div class="h-trust-grid">
     <div class="reveal"><span class="h-stat">24×</span><h3>täglich aktueller Kurs</h3><p>Der Gold-Rechner nutzt den Börsenkurs für Feingold und Feinsilber in Euro. Unter jedem Ergebnis steht, von wann er ist.</p></div>
-    <div class="reveal"><span class="h-stat">2</span><h3>Werte statt einer Fantasiezahl</h3><p>Sie sehen den Materialwert und getrennt davon eine Spanne, was Ankäufer erfahrungsgemäß zahlen – samt der Annahme dahinter.</p></div>
-    <div class="reveal"><span class="h-stat">0</span><h3>Cookies und Tracking</h3><p>Der Goldwert wird direkt in Ihrem Browser berechnet. Geladen wird nur der aktuelle Kurs – Ihre Eingaben werden nicht übertragen.</p></div>
+    <div class="reveal"><span class="h-stat">2</span><h3>Werte statt einer Fantasiezahl</h3><p>Sie sehen den Materialwert und getrennt davon eine Spanne für den Ankauf, samt der Annahme dahinter.</p></div>
+    <div class="reveal"><span class="h-stat">0</span><h3>Cookies und Tracking</h3><p>Der Goldwert wird direkt in Ihrem Browser berechnet. Geladen wird nur der aktuelle Kurs, Ihre Eingaben werden nicht übertragen.</p></div>
   </div>
 </section>
 

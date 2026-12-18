@@ -28,18 +28,18 @@ module.exports = [
     title: 'Goldrechner: Was ist mein Gold wert? Sofort berechnen',
     description: 'Kostenloser Goldrechner mit aktuellen Goldpreisen: Gewicht und Feingehalt eingeben und den Goldwert von Altgold, Schmuck und Zahngold sofort sehen.',
     h1: 'Goldrechner: Was ist Ihr Gold heute wert?',
-    intro: 'Gewicht eingeben, Stempel wählen – und sofort sehen, was Schmuck, Zahngold oder Münzen nach aktuellem Börsenkurs wert sind.',
+    intro: 'Ein Gramm 585er Gold besteht zu 58,5 % aus Feingold, ein Gramm 333er zu einem Drittel. Der Goldrechner setzt Gewicht und Stempel von Schmuck, Zahngold und Münzen mit dem aktuellen Börsenkurs in Euro um.',
     calc: { type: 'gold', preset: '585', weight: 10 },
     sections: [],
     faq: [
-      ['Wie viel ist Gold wert?', 'Das hängt von Gewicht und Feingehalt ab. Ein Gramm reines Gold (999) ist so viel wert wie der aktuelle Goldpreis pro Gramm, ein Gramm 585er Gold 58,5 % davon, 333er Gold ein Drittel. Der Goldrechner oben rechnet es für Ihr Gewicht aus.'],
+      ['Wie viel ist Gold wert?', 'Das hängt von Gewicht und Feingehalt ab. Ein Gramm reines Gold (999) ist so viel wert wie der aktuelle Goldpreis pro Gramm, ein Gramm 585er Gold 58,5 % davon, 333er Gold ein Drittel. Bei einem Goldpreis von 110 € je Gramm Feingold (Beispiel) sind das für ein Gramm 585er Gold 64,35 € und für ein Gramm 333er Gold 36,63 €.'],
       ['Wie funktioniert der Goldrechner?', 'Sie geben das Gewicht und den Feingehalt (zum Beispiel 333, 585 oder 750) ein. Der Goldrechner multipliziert beides mit dem aktuellen Goldpreis pro Gramm und zeigt den Materialwert sowie einen unverbindlichen Ankaufs-Richtwert.'],
-      ['Kann ich mit dem Gold-Rechner auch Zahngold, Münzen und Silber berechnen?', 'Ja. Für Zahngold, Goldmünzen wie den Krügerrand und für Silber gibt es eigene Rechner mit passenden Einstellungen – zum Beispiel Keramikanteil bei Zahngold oder die Münze aus einer Liste. Alle Rechner finden Sie im Menü und unten auf jeder Seite.'],
+      ['Kann ich mit dem Gold-Rechner auch Zahngold, Münzen und Silber berechnen?', 'Ja. Für Zahngold, Goldmünzen wie den Krügerrand und für Silber gibt es eigene Rechner mit passenden Einstellungen, zum Beispiel Keramikanteil bei Zahngold oder die Münze aus einer Liste. Alle Rechner finden Sie im Menü und unten auf jeder Seite.'],
       ['Wie kann ich den Goldwert berechnen, wenn kein Stempel zu sehen ist?', 'Dann ist der Feingehalt unbekannt. Rechnen Sie zur Orientierung mit 333 und 585 und vergleichen Sie beide Werte. Den genauen Gehalt kann nur eine Prüfung beim Ankäufer oder Goldschmied feststellen.'],
       ['Wie genau ist der Goldrechner?', 'Der Materialwert ist so genau wie Gewicht, Feingehalt und Goldkurs. Der Ankaufs-Richtwert ist eine Spanne, weil jeder Ankäufer andere Abzüge hat. Ein verbindliches Angebot bekommen Sie nur vom Ankäufer nach Prüfung.'],
-      ['Warum ist der Goldpreis hier so viel niedriger als an der Börse?', 'Ist er nicht – er ist nur in einer anderen Einheit angegeben. Börsen und Finanzportale nennen den Preis je Feinunze (31,1035 g), wir rechnen ihn auf ein Gramm um, weil Schmuck in Gramm gewogen wird. Kostet die Unze zum Beispiel 3.500 €, ist ein Gramm Feingold rund 112,50 € wert. Oben auf der Seite stehen beide Werte nebeneinander.'],
+      ['Warum ist der Goldpreis hier so viel niedriger als an der Börse?', 'Der Preis ist derselbe, nur die Einheit unterscheidet sich: Börsen nennen ihn je Feinunze (31,1035 g), wir je Gramm, weil Schmuck in Gramm gewogen wird. Beide Werte stehen oben auf der Seite nebeneinander.'],
       ['Woher kommt der Goldpreis?', 'Wir verwenden den internationalen Spotpreis für Feingold und Feinsilber in Euro, aktualisieren ihn stündlich und gleichen ihn mit einer zweiten, unabhängigen Kursquelle ab. Unter jedem Ergebnis steht, von wann der Kurs ist.'],
-      ['Zahlt mir ein Ankäufer den angezeigten Börsenkurs?', 'Nein. Der Börsenkurs gilt für reines Feingold in großen Mengen. Für Schmuck und Altgold zahlen Ankäufer einen Teil davon, deshalb zeigt der Rechner zusätzlich eine Spanne als Richtwert.'],
+      ['Zahlt mir ein Ankäufer den angezeigten Börsenkurs?', 'Nein. Der Börsenkurs gilt für reines Feingold in großen Mengen. Für Schmuck und Altgold zahlen Ankäufer einen Teil davon. Der Rechner zeigt dafür zusätzlich eine Spanne als Richtwert.'],
       ['Ist dieser Rechner ein Angebot?', 'Nein. Wir kaufen kein Gold an. Der Rechner liefert nur einen unverbindlichen Richtwert zur Orientierung.']
     ]
   },
@@ -91,7 +91,7 @@ module.exports = [
     tile: 'Feinunze und Kilo',
     keywords: 'feinunze gold preis 3.600 (KD 14) · unze gold 14.800 (KD 58) · preis von einer unze gold 880 · goldpreis pro kilo · was kostet ein kg gold in euro 110 · was kostet heute eine feinunze gold 140',
     title: 'Goldpreis pro Unze heute: Feinunze und Kilo in Euro',
-    description: 'Was kostet eine Feinunze Gold heute? Goldpreis pro Unze und pro Kilo in Euro, dazu Werte für 1/10 bis 10 Unzen – live aktualisiert.',
+    description: 'Was kostet eine Feinunze Gold heute? Goldpreis pro Unze und pro Kilo in Euro, dazu Werte für 1/10 bis 10 Unzen, stündlich aktualisiert.',
     h1: 'Goldpreis pro Unze: Was kostet eine Feinunze Gold heute?',
     intro: 'An der Börse wird Gold in Feinunzen gehandelt. Hier sehen Sie den aktuellen Goldpreis pro Unze und pro Kilo in Euro.',
     calc: { type: 'gold', preset: '999', weight: '31,1035' },
@@ -115,14 +115,14 @@ module.exports = [
       },
       {
         h: 'Warum wird Gold in Unzen gehandelt?',
-        html: `<p>Die Feinunze ist die internationale Handelseinheit für Edelmetalle. Börsen und Banken nennen den Goldpreis deshalb je Unze in US-Dollar. Für Schmuck rechnet man besser in Gramm – unser <a href="/">Goldrechner</a> rechnet den Unzenpreis automatisch um.</p>`
+        html: `<p>Die Feinunze ist die internationale Handelseinheit für Edelmetalle. Börsen und Banken nennen den Goldpreis deshalb je Unze in US-Dollar. Für Schmuck rechnet man besser in Gramm: Der <a href="/">Goldrechner</a> setzt den Unzenpreis automatisch um.</p>`
       }
     ],
     faq: [
-      ['Was kostet eine Feinunze Gold heute?', 'Den aktuellen Preis in Euro zeigt die Tabelle auf dieser Seite. Er wird aus dem internationalen Börsenkurs berechnet und stündlich aktualisiert.'],
+      ['Was kostet eine Feinunze Gold heute?', 'Bei einem Börsenkurs von 3.400 € je Unze (Beispiel) kostet eine Feinunze 3.400 €, ein Gramm Feingold rund 109,31 €. Den aktuellen Preis zeigt die Tabelle. Er wird aus dem internationalen Börsenkurs berechnet und stündlich aktualisiert.'],
       ['Wie viel ist eine Unze Gold wert?', 'Eine Feinunze Gold ist so viel wert wie der aktuelle Goldpreis pro Unze. Beim Verkauf einer Anlagemünze oder eines Barrens zahlen Händler meist etwas weniger als diesen Börsenwert.'],
-      ['Warum ist der Goldpreis auf manchen Seiten so viel niedriger als an der Börse?', 'Meist ist er nur in einer anderen Einheit angegeben: Börsen nennen den Preis je Feinunze (31,1035 g), Rechner für Schmuck je Gramm. Ein Unzenpreis von 3.500 € entspricht rund 112,50 € pro Gramm.'],
-      ['Was kostet ein Kilo Gold in Euro?', 'Ein Kilogramm Feingold entspricht rund 32,15 Feinunzen. Den aktuellen Wert sehen Sie in der Tabelle oben in der Zeile „1 kg“.']
+      ['Warum ist der Goldpreis auf manchen Seiten so viel niedriger als an der Börse?', 'Meist liegt es nur an der Einheit: Börsen nennen den Preis je Feinunze (31,1035 g), Rechner für Schmuck je Gramm. Teilen Sie den Unzenpreis durch 31,1035, erhalten Sie den Preis pro Gramm.'],
+      ['Was kostet ein Kilo Gold in Euro?', 'Ein Kilogramm Feingold entspricht rund 32,15 Feinunzen. Bei 3.400 € je Unze (Beispiel) sind das rund 109.300 €. Den aktuellen Wert nennt die Tabelle in der Zeile „1 kg“.']
     ]
   },
   {
@@ -132,9 +132,9 @@ module.exports = [
     tile: 'Was zahlt der Ankäufer?',
     keywords: 'goldankauf rechner 9.900 (KD 14) · goldankauf preise 4.400 · goldankauf 18.100 (KD 65)',
     title: 'Goldankauf-Rechner: Was zahlt der Ankäufer für mein Gold?',
-    description: 'Goldankauf-Rechner: Was zahlen Ankäufer für Ihr Gold? Materialwert, realistische Spanne und so kalkulieren Goldankäufer ihren Preis.',
+    description: 'Goldankauf-Rechner: Was zahlen Ankäufer für Ihr Gold? Materialwert, Ankaufsspanne und so kalkulieren Goldankäufer ihren Preis.',
     h1: 'Goldankauf-Rechner: Was zahlt der Ankäufer für mein Gold?',
-    intro: 'Bevor Sie Gold verkaufen, sollten Sie wissen, was es wert ist – und was Ankäufer davon üblicherweise auszahlen. Dieser Goldankauf-Rechner zeigt beides.',
+    intro: 'Ein Gramm 585er Gold enthält 0,585 g Feingold. Davon zahlt der Ankäufer einen Teil, bei Schmuck und Altgold zwischen 78 und 93 %. Der Rechner nennt Materialwert und Ankaufsspanne für Ihr Gewicht.',
     calc: { type: 'gold', preset: '585', weight: 20 },
     sections: [
       {
@@ -146,7 +146,7 @@ module.exports = [
 <li><strong>Versand und Versicherung</strong> beim Ankauf per Post,</li>
 <li>die eigene <strong>Marge</strong>.</li>
 </ul>
-<p>Ein Blick in die veröffentlichten Ankaufspreise zeigt: Gute Ankäufer zahlen für Altgold rund 90 % des Materialwerts, einzelne etwas mehr, andere deutlich weniger. Für <a href="/goldmuenzen-wert/">Goldmünzen</a> und Barren liegt der Ankaufspreis meist noch näher am Goldpreis. Unser Rechner zeigt deshalb eine Spanne statt einer einzigen Zahl.</p>`
+<p>Für Altgold und Schmuck liegt die Auszahlung bei 78 bis 93 % des Materialwerts (Annahmen: <a href="/so-rechnen-wir/">So rechnen wir</a>). Bei <a href="/goldmuenzen-wert/">Goldmünzen</a> und Barren liegt der Ankaufspreis näher am Goldpreis. Der Rechner zeigt darum eine Spanne statt einer einzigen Zahl.</p>`
       },
       {
         h: 'Tipps für den Goldankauf',
@@ -156,17 +156,17 @@ module.exports = [
 <li><strong>Nach Feingehalt sortieren:</strong> Legen Sie 333er, 585er und 750er Gold getrennt. Gemischte Posten werden oft zum niedrigsten Feingehalt bewertet.</li>
 <li><strong>Münzen und Barren separat anbieten:</strong> Sie werden nah am Goldwert angekauft und sollten nicht im Schmuckposten verschwinden.</li>
 <li><strong>Sammlerwert prüfen:</strong> Markenschmuck, Antikes und seltene Münzen können mehr wert sein als ihr Gold.</li>
-<li><strong>Mehrere Angebote einholen:</strong> Die Unterschiede zwischen Ankäufern sind groß. Seriöse Anbieter nennen ihren Preis vorab und schicken Ware kostenlos zurück, wenn Sie ablehnen.</li>
-<li><strong>Ausweis bereithalten:</strong> Seriöse Ankäufer lassen sich in der Regel den Ausweis zeigen; bei Barzahlungen ab 2.000 € ist das nach dem Geldwäschegesetz vorgeschrieben.</li>
+<li><strong>Mehrere Angebote einholen:</strong> Die Unterschiede zwischen Ankäufern sind groß. Prüfen Sie, ob der Anbieter seinen Preis vorab nennt und die Ware bei Ablehnung kostenlos zurückschickt.</li>
+<li><strong>Ausweis bereithalten:</strong> Ankäufer lassen sich den Ausweis zeigen; bei Barzahlungen ab 2.000 € schreibt das Geldwäschegesetz es vor.</li>
 </ul>`
       },
       {
         h: 'Ankauf per Post oder im Laden?',
-        html: `<p>Beim <strong>Postankauf</strong> schicken Sie Ihr Gold versichert ein, es wird im Labor geprüft und Sie erhalten ein Angebot. Das ist bequem und oft günstig, weil Online-Ankäufer weniger Ladenkosten haben. Im <strong>Ladengeschäft</strong> sehen Sie die Prüfung direkt und erhalten das Geld sofort. Achten Sie in beiden Fällen auf transparente Preise je Feingehalt.</p>`
+        html: `<p>Beim <strong>Postankauf</strong> schicken Sie Ihr Gold versichert ein, es wird im Labor geprüft und Sie erhalten ein Angebot. Das ist bequem und oft günstig, weil Online-Ankäufer weniger Ladenkosten haben. Im <strong>Ladengeschäft</strong> sehen Sie die Prüfung direkt und erhalten das Geld sofort.</p>`
       }
     ],
     faq: [
-      ['Wie viel Prozent vom Goldpreis zahlen Ankäufer?', 'Das ist von Händler zu Händler verschieden und hängt vom Feingehalt ab. Unser Rechner zeigt eine geschätzte Spanne und nennt die zugrunde gelegte Annahme direkt unter dem Ergebnis.'],
+      ['Wie viel Prozent vom Goldpreis zahlen Ankäufer?', 'Das ist von Händler zu Händler verschieden und hängt vom Feingehalt ab. Für Schmuck und Altgold sind es 78 bis 93 % des Materialwerts, für Münzen und Barren mehr. Bei einem Materialwert von 1.000 € wären das 780 bis 930 € (Beispiel).'],
       ['Ist der Goldankauf-Rechner ein verbindliches Angebot?', 'Nein. Wir kaufen kein Gold an. Der Rechner hilft Ihnen, Angebote von Ankäufern einzuordnen.'],
       ['Muss ich beim Goldankauf Steuern zahlen?', 'Nach mehr als einem Jahr Haltedauer ist der Verkauf für Privatpersonen in der Regel steuerfrei. Die Einzelheiten stehen unter „Gold verkaufen“.']
     ]
@@ -179,7 +179,7 @@ module.exports = [
     title: 'Gold verkaufen: so bekommen Sie einen fairen Preis',
     description: 'Gold verkaufen ohne Verlust: Wert vorher berechnen, Ankäufer vergleichen, Fallen vermeiden. Mit Goldrechner, Ablauf in 5 Schritten und Steuer-Tipps.',
     h1: 'Gold verkaufen: so bekommen Sie einen fairen Preis',
-    intro: 'Wer Gold verkauft, sollte vorher wissen, was es wert ist. Rechnen Sie den Materialwert aus, vergleichen Sie mehrere Angebote – und erkennen Sie so sofort, ob ein Preis fair ist.',
+    intro: 'Rechnen Sie vor dem Verkauf den Materialwert aus: Gewicht × Feingehalt × Goldpreis pro Gramm. Mit zwei bis drei Angeboten vom selben Tag erkennen Sie, ob ein Preis fair ist.',
     calc: { type: 'gold', preset: '750', weight: 10 },
     sections: [
       {
@@ -187,8 +187,8 @@ module.exports = [
         html: `<ol>
 <li><strong>Sortieren:</strong> Legen Sie Schmuck nach Stempel getrennt (333, 585, 750). Münzen und Barren kommen extra, Zahngold ebenfalls.</li>
 <li><strong>Wiegen:</strong> Eine Küchen- oder Briefwaage genügt. Große Steine und Uhrwerke möglichst herausrechnen.</li>
-<li><strong>Wert berechnen:</strong> Mit dem Rechner oben sehen Sie Materialwert und eine realistische Ankaufs-Spanne. Für einen gemischten Posten nutzen Sie den <a href="/altgold-verkaufen/">Altgold-Rechner für mehrere Stücke</a>.</li>
-<li><strong>Angebote vergleichen:</strong> Holen Sie mindestens zwei bis drei Angebote ein – am besten am selben Tag, weil sich der Goldpreis täglich ändert.</li>
+<li><strong>Wert berechnen:</strong> Der Rechner oben zeigt Materialwert und Ankaufsspanne. Für einen gemischten Posten nutzen Sie den <a href="/altgold-verkaufen/">Altgold-Rechner für mehrere Stücke</a>.</li>
+<li><strong>Angebote vergleichen:</strong> Holen Sie mindestens zwei bis drei Angebote ein, am besten am selben Tag. Der Goldpreis ändert sich stündlich.</li>
 <li><strong>Verkaufen mit Beleg:</strong> Lassen Sie sich Gewicht, Feingehalt und Preis je Gramm schriftlich geben.</li>
 </ol>`
       },
@@ -205,8 +205,8 @@ module.exports = [
       },
       {
         h: 'Welcher Preis ist beim Goldverkauf fair?',
-        html: `<p>Ausgangspunkt ist der <strong>Materialwert</strong>: Gewicht × Feingehalt × <a href="/goldpreis-pro-gramm/">Goldpreis pro Gramm</a>. Ankäufer zahlen davon einen Teil, weil sie das Gold prüfen, einschmelzen und scheiden lassen – die Unterschiede zwischen Anbietern sind groß. Wie Ankäufer im Detail kalkulieren und wie viel Prozent sie üblicherweise zahlen, zeigt der <a href="/goldankauf-rechner/">Goldankauf-Rechner</a>.</p>
-<p>Ein seriöses Angebot nennt den Feingehalt, das Gewicht und den Preis je Gramm. Wird nur ein Gesamtbetrag genannt, fragen Sie nach.</p>`
+        html: `<p>Ausgangspunkt ist der <strong>Materialwert</strong>: Gewicht × Feingehalt × <a href="/goldpreis-pro-gramm/">Goldpreis pro Gramm</a>. Ankäufer zahlen davon einen Teil, weil sie das Gold prüfen, einschmelzen und scheiden lassen. Die Unterschiede zwischen Anbietern sind groß. Wie Ankäufer im Detail kalkulieren und wie viel Prozent sie üblicherweise zahlen, zeigt der <a href="/goldankauf-rechner/">Goldankauf-Rechner</a>.</p>
+<p>Ein Angebot sollte Feingehalt, Gewicht und Preis je Gramm nennen. Steht nur ein Gesamtbetrag darin, fragen Sie nach.</p>`
       },
       {
         h: 'Nicht alles einschmelzen lassen',
@@ -214,11 +214,11 @@ module.exports = [
       }
     ],
     faq: [
-      ['Wo verkaufe ich Gold am besten?', 'Dort, wo Sie den Preis je Gramm und Feingehalt vorher erfahren und mehrere Angebote vergleichen können – im Ladengeschäft oder online per Post. Für Goldmünzen und Barren ist ein Münzhändler oft die beste Wahl, für Zahngold eine Scheideanstalt.'],
-      ['Wie viel bekomme ich für 1 Gramm Gold beim Verkauf?', 'Das hängt vom Feingehalt ab. Ein Gramm 585er Gold enthält 0,585 g Feingold; Ankäufer zahlen davon einen Teil des aktuellen Goldpreises. Der Rechner oben zeigt Materialwert und eine realistische Spanne für Ihr Gewicht.'],
+      ['Wo verkaufe ich Gold am besten?', 'Dort, wo Sie den Preis je Gramm und Feingehalt vorher erfahren und mehrere Angebote vergleichen können, im Ladengeschäft oder online per Post. Für Goldmünzen und Barren ist ein Münzhändler oft die beste Wahl, für Zahngold eine Scheideanstalt.'],
+      ['Wie viel bekomme ich für 1 Gramm Gold beim Verkauf?', 'Das hängt vom Feingehalt ab. Ein Gramm 585er Gold enthält 0,585 g Feingold; Bei einem Goldpreis von 110 € je Gramm Feingold (Beispiel) sind das 64,35 € Materialwert. Ankäufer zahlen davon 78 bis 93 %, also 50,19 bis 59,85 €.'],
       ['Muss ich Steuern zahlen, wenn ich Gold verkaufe?', 'Für Privatpersonen ist der Verkauf von physischem Gold in Deutschland nach einer Haltedauer von mehr als einem Jahr steuerfrei (§ 23 EStG). Bei kürzerer Haltedauer ist ein Gewinn steuerpflichtig, sofern alle privaten Veräußerungsgewinne des Jahres die Freigrenze von 1.000 € erreichen. Geerbtes Gold übernimmt die Haltedauer des Erblassers. Im Zweifel fragen Sie eine Steuerberatung.'],
-      ['Brauche ich beim Goldverkauf einen Ausweis?', 'Ankäufer verlangen in der Regel einen Ausweis. Bei Barzahlungen ab 2.000 € ist die Prüfung der Identität nach dem Geldwäschegesetz vorgeschrieben.'],
-      ['Ist es sicher, Gold online zu verkaufen?', 'Bei seriösen Anbietern ja: Achten Sie auf versicherten Versand, eine nachvollziehbare Prüfung im Labor, ein schriftliches Angebot vor der Auszahlung und eine kostenlose Rücksendung, wenn Sie ablehnen.']
+      ['Brauche ich beim Goldverkauf einen Ausweis?', 'Ankäufer verlangen einen Ausweis. Bei Barzahlungen ab 2.000 € ist die Prüfung der Identität nach dem Geldwäschegesetz vorgeschrieben.'],
+      ['Ist es sicher, Gold online zu verkaufen?', 'Ja, wenn der Anbieter versichert versendet, im Labor nachvollziehbar prüft, vor der Auszahlung ein schriftliches Angebot macht und bei Ablehnung kostenlos zurückschickt.']
     ]
   },
   {
@@ -228,19 +228,19 @@ module.exports = [
     tile: 'Ketten, Ringe, Armbänder',
     keywords: 'goldschmuck verkaufen 3.600 (KD 41) · schmuck verkaufen 1.900 (KD 13) · goldkette verkaufen · goldring verkaufen · wo verkaufe ich am besten goldschmuck 590 (KD 22) · verkauf von goldschmuck preis 320',
     title: 'Goldschmuck verkaufen: Was ist mein Schmuck wert?',
-    description: 'Goldschmuck verkaufen: Goldkette, Ring oder Armband bewerten, Steine und Markenwert richtig einschätzen und den besten Ankäufer finden – mit Goldrechner.',
+    description: 'Goldschmuck verkaufen: Goldkette, Ring oder Armband bewerten, Steine und Markenwert richtig einschätzen und den passenden Ankäufer finden. Mit Goldrechner.',
     h1: 'Goldschmuck verkaufen: Was ist mein Schmuck wert?',
-    intro: 'Ob Goldkette, Ring oder Armband: Der Rechner zeigt den Goldwert Ihres Schmucks nach Gewicht und Stempel. Darunter erfahren Sie, wann ein Stück mehr wert ist als sein Gold.',
+    intro: 'Ein Ring mit 4 g aus 585er Gold enthält 2,34 g Feingold. Der Rechner nennt den Goldwert von Kette, Ring oder Armband nach Gewicht und Stempel, darunter steht, wann ein Stück mehr wert ist als sein Gold.',
     calc: { type: 'gold', preset: '585', weight: 15 },
     sections: [
       {
         h: 'Goldwert oder Schmuckwert?',
-        html: `<p>Beim Ankauf zählt meist nur das Gold: Der Schmuck wird eingeschmolzen, bezahlt wird der <strong>Materialwert</strong> abzüglich der Kosten des Ankäufers. Das ist für defekte, unmoderne oder einfache Stücke der realistische Preis.</p>
-<p>Anders bei <strong>Markenschmuck, Antikem und Designerstücken</strong>: Hier kann der Wiederverkaufswert deutlich über dem Goldwert liegen. Solche Stücke sollten Sie bei einem Juwelier, einem Auktionshaus oder im Gebrauchtschmuck-Handel anbieten – und nicht einschmelzen lassen.</p>`
+        html: `<p>Beim Ankauf zählt meist nur das Gold: Der Schmuck wird eingeschmolzen, bezahlt wird der <strong>Materialwert</strong> abzüglich der Kosten des Ankäufers. Für defekte, unmoderne oder einfache Stücke ist das der übliche Preis.</p>
+<p>Anders bei <strong>Markenschmuck, Antikem und Designerstücken</strong>: Hier kann der Wiederverkaufswert deutlich über dem Goldwert liegen. Solche Stücke sollten Sie bei einem Juwelier, einem Auktionshaus oder im Gebrauchtschmuck-Handel anbieten, statt sie einschmelzen zu lassen.</p>`
       },
       {
         h: 'Goldkette verkaufen',
-        html: `<p>Den Stempel finden Sie meist am Verschluss oder an einem kleinen Plättchen daneben. Ketten wiegen je nach Machart sehr unterschiedlich: Hohl gearbeitete Ketten sehen schwer aus, enthalten aber wenig Gold. Wiegen Sie die Kette deshalb immer und rechnen Sie mit dem tatsächlichen Gewicht.</p>`
+        html: `<p>Den Stempel finden Sie meist am Verschluss oder an einem kleinen Plättchen daneben. Ketten wiegen je nach Machart sehr unterschiedlich: Hohl gearbeitete Ketten sehen schwer aus, enthalten aber wenig Gold. Wiegen Sie die Kette immer und rechnen Sie mit dem tatsächlichen Gewicht.</p>`
       },
       {
         h: 'Goldring verkaufen',
@@ -248,18 +248,18 @@ module.exports = [
       },
       {
         h: 'Schmuck mit Steinen',
-        html: `<p>Kleine Steine und Zirkonia werden beim Goldankauf in der Regel nicht bezahlt. Größere Diamanten oder Farbsteine können dagegen viel wert sein – lassen Sie sie vor dem Verkauf von einem Juwelier oder Gemmologen prüfen und gegebenenfalls ausfassen.</p>`
+        html: `<p>Kleine Steine und Zirkonia werden beim Goldankauf in der Regel nicht bezahlt. Größere Diamanten oder Farbsteine können dagegen viel wert sein. Lassen Sie sie vor dem Verkauf von einem Juwelier oder Gemmologen prüfen und gegebenenfalls ausfassen.</p>`
       },
       {
         h: 'Vergoldet ist nicht Gold',
-        html: `<p>Stempel wie <strong>GP</strong> (gold plated), <strong>GF</strong> (gold filled), <strong>RG</strong> (rolled gold), „vergoldet“ oder „Doublé“ bedeuten: Das Stück ist nur mit Gold überzogen – galvanisch hauchdünn (vergoldet, GP) oder als aufgewalzte Schicht (GF, RG, Doublé). Der Goldanteil ist dann sehr gering. Echtes Gold trägt in Deutschland meist einen Feingehalt wie 333, 585 oder 750.</p>
-<p>Steht auf goldfarbenem Schmuck <strong>925</strong> oder <strong>800</strong>, ist es vergoldetes Silber – bewerten Sie es mit dem <a href="/silberrechner/">Silberrechner</a>.</p>
+        html: `<p>Stempel wie <strong>GP</strong> (gold plated), <strong>GF</strong> (gold filled), <strong>RG</strong> (rolled gold), „vergoldet“ oder „Doublé“ bedeuten: Das Stück ist nur mit Gold überzogen: galvanisch hauchdünn (vergoldet, GP) oder als aufgewalzte Schicht (GF, RG, Doublé). Der Goldanteil ist dann sehr gering. Echtes Gold trägt in Deutschland meist einen Feingehalt wie 333, 585 oder 750.</p>
+<p>Steht auf goldfarbenem Schmuck <strong>925</strong> oder <strong>800</strong>, ist es vergoldetes Silber. Bewerten Sie es mit dem <a href="/silberrechner/">Silberrechner</a>.</p>
 <p>Wie Sie beim Verkauf vorgehen und welche Ankäufer es gibt, steht unter <a href="/gold-verkaufen/">Gold verkaufen</a>. Mehrere Stücke mit unterschiedlichem Stempel rechnen Sie mit dem <a href="/altgold-verkaufen/">Altgold-Rechner</a> zusammen.</p>`
       }
     ],
     faq: [
       ['Wo verkaufe ich am besten Goldschmuck?', 'Einfachen oder defekten Goldschmuck bei einem Goldankauf im Laden oder online, nachdem Sie mehrere Angebote verglichen haben. Markenschmuck und Antikes eher beim Juwelier, Auktionshaus oder im Gebrauchtschmuck-Handel, weil dort der Schmuckwert zählt.'],
-      ['Was ist eine Goldkette wert?', 'Das ergibt sich aus Gewicht und Feingehalt. Eine 585er Kette mit 10 g enthält 5,85 g Feingold. Geben Sie Gewicht und Stempel oben ein, um den aktuellen Wert zu sehen.'],
+      ['Was ist eine Goldkette wert?', 'Das ergibt sich aus Gewicht und Feingehalt. Eine 585er Kette mit 10 g enthält 5,85 g Feingold. Bei einem Goldpreis von 110 € je Gramm (Beispiel) sind das 643,50 € Materialwert, davon zahlt der Ankäufer einen Teil.'],
       ['Wie erkenne ich echten Goldschmuck?', 'Am Feingehaltsstempel wie 333, 585 oder 750. Fehlt der Stempel oder steht dort GP, GF, RG oder Doublé, ist es meist kein massives Gold. Sicher ist nur eine Prüfung beim Ankäufer oder Goldschmied.'],
       ['Bekomme ich für die Steine im Schmuck Geld?', 'Für kleine Steine und Zirkonia meist nicht. Größere Diamanten und Farbsteine sollten Sie vor dem Verkauf gesondert schätzen lassen.']
     ]
@@ -273,7 +273,7 @@ module.exports = [
     title: 'Altgold verkaufen: Altgold-Rechner für mehrere Stücke',
     description: 'Altgold verkaufen: Mit dem Altgold-Rechner mehrere Stücke mit unterschiedlichem Stempel zusammenrechnen und sehen, was Ankäufer dafür zahlen.',
     h1: 'Altgold verkaufen: Was ist mein Altgold wert?',
-    intro: 'Altgold besteht selten aus nur einem Feingehalt. Tragen Sie jedes Stück mit Gewicht und Stempel ein – der Rechner zählt alles zusammen und zeigt, was Ankäufer dafür ungefähr zahlen.',
+    intro: 'Altgold besteht selten aus nur einem Feingehalt: Ein Posten mischt oft 333er, 585er und 750er Stücke. Tragen Sie jedes Stück mit Gewicht und Stempel ein, der Rechner addiert die Werte zu einer Summe mit Ankaufsspanne.',
     calc: { type: 'mix' },
     sections: [
       {
@@ -282,18 +282,18 @@ module.exports = [
       },
       {
         h: 'Altgold richtig sortieren',
-        html: `<p>Sortieren Sie Ihr Altgold vor dem Verkauf nach Stempel: 333, 585 und 750 getrennt. Wird ein gemischter Posten ungeprüft angekauft, wird er oft zum niedrigsten Feingehalt bewertet – dann verschenken Sie Geld. Stücke ohne erkennbaren Stempel legen Sie extra; der Ankäufer prüft sie, zum Beispiel per Röntgenfluoreszenz.</p>`
+        html: `<p>Sortieren Sie Ihr Altgold vor dem Verkauf nach Stempel: 333, 585 und 750 getrennt. Wird ein gemischter Posten ungeprüft angekauft, wird er oft zum niedrigsten Feingehalt bewertet, und Sie verschenken Geld. Stücke ohne erkennbaren Stempel legen Sie extra. Der Ankäufer prüft sie, zum Beispiel per Röntgenfluoreszenz.</p>`
       },
       {
         h: 'So viel zahlen Ankäufer für Altgold',
-        html: `<p>Grundlage ist der Materialwert: Gewicht × Feingehalt × <a href="/goldpreis-pro-gramm/">Goldpreis pro Gramm</a>. Ankäufer ziehen davon Kosten für Prüfung, Scheidung und ihre Marge ab, deshalb zeigt der Rechner eine Spanne. Wie die Kalkulation im Detail aussieht, erklärt der <a href="/goldankauf-rechner/">Goldankauf-Rechner</a>; den Ablauf beim Verkauf finden Sie unter <a href="/gold-verkaufen/">Gold verkaufen</a>.</p>`
+        html: `<p>Grundlage ist der Materialwert: Gewicht × Feingehalt × <a href="/goldpreis-pro-gramm/">Goldpreis pro Gramm</a>. Ankäufer ziehen davon Kosten für Prüfung, Scheidung und ihre Marge ab, der Rechner zeigt dafür eine Spanne. Wie die Kalkulation im Detail aussieht, erklärt der <a href="/goldankauf-rechner/">Goldankauf-Rechner</a>; den Ablauf beim Verkauf finden Sie unter <a href="/gold-verkaufen/">Gold verkaufen</a>.</p>`
       }
     ],
     faq: [
-      ['Was ist Altgold wert?', 'So viel wie das enthaltene Feingold: Gewicht × Feingehalt × Goldpreis pro Gramm. Ankäufer zahlen davon einen Teil. Tragen Sie Ihre Stücke oben ein, um den aktuellen Wert zu sehen.'],
+      ['Was ist Altgold wert?', 'So viel wie das enthaltene Feingold: Gewicht × Feingehalt × Goldpreis pro Gramm. Ankäufer zahlen davon einen Teil. Bei 110 € je Gramm Feingold (Beispiel) sind 10 g 585er Altgold 643,50 € Materialwert.'],
       ['Wie viel bekomme ich für 1 Gramm Altgold?', 'Ein Gramm 585er Altgold enthält 0,585 g Feingold, ein Gramm 333er Altgold 0,333 g. Davon zahlen Ankäufer je nach Anbieter einen Teil des aktuellen Goldpreises.'],
-      ['Lohnt es sich, kleine Mengen Altgold zu verkaufen?', 'Oft ja, schon wenige Gramm sind beim heutigen Goldpreis einiges wert. Achten Sie bei kleinen Mengen auf Mindestgebühren und Versandkosten des Ankäufers.'],
-      ['Kann ich Zahngold zusammen mit Altgold verkaufen?', 'Viele Ankäufer nehmen beides an, bewerten Zahngold aber getrennt, weil die Legierungen anders sind. Geben Sie Zahngold deshalb separat an.']
+      ['Lohnt es sich, kleine Mengen Altgold zu verkaufen?', 'Ja. Schon 5 g 585er Gold enthalten 2,925 g Feingold, bei 110 € je Gramm (Beispiel) sind das 321,75 €. Achten Sie bei kleinen Mengen auf Mindestgebühren und Versandkosten des Ankäufers.'],
+      ['Kann ich Zahngold zusammen mit Altgold verkaufen?', 'Viele Ankäufer nehmen beides an, bewerten Zahngold aber getrennt, weil die Legierungen anders sind. Geben Sie es separat an.']
     ]
   },
   {
@@ -416,17 +416,17 @@ module.exports = [
     nav: '21 Karat Gold',
     inNav: false,
     keywords: '21 karat gold preis 3.600 (KD 21) · gold 21 karat preis 3.600 · arabisches gold 21 karat preis heute 880 · 875 gold',
-    title: '21 Karat Gold Preis heute pro Gramm – 875er Gold berechnen',
+    title: '21 Karat Gold Preis heute pro Gramm: 875er Gold berechnen',
     description: 'Was kostet 21 Karat Gold heute? Preis pro Gramm für 875er Gold nach aktuellem Kurs, Rechner für Ihr Gewicht und Hinweise zu arabischem Goldschmuck.',
     h1: '21 Karat Gold Preis: Was ist 875er Gold heute wert?',
-    intro: '21 Karat Gold ist vor allem als arabischer und orientalischer Goldschmuck verbreitet. Gewicht eingeben – der Rechner zeigt den Wert nach aktuellem Goldkurs.',
+    intro: '21 Karat Gold enthält 87,5 % Feingold und trägt den Stempel 875. Es steckt vor allem in arabischem und orientalischem Goldschmuck. Der Rechner setzt Ihr Gewicht mit dem aktuellen Goldkurs in Euro um.',
     calc: { type: 'gold', preset: '875', weight: 10 },
     example: { fineness: '875', metal: 'gold', weights: '1,5,10,20,50' },
     sections: [
-      { h: '21 Karat Gold: Preis pro Gramm', html: `<p><strong>Kurz gesagt:</strong> 1 Gramm 21 Karat Gold ist heute rund <span data-price="g875">–</span> wert (reiner Goldwert). 21 Karat bedeutet 21 von 24 Teilen Gold, also 87,5 % Feingold. Der Stempel lautet <strong>875</strong> oder <strong>21K</strong>.</p>
+      { h: '21 Karat Gold: Preis pro Gramm', html: `<p>1 Gramm 21 Karat Gold ist heute rund <span data-price="g875">–</span> wert (reiner Goldwert). 21 Karat bedeutet 21 von 24 Teilen Gold, also 87,5 % Feingold. Der Stempel lautet <strong>875</strong> oder <strong>21K</strong>.</p>
 <div class="table-wrap"><table><thead><tr><th>Karat</th><th>Stempel</th><th class="num">Goldanteil</th><th class="num">Wert je Gramm heute</th></tr></thead><tbody><tr><td>18&nbsp;Karat</td><td>750</td><td class="num">75,0 %</td><td class="num"><span data-price="g750">–</span></td></tr><tr><td>21&nbsp;Karat</td><td>875</td><td class="num">87,5 %</td><td class="num"><span data-price="g875">–</span></td></tr><tr><td>22&nbsp;Karat</td><td>916</td><td class="num">91,7 %</td><td class="num"><span data-price="g916">–</span></td></tr><tr><td>24&nbsp;Karat</td><td>999</td><td class="num">99,9 %</td><td class="num"><span data-price="g999">–</span></td></tr></tbody></table></div>` },
-      { h: 'Woher stammt 21 Karat Gold?', html: `<p>In Deutschland ist 21-karätiges Gold selten. Typisch ist es für Schmuck aus arabischen Ländern, Ägypten und Teilen Nordafrikas – etwa Armreifen, Ketten und Brautschmuck. Dort wird Schmuck meist nach Gewicht und Tageskurs gehandelt, zuzüglich eines Arbeitslohns. Hierzulande zählt beim Verkauf in der Regel nur der Goldgehalt.</p>` },
-      { h: '21 Karat Gold verkaufen', html: `<p>Ankäufer zahlen für 875er Gold einen Preis nah am Materialwert, weil der Goldanteil hoch ist. Prüfen Sie vorher den Stempel: Fehlt er, testet der Händler das Gold. Holen Sie mehrere Angebote ein und vergleichen Sie sie mit dem Wert aus dem Rechner. Mehr dazu unter <a href="/gold-verkaufen/">Gold verkaufen</a> und im <a href="/goldankauf-rechner/">Goldankauf-Rechner</a>. Für 22-karätigen Schmuck gibt es eine eigene Seite zum <a href="/22-karat-gold-preis/">22 Karat Gold Preis</a>.</p>` }
+      { h: 'Woher stammt 21 Karat Gold?', html: `<p>In Deutschland ist 21-karätiges Gold selten. Typisch ist es für Schmuck aus arabischen Ländern, Ägypten und Teilen Nordafrikas, etwa Armreifen, Ketten und Brautschmuck. Dort wird Schmuck meist nach Gewicht und Tageskurs gehandelt, zuzüglich eines Arbeitslohns. Hierzulande zählt beim Verkauf der Goldgehalt.</p>` },
+      { h: '21 Karat Gold verkaufen', html: `<p>Ankäufer zahlen für 875er Gold einen Preis nah am Materialwert, weil der Goldanteil hoch ist. Prüfen Sie vorher den Stempel: Fehlt er, testet der Händler das Gold. Den Ablauf beschreibt <a href="/gold-verkaufen/">Gold verkaufen</a>, die Kalkulation der <a href="/goldankauf-rechner/">Goldankauf-Rechner</a>. Für 22-karätigen Schmuck gibt es eine eigene Seite zum <a href="/22-karat-gold-preis/">22 Karat Gold Preis</a>.</p>` }
     ],
     faq: [['Wie viel Gold ist in 21 Karat?','21 Karat Gold besteht zu 87,5 % aus reinem Gold. Der Rest sind meist Silber und Kupfer.'],['Welcher Stempel steht auf 21 Karat Gold?','Üblich sind 875 oder 21K, bei arabischem Schmuck manchmal auch arabische Ziffern.'],['Ist 21 Karat mehr wert als 18 Karat?','Ja, pro Gramm. 21 Karat enthält 87,5 % Gold, 18 Karat (750) nur 75 %.']]
   },
@@ -435,55 +435,55 @@ module.exports = [
     nav: '22 Karat Gold',
     inNav: false,
     keywords: '22 karat gold preis 5.400 (KD 24) · preis 22 karat gold 2.400 · 22 karat gold 1.900 · türkisches gold 22 karat preis 880 · 916 gold',
-    title: '22 Karat Gold Preis heute pro Gramm – 916er Gold berechnen',
+    title: '22 Karat Gold Preis heute pro Gramm: 916er Gold berechnen',
     description: 'Was kostet 22 Karat Gold heute? Preis pro Gramm für 916er Gold nach aktuellem Kurs und Rechner für türkischen und indischen Goldschmuck sowie Münzen.',
     h1: '22 Karat Gold Preis: Was ist 916er Gold heute wert?',
-    intro: '22 Karat Gold steckt in türkischem und indischem Schmuck und in vielen Goldmünzen. Gewicht eingeben – der Rechner zeigt den Wert nach aktuellem Goldkurs.',
+    intro: '22 Karat Gold (Stempel 916) enthält rund 91,7 % Feingold. Es steckt in türkischem und indischem Schmuck und in Münzen wie Krügerrand und Sovereign. Der Rechner setzt Ihr Gewicht mit dem aktuellen Goldkurs in Euro um.',
     calc: { type: 'gold', preset: '916', weight: 10 },
     example: { fineness: '916', metal: 'gold', weights: '1,5,10,20,50' },
     sections: [
-      { h: '22 Karat Gold: Preis pro Gramm', html: `<p><strong>Kurz gesagt:</strong> 1 Gramm 22 Karat Gold ist heute rund <span data-price="g916">–</span> wert (reiner Goldwert). 22 Karat bedeutet 22 von 24 Teilen Gold, also rund 91,7 % Feingold. Der Stempel lautet <strong>916</strong> oder <strong>22K</strong>.</p>
+      { h: '22 Karat Gold: Preis pro Gramm', html: `<p>1 Gramm 22 Karat Gold ist heute rund <span data-price="g916">–</span> wert (reiner Goldwert). 22 Karat bedeutet 22 von 24 Teilen Gold, also rund 91,7 % Feingold. Der Stempel lautet <strong>916</strong> oder <strong>22K</strong>.</p>
 <p>Zum Vergleich: 18 Karat (750) liegt bei <span data-price="g750">–</span>, 24 Karat (999) bei <span data-price="g999">–</span> je Gramm.</p>` },
       { h: 'Wo kommt 22 Karat Gold vor?', html: `<ul><li><strong>Türkischer Goldschmuck</strong> wie Armreifen und Ketten ist häufig 22-karätig.</li><li><strong>Indischer Schmuck</strong> wird traditionell in 22 Karat gefertigt, oft mit dem Stempel 916.</li><li><strong>Goldmünzen</strong> wie <a href="/kruegerrand-wert/">Krügerrand</a>, <a href="/sovereign-gold-wert/">Sovereign</a> und <a href="/american-eagle-gold-wert/">American Eagle</a> bestehen ebenfalls aus 22-karätigem Gold. Für Münzen rechnen Sie besser mit dem Münzrechner, weil dort das Feingewicht hinterlegt ist.</li></ul>` },
-      { h: '22 Karat Gold verkaufen', html: `<p>Wegen des hohen Goldanteils liegen Ankaufspreise für 916er Gold nah am Materialwert. Fehlt ein Stempel, prüft der Händler das Metall. Vergleichen Sie mehrere Angebote mit dem Wert aus dem Rechner – siehe <a href="/gold-verkaufen/">Gold verkaufen</a>. Arabischen Schmuck mit 875er Stempel berechnen Sie auf der Seite <a href="/21-karat-gold-preis/">21 Karat Gold Preis</a>.</p>` }
+      { h: '22 Karat Gold verkaufen', html: `<p>Wegen des hohen Goldanteils liegen Ankaufspreise für 916er Gold nah am Materialwert. Fehlt ein Stempel, prüft der Händler das Metall. Den Ablauf eines Verkaufs beschreibt <a href="/gold-verkaufen/">Gold verkaufen</a>. Arabischen Schmuck mit 875er Stempel berechnen Sie auf der Seite <a href="/21-karat-gold-preis/">21 Karat Gold Preis</a>.</p>` }
     ],
-    faq: [['Wie viel Gold ist in 22 Karat?','22 Karat Gold enthält rund 91,7 % reines Gold, gestempelt als 916.'],['Ist 916 Gold echtes Gold?','Ja. 916 ist der Stempel für 22 Karat Gold mit rund 91,7 % Goldanteil.'],['Warum ist türkisches Gold oft 22 Karat?','In der Türkei und in Indien wird Schmuck traditionell als Wertanlage gekauft und deshalb mit hohem Goldanteil gefertigt.']]
+    faq: [['Wie viel Gold ist in 22 Karat?','22 Karat Gold enthält rund 91,7 % reines Gold, gestempelt als 916.'],['Ist 916 Gold echtes Gold?','Ja. 916 ist der Stempel für 22 Karat Gold mit rund 91,7 % Goldanteil.'],['Warum ist türkisches Gold oft 22 Karat?','In der Türkei und in Indien wird Schmuck traditionell als Wertanlage gekauft und mit hohem Goldanteil gefertigt.']]
   },
   {
     slug: 'zahngold-wert',
     nav: 'Zahngold',
     tile: 'Kronen, Brücken, Inlays',
     keywords: 'zahngold wert 3.600 (KD 19) · zahngold ankauf 3.600 (CPC 4,19 $) · zahngold verkaufen 1.600 (KD 20) · zahngold rechner 480 (KD 11) · was ist zahngold wert 390 (KD 5) · wie viel ist 1 gramm zahngold wert 210 (KD 11)',
-    title: 'Zahngold Wert berechnen – Zahngold-Rechner & Ankauf',
-    description: 'Was ist Zahngold wert? Mit dem Zahngold-Rechner Kronen, Brücken und Inlays bewerten – und erfahren, worauf Sie beim Zahngold verkaufen achten sollten.',
+    title: 'Zahngold Wert berechnen: Zahngold-Rechner & Ankauf',
+    description: 'Was ist Zahngold wert? Mit dem Zahngold-Rechner Kronen, Brücken und Inlays bewerten und erfahren, worauf Sie beim Zahngold verkaufen achten sollten.',
     h1: 'Zahngold Wert: Was sind alte Kronen und Brücken wert?',
-    intro: 'Alte Kronen, Brücken und Inlays enthalten oft mehr Gold, als man denkt. Mit dem Zahngold-Rechner schätzen Sie den Wert in wenigen Sekunden – auch wenn Sie die genaue Legierung nicht kennen.',
+    intro: 'Goldfarbenes Zahngold enthält je nach Legierung etwa 40 bis über 80 % Gold. Der Rechner schätzt Kronen, Brücken und Inlays nach Gewicht, Legierung und Keramikanteil, auch wenn die Legierung unbekannt ist.',
     calc: { type: 'dental', weight: 5 },
     sections: [
       {
         h: 'Warum der Zahngold-Wert nur eine Spanne sein kann',
         html: `<p>Zahngold ist eine Legierung aus Gold und anderen Metallen wie Platin, Palladium oder Silber. Der Goldanteil schwankt je nach Legierung stark. Hochgoldhaltige Legierungen sind kräftig gelb und schwer, goldreduzierte wirken blasser.</p>
-<p>An Kronen und Brücken hängen oft noch Keramik oder Zahnreste, die nichts wert sind. Geben Sie deren geschätzten Anteil im Rechner an. Wenn Sie unsicher sind, wählen Sie bei der Legierung „Weiß ich nicht“ – dann ist die Spanne breiter.</p>
-<p>Der Rechner bewertet nur den Goldanteil. Viele Ankäufer vergüten zusätzlich Platin und Palladium, der tatsächliche Erlös kann deshalb höher sein.</p>`
+<p>An Kronen und Brücken hängen oft noch Keramik oder Zahnreste, die nichts wert sind. Geben Sie deren geschätzten Anteil im Rechner an. Wenn Sie unsicher sind, wählen Sie bei der Legierung „Weiß ich nicht“. Dann ist die Spanne breiter.</p>
+<p>Der Rechner bewertet nur den Goldanteil. Viele Ankäufer vergüten zusätzlich Platin und Palladium, der tatsächliche Erlös kann höher liegen.</p>`
       },
       {
         h: 'Zahngold-Ankauf: wer kauft Zahngold?',
-        html: `<p>Zahngold kaufen vor allem <strong>Scheideanstalten</strong> und spezialisierte Edelmetall-Ankäufer an, oft auch per Post. Sie analysieren die Legierung im Labor und vergüten Gold – gute Anbieter zusätzlich Platin, Palladium und Silber. Juweliere und allgemeine Goldankäufer nehmen Zahngold teils an, zahlen aber oft nur den Goldanteil. Vergleichen Sie deshalb, ob alle Edelmetalle bezahlt werden und ob die Analyse kostenlos ist.</p>`
+        html: `<p>Zahngold kaufen vor allem <strong>Scheideanstalten</strong> und spezialisierte Edelmetall-Ankäufer an, auch per Post. Sie analysieren die Legierung im Labor und vergüten Gold, manche zusätzlich Platin, Palladium und Silber. Juweliere und allgemeine Goldankäufer nehmen Zahngold teils an, zahlen aber oft nur den Goldanteil. Fragen Sie vorab, ob alle Edelmetalle bezahlt werden und ob die Analyse kostenlos ist.</p>`
       },
       {
         h: 'Zahngold verkaufen: so gehen Sie vor',
         html: `<ol>
-<li><strong>Aushändigen lassen:</strong> In der Regel können Sie sich entfernten Zahnersatz von Ihrer Zahnarztpraxis mitgeben lassen – sprechen Sie das am besten schon vor der Behandlung an.</li>
-<li><strong>Sammeln und wiegen:</strong> Grob reinigen, Keramik nicht mit Gewalt entfernen – das übernimmt der Ankäufer.</li>
-<li><strong>Wert schätzen:</strong> Mit dem Zahngold-Rechner oben bekommen Sie eine realistische Spanne.</li>
-<li><strong>Ankäufer wählen:</strong> Seriöse Scheideanstalten analysieren die Legierung genau und vergüten alle enthaltenen Edelmetalle. Fragen Sie vorab, ob Platin und Palladium mitbezahlt werden. Wie Ankäufer allgemein kalkulieren, zeigt der <a href="/goldankauf-rechner/">Goldankauf-Rechner</a>.</li>
-<li><strong>Angebot prüfen:</strong> Ein gutes Angebot nennt Feingoldgehalt und Preis je Gramm. Stimmt es nicht, sollte die Rücksendung kostenlos sein.</li>
+<li><strong>Aushändigen lassen:</strong> Sie können sich entfernten Zahnersatz von Ihrer Zahnarztpraxis mitgeben lassen. Sprechen Sie das am besten schon vor der Behandlung an.</li>
+<li><strong>Sammeln und wiegen:</strong> Grob reinigen, Keramik nicht mit Gewalt entfernen, das übernimmt der Ankäufer.</li>
+<li><strong>Wert schätzen:</strong> Der Zahngold-Rechner oben liefert eine Spanne.</li>
+<li><strong>Ankäufer wählen:</strong> Scheideanstalten analysieren die Legierung im Labor. Fragen Sie vorab, ob Platin und Palladium mitbezahlt werden. Wie Ankäufer allgemein kalkulieren, zeigt der <a href="/goldankauf-rechner/">Goldankauf-Rechner</a>.</li>
+<li><strong>Angebot prüfen:</strong> Das Angebot sollte Feingoldgehalt und Preis je Gramm nennen. Stimmt es nicht, sollte die Rücksendung kostenlos sein.</li>
 </ol>`
       }
     ],
     faq: [
-      ['Was ist Zahngold wert?', 'So viel wie das enthaltene Gold und andere Edelmetalle. Goldfarbenes Zahngold enthält je nach Legierung etwa 40 bis über 80 % Gold, silberfarbene Legierungen oft kaum Gold, dafür Palladium oder Silber. Der Rechner oben schätzt den Goldanteil aus Gewicht, Legierung und Keramikanteil.'],
-      ['Wie viel ist 1 Gramm Zahngold wert?', 'Ein Gramm hochgoldhaltiges Zahngold enthält etwa 0,7 bis 0,85 g Gold, selten mehr; goldreduzierte Legierungen deutlich weniger. Geben Sie 1 g in den Rechner ein, um die Spanne mit dem aktuellen Goldpreis zu sehen.'],
+      ['Was ist Zahngold wert?', 'So viel wie das enthaltene Gold und andere Edelmetalle. Goldfarbenes Zahngold enthält je nach Legierung etwa 40 bis über 80 % Gold, silberfarbene Legierungen oft kaum Gold, dafür Palladium oder Silber. Bei 110 € je Gramm Feingold (Beispiel) sind 5 g Zahngold mit 70 % Goldanteil 3,5 g Gold, also 385 € Goldwert.'],
+      ['Wie viel ist 1 Gramm Zahngold wert?', 'Ein Gramm hochgoldhaltiges Zahngold enthält etwa 0,7 bis 0,85 g Gold, selten mehr; goldreduzierte Legierungen deutlich weniger. Bei 110 € je Gramm Feingold (Beispiel) sind das 77 bis 93,50 € Goldwert.'],
       ['Wie viel Gold ist in einer Zahnkrone?', 'Das hängt von Größe und Legierung ab. Eine Krone wiegt grob wenige Gramm, davon ist je nach Legierung etwa 40 % bis über drei Viertel Gold.'],
       ['Darf ich Zahngold verkaufen?', 'In aller Regel ja. Wenn Ihnen die Praxis den entfernten Zahnersatz aushändigt, können Sie ihn behalten, verkaufen oder spenden.'],
       ['Warum zeigt der Zahngold-Rechner eine so große Spanne?', 'Weil der Goldanteil von Zahngold je nach Legierung stark schwankt. Den genauen Gehalt ermittelt erst die Analyse beim Ankäufer.']
@@ -495,15 +495,15 @@ module.exports = [
     inNav: false,
     tile: '1 g bis 1 kg',
     keywords: 'goldbarren 22.200 · goldbarren kaufen 40.500 (KD 16) · goldbarren preis 6.600 · gold barren 4.400 · goldbarren 100g · goldbarren 1 kg · goldbarren 1g',
-    title: 'Goldbarren Wert heute: 1 g bis 1 kg – was ist 1 kg Gold wert?',
+    title: 'Goldbarren Wert heute: 1 g bis 1 kg, was ist 1 kg Gold wert?',
     description: 'Was ist ein Goldbarren wert? Aktueller Goldwert für Barren von 1 g bis 1 kg, was Händler beim Ankauf zahlen und worauf Sie beim Goldbarren kaufen achten.',
     h1: 'Goldbarren Wert: Was ist mein Goldbarren heute wert?',
-    intro: 'Wählen Sie Gewicht und Anzahl Ihrer Goldbarren. Der Rechner zeigt den aktuellen Goldwert und was Händler beim Ankauf ungefähr zahlen – kleine Barren etwas weniger als große.',
+    intro: 'Ein 100-g-Barren aus Feingold (999,9) enthält 100 g Gold, ein Kilobarren entspricht 32,15 Feinunzen. Der Rechner nennt den Goldwert und was Händler beim Ankauf zahlen, bei kleinen Barren etwas weniger als bei großen.',
     calc: { type: 'bars', preset: 'bar-100', count: 1 },
     sections: [
       {
         h: 'Goldbarren-Preise nach Gewicht',
-        html: `<p><strong>Kurz gesagt:</strong> 1 kg Gold (Feingold 999,9) ist heute rund <span data-price="goldw1000">–</span> wert, ein 100-g-Barren rund <span data-price="goldw100">–</span> (reiner Goldwert ohne Händleraufschlag).</p>
+        html: `<p>1 kg Gold (Feingold 999,9) ist heute rund <span data-price="goldw1000">–</span> wert, ein 100-g-Barren rund <span data-price="goldw100">–</span> (reiner Goldwert ohne Händleraufschlag).</p>
 <div class="table-wrap"><table><thead><tr><th>Barren (999,9 Feingold)</th><th class="num">Goldwert heute</th></tr></thead><tbody>
 <tr><td>1 g</td><td class="num"><span data-price="goldq1000">–</span></td></tr>
 <tr><td>5 g</td><td class="num"><span data-price="goldq5000">–</span></td></tr>
@@ -516,11 +516,11 @@ module.exports = [
 <tr><td>500 g</td><td class="num"><span data-price="goldq500000">–</span></td></tr>
 <tr><td>1 kg</td><td class="num"><span data-price="goldw1000">–</span></td></tr>
 </tbody></table></div>
-<p>Die Tabelle zeigt den reinen Goldwert. Was Sie beim Kauf bezahlen und beim Verkauf erhalten, weicht davon ab – siehe unten.</p>`
+<p>Die Tabelle zeigt den reinen Goldwert. Was Sie beim Kauf bezahlen und beim Verkauf erhalten, weicht davon ab, siehe unten.</p>`
       },
       {
         h: 'Goldbarren verkaufen: Was zahlen Händler?',
-        html: `<p>Anlagebarren aus Feingold (999,9) müssen nicht eingeschmolzen werden. Händler kaufen sie deshalb nah am Goldpreis an – deutlich näher als Schmuck oder <a href="/altgold-verkaufen/">Altgold</a>. Barren bekannter Hersteller mit Zertifikat und unbeschädigter Verpackung lassen sich am einfachsten verkaufen. Wie der Verkauf abläuft, steht unter <a href="/gold-verkaufen/">Gold verkaufen</a>.</p>`
+        html: `<p>Anlagebarren aus Feingold (999,9) müssen nicht eingeschmolzen werden. Händler kaufen sie nah am Goldpreis an, deutlich näher als Schmuck oder <a href="/altgold-verkaufen/">Altgold</a>. Barren bekannter Hersteller mit Zertifikat und unbeschädigter Verpackung lassen sich am einfachsten verkaufen. Wie der Verkauf abläuft, steht unter <a href="/gold-verkaufen/">Gold verkaufen</a>.</p>`
       },
       {
         h: 'Goldbarren kaufen: worauf achten?',
@@ -528,15 +528,15 @@ module.exports = [
 <li><strong>Aufschlag:</strong> Beim Kauf zahlen Sie mehr als den Goldwert, weil Herstellung und Händlermarge dazukommen. Bei kleinen Barren ist dieser Aufschlag im Verhältnis deutlich höher als bei großen.</li>
 <li><strong>Keine Mehrwertsteuer:</strong> Anlagegold ist in Deutschland und der EU von der Umsatzsteuer befreit.</li>
 <li><strong>Stückelung:</strong> Mehrere kleinere Barren kosten mehr, lassen sich später aber flexibler verkaufen als ein großer.</li>
-<li><strong>Seriöse Herkunft:</strong> Kaufen Sie bei etablierten Händlern; Barren bekannter Hersteller tragen Gewicht, Feingehalt, Hersteller und oft eine Seriennummer.</li>
+<li><strong>Herkunft:</strong> Barren bekannter Hersteller tragen Gewicht, Feingehalt, Herstellernamen und oft eine Seriennummer. Kaufen Sie bei etablierten Händlern.</li>
 </ul>`
       }
     ],
     faq: [
-      ['Was ist ein 100-g-Goldbarren wert?', 'Ein 100-g-Barren aus 999,9er Feingold wird mit 100 g Feingold gerechnet. Seinen aktuellen Goldwert zeigt die Tabelle; beim Verkauf zahlen Händler etwas weniger, beim Kauf etwas mehr.'],
-      ['Muss ich auf Goldbarren Mehrwertsteuer zahlen?', 'Nein. Anlagegold, zu dem Goldbarren mit einem Feingehalt von mindestens 995 gehören, ist in der EU von der Umsatzsteuer befreit.'],
+      ['Was ist ein 100-g-Goldbarren wert?', 'Ein 100-g-Barren aus 999,9er Feingold wird mit 100 g Feingold gerechnet. Bei einem Goldpreis von 110 € je Gramm (Beispiel) sind das 11.000 €. Beim Verkauf zahlen Händler etwas weniger, beim Kauf etwas mehr.'],
+      ['Muss ich auf Goldbarren Mehrwertsteuer zahlen?', 'Nein. Goldbarren mit mindestens 995 Feingehalt gelten als Anlagegold und sind nach § 25c UStG umsatzsteuerfrei.'],
       ['Sind kleine Goldbarren sinnvoll?', 'Kleine Barren sind flexibel, haben aber einen höheren Aufschlag je Gramm. Bei größeren Beträgen sind größere Barren meist günstiger.'],
-      ['Wie viel bekomme ich beim Verkauf eines Goldbarrens?', 'Händler zahlen für Anlagebarren meist nah am Goldpreis. Der Rechner oben zeigt eine realistische Spanne für Ihren Barren.']
+      ['Wie viel bekomme ich beim Verkauf eines Goldbarrens?', 'Bei einem 1-kg-Barren und 110 € je Gramm Feingold (Beispiel) liegt der Goldwert bei 110.000 €. Händler zahlen für Anlagebarren nah an diesem Wert, bei kleinen Barren weniger.']
     ]
   },
   {
@@ -545,15 +545,15 @@ module.exports = [
     tile: 'Krügerrand, 20 Mark, Vreneli …',
     keywords: 'goldmünzen wert 1.300 (KD 12) · goldmünzen 12.100 (KD 20) · wert von goldmünzen 4.100 (Thema) · münzen aus gold 260',
     title: 'Goldmünzen Wert berechnen: Anlagemünzen und alte Münzen',
-    description: 'Was ist Ihre Goldmünze wert? Münze und Anzahl wählen und den Goldwert sehen – für Maple Leaf, Philharmoniker, Vreneli, 20 Mark, Dukaten und mehr.',
+    description: 'Was ist Ihre Goldmünze wert? Münze und Anzahl wählen und den Goldwert sehen, für Maple Leaf, Philharmoniker, Vreneli, 20 Mark, Dukaten und mehr.',
     h1: 'Goldmünzen Wert: Was ist meine Goldmünze heute wert?',
-    intro: 'Wählen Sie Ihre Goldmünze und die Anzahl. Der Rechner zeigt den Goldwert nach aktuellem Kurs und einen Richtwert, was Händler beim Ankauf typischerweise zahlen.',
+    intro: 'Eine Anlagemünze zu einer Unze enthält 31,1035 g Feingold, ein 20-Mark-Stück 7,17 g. Der Rechner nennt den Goldwert von Krügerrand, Vreneli und anderen Münzen nach aktuellem Kurs und einen Ankaufs-Richtwert.',
     calc: { type: 'coins', preset: 'philharmoniker' },
     coinTable: true,
     sections: [
       {
         h: 'Anlagemünzen und historische Münzen',
-        html: `<p><strong>Anlagemünzen</strong> wie <a href="/kruegerrand-wert/">Krügerrand</a>, Maple Leaf oder Wiener Philharmoniker enthalten genau definierte Mengen Feingold, meist eine Unze (31,1 g). Händler kaufen sie nah am Goldwert an.</p>
+        html: `<p><strong>Anlagemünzen</strong> wie <a href="/kruegerrand-wert/">Krügerrand</a>, Maple Leaf oder Wiener Philharmoniker enthalten eine feste Menge Feingold, meist eine Unze (31,1 g). Händler kaufen sie nah am Goldwert an.</p>
 <p><strong>Historische Münzen</strong> wie 20 Mark aus dem Kaiserreich, Vreneli oder Dukaten haben ebenfalls einen festen Goldgehalt. Bei seltenen Jahrgängen oder sehr gutem Zustand kann der Sammlerwert aber deutlich über dem Goldwert liegen. Lassen Sie solche Münzen vor dem Verkauf von einem Münzhändler einschätzen. Was Händler beim Ankauf üblicherweise abziehen, erklärt der <a href="/goldankauf-rechner/">Goldankauf-Rechner</a>.</p>`
       },
       {
@@ -564,7 +564,8 @@ module.exports = [
     faq: [
       ['Wie viel Gold ist in einem Krügerrand?', 'Ein Krügerrand zu einer Unze enthält 31,1 g Feingold. Alle Größen und Daten finden Sie auf der Seite Krügerrand Wert.'],
       ['Welche Goldmünzen werden am besten angekauft?', 'Bekannte Anlagemünzen wie Krügerrand, Maple Leaf oder Wiener Philharmoniker werden am nächsten am Goldpreis angekauft. Historische Münzen wie 20 Mark oder Vreneli liegen meist etwas darunter, sofern sie keinen Sammlerwert haben.'],
-      ['Warum zahlen Händler bei Münzen mehr als bei Altgold?', 'Anlagemünzen müssen nicht eingeschmolzen werden, sondern können direkt weiterverkauft werden. Deshalb ist der Abschlag kleiner.']
+      ['Warum zahlen Händler bei Münzen mehr als bei Altgold?', 'Händler verkaufen Anlagemünzen unverändert weiter und sparen sich das Einschmelzen. Der Abschlag fällt kleiner aus.'],
+      ['Sind Goldmünzen mehrwertsteuerfrei?', 'Anlagegold ist nach § 25c UStG umsatzsteuerfrei. Als Anlagegold gelten Goldmünzen mit mindestens 900/1000 Feingehalt, die nach 1800 geprägt wurden, in ihrem Ursprungsland gesetzliches Zahlungsmittel sind oder waren und üblicherweise nicht über 180 % ihres Goldwerts gehandelt werden. Krügerrand, Maple Leaf und Wiener Philharmoniker erfüllen das. Beim Verkauf durch Privatpersonen fällt keine Umsatzsteuer an.']
     ]
   },
   {
@@ -574,30 +575,30 @@ module.exports = [
     group: 'muenzen',
     tile: 'Die bekannteste Goldmünze',
     keywords: 'krügerrand wert 22.200 (KD 27)',
-    title: 'Krügerrand Wert heute – was ist ein Krügerrand wert?',
-    description: 'Krügerrand Wert heute: Goldwert einer Krügerrand-Münze mit aktuellem Goldpreis berechnen – für 1 Unze und Teilstücke, inklusive Ankaufs-Richtwert.',
+    title: 'Krügerrand Wert heute: Was ist ein Krügerrand wert?',
+    description: 'Krügerrand Wert heute: Goldwert einer Krügerrand-Münze mit aktuellem Goldpreis berechnen, für 1 Unze und Teilstücke, inklusive Ankaufs-Richtwert.',
     h1: 'Krügerrand Wert: Was ist ein Krügerrand heute wert?',
-    intro: 'Der Krügerrand ist die bekannteste Goldmünze der Welt. Ein Krügerrand zu einer Unze enthält genau eine Feinunze, also 31,1035 g Feingold – sein Wert folgt deshalb fast eins zu eins dem Goldpreis.',
+    intro: 'Ein Krügerrand zu einer Unze wiegt 33,93 g und enthält genau eine Feinunze, also 31,1035 g Feingold. Sein Wert folgt dem Goldpreis fast eins zu eins. Der Rechner nennt Goldwert und Ankaufs-Richtwert.',
     calc: { type: 'coins', preset: 'kruegerrand' },
     sections: [
       {
         h: 'Was macht den Wert eines Krügerrands aus?',
         html: `<p>Der Krügerrand wird seit 1967 in Südafrika geprägt. Er besteht aus 22-karätigem Gold (916,7) und Kupfer, wiegt 33,93 g und enthält genau eine Feinunze Gold. Das Kupfer macht die Münze kratzfester und gibt ihr den typischen rötlichen Goldton.</p>
-<p>Weil der Krügerrand weltweit bekannt ist, kaufen Händler ihn sehr nah am Goldwert an. Der Rechner zeigt den aktuellen Goldwert und eine Spanne für den Ankauf; den Kurs je Gramm finden Sie unter <a href="/goldpreis-pro-gramm/">Goldpreis pro Gramm</a>.</p>`
+<p>Händler kaufen den Krügerrand sehr nah am Goldwert an, weil er weltweit gehandelt wird. Den Kurs je Gramm finden Sie unter <a href="/goldpreis-pro-gramm/">Goldpreis pro Gramm</a>.</p>`
       },
       {
         h: 'Krügerrand-Teilstücke',
-        html: `<p>Neben der Unze gibt es den Krügerrand seit 1980 auch als 1/2, 1/4 und 1/10 Unze. Wählen Sie im Rechner einfach das passende Teilstück.</p>
+        html: `<p>Neben der Unze gibt es den Krügerrand seit 1980 auch als 1/2, 1/4 und 1/10 Unze. Das Teilstück wählen Sie im Rechner aus der Liste.</p>
 <div class="table-wrap"><table><thead><tr><th>Krügerrand</th><th class="num">Gesamtgewicht</th><th class="num">Feingold</th></tr></thead><tbody><tr><td>1 Unze</td><td class="num">33,93 g</td><td class="num">31,10 g</td></tr><tr><td>1/2 Unze</td><td class="num">16,97 g</td><td class="num">15,55 g</td></tr><tr><td>1/4 Unze</td><td class="num">8,48 g</td><td class="num">7,78 g</td></tr><tr><td>1/10 Unze</td><td class="num">3,39 g</td><td class="num">3,11 g</td></tr></tbody></table></div>`
       },
       {
         h: 'Krügerrand verkaufen',
-        html: `<p>Bieten Sie Krügerrand-Münzen getrennt von Altgold an und vergleichen Sie die Ankaufspreise mehrerer Händler. Gut erhaltene Münzen ohne Kratzer und in Originalverpackung erzielen eher den Höchstpreis. Weitere Münzen finden Sie im <a href="/goldmuenzen-wert/">Goldmünzen-Rechner</a>.</p>
+        html: `<p>Bieten Sie Krügerrand-Münzen getrennt von Altgold an. Gut erhaltene Münzen ohne Kratzer und in Originalverpackung erzielen eher den Höchstpreis. Weitere Münzen finden Sie im <a href="/goldmuenzen-wert/">Goldmünzen-Rechner</a>.</p>
 <p>Den Krügerrand aus Silber bewerten Sie unter <a href="/kruegerrand-silber-wert/">Krügerrand Silber</a>.</p>`
       }
     ],
     faq: [
-      ['Wie viel ist ein Krügerrand heute wert?', 'Sein Goldwert entspricht dem aktuellen Preis einer Feinunze Gold. Den genauen Betrag zeigt der Rechner oben mit dem aktuellen Kurs.'],
+      ['Wie viel ist ein Krügerrand heute wert?', 'Sein Goldwert entspricht dem Preis einer Feinunze Gold. Bei einem Kurs von 3.400 € je Unze (Beispiel) ist ein Krügerrand zu einer Unze 3.400 € wert, ein Krügerrand zu 1/10 Unze 340 €.'],
       ['Wie schwer ist ein Krügerrand?', 'Ein Krügerrand zu einer Unze wiegt 33,93 g und enthält 31,1035 g Feingold.'],
       ['Ist der Krügerrand aus reinem Gold?', 'Nein. Er besteht zu 91,67 % aus Gold und zu einem Rest aus Kupfer. Die Gesamtmenge an Feingold beträgt trotzdem genau eine Unze.']
     ]
@@ -624,7 +625,7 @@ module.exports = [
 <p>Am besten bleiben die Münzen in der Originalkapsel oder im Folienblister. Fassen Sie sie nur am Rand an und reinigen Sie sie nie. Polieren hinterlässt feine Schleifspuren, die ein Ankäufer sofort sieht.</p>` },
       { h: 'Besondere Maple-Leaf-Ausgaben', html: `<p>Die Jahrgänge 1979 bis 1982 haben einen Feingehalt von 999 statt 999,9. Auch sie enthalten eine volle Unze Gold und werden zum selben Goldwert angekauft. 2007 prägte die Royal Canadian Mint einen Maple Leaf mit 99,999 % Reinheit und dazu eine 100 kg schwere Münze mit einem Nennwert von einer Million kanadischen Dollar. Teilstücke gibt es bis hinunter zu 1/20 Unze. Einen Sammleraufpreis haben nur limitierte Sonderprägungen und Münzen in polierter Platte, normale Jahrgänge nicht.</p>` },
       { h: 'Maple Leaf verkaufen', html: `<p>In Deutschland kauft praktisch jeder Edelmetallhändler den Maple Leaf an. Gängige Anlagemünzen verkaufen Händler meist unverändert weiter, deshalb zahlen sie nah am Goldwert. Ganze Unzen in gutem Zustand bringen am meisten. Bei Teilstücken ist der Abstand zum Goldwert größer, weil Prägung und Handel je Gramm mehr kosten.</p>
-<p>Holen Sie zwei oder drei Angebote am selben Tag ein und nennen Sie dabei Größe und Zustand. Wie ein Verkauf abläuft, steht unter <a href="/gold-verkaufen/">Gold verkaufen</a>. Für die Silberausgabe gibt es eine eigene Seite: <a href="/maple-leaf-silber-wert/">Maple Leaf Silber</a>.</p>` }
+<p>Nennen Sie beim Verkauf Größe und Zustand, Münzen in der Originalkapsel bringen den oberen Preis. Für die Silberausgabe gibt es eine eigene Seite: <a href="/maple-leaf-silber-wert/">Maple Leaf Silber</a>.</p>` }
     ],
     faq: [['Wie viel Gold ist in einem Maple Leaf?','Ein Maple Leaf zu einer Unze enthält 31,1035 g Feingold mit einem Feingehalt von 999,9.'],['Gibt es den Maple Leaf auch kleiner?','Ja, unter anderem als 1/2, 1/4, 1/10 und 1/20 Unze. Den Goldwert der gängigen Teilstücke zeigt die Tabelle auf dieser Seite.'],['Wie viel zahlt ein Händler für einen Maple Leaf?','Etwas weniger als den Goldwert, den der Rechner oben zeigt. Bei ganzen Unzen in gutem Zustand ist der Abschlag am kleinsten, bei Teilstücken größer.']]
   },
@@ -663,7 +664,7 @@ module.exports = [
     title: 'American Eagle Gold: Wert heute in Euro, 1 bis 1/10 Unze',
     description: 'Was ist ein American Eagle aus Gold wert? Goldwert der 22-karätigen US-Münze nach aktuellem Kurs, Daten zu Gewicht und Legierung und Ankaufspreise.',
     h1: 'American Eagle Gold: Was ist die Münze heute wert?',
-    intro: 'Der American Eagle ist die offizielle Goldmünze der USA. Er wiegt mehr als eine Unze, enthält aber genau eine Feinunze Gold. Der Rechner zeigt den Wert zum aktuellen Kurs.',
+    intro: 'Der American Eagle ist die offizielle Goldmünze der USA. Er wiegt 33,93 g und enthält genau eine Feinunze Gold, legiert mit Silber und Kupfer zu 22 Karat.',
     calc: { type: 'coins', preset: 'eagle' },
     sections: [
       { h: 'American Eagle: Daten und Größen', html: `<p>Ein American Eagle zu 1 Unze enthält 31,1 g Feingold und ist heute rund <span data-price="goldozv">–</span> wert. Gemeint ist der reine Goldwert.</p>
@@ -671,7 +672,7 @@ module.exports = [
 <p>Die Vorderseite zeigt Lady Liberty nach einem Entwurf von Augustus Saint-Gaudens. Auf der Rückseite war bis 2021 eine Adlerfamilie zu sehen, seit Mitte 2021 ein Adlerkopf.</p>
 <div class="table-wrap"><table><thead><tr><th>Ausführung</th><th class="num">Feingold</th><th class="num">Goldwert heute</th></tr></thead><tbody><tr><td>1 Unze</td><td class="num">31,10 g</td><td class="num"><span data-price="goldozv">–</span></td></tr><tr><td>1/2 Unze</td><td class="num">15,55 g</td><td class="num"><span data-price="goldq15552">–</span></td></tr><tr><td>1/4 Unze</td><td class="num">7,78 g</td><td class="num"><span data-price="goldq7776">–</span></td></tr><tr><td>1/10 Unze</td><td class="num">3,11 g</td><td class="num"><span data-price="goldq3110">–</span></td></tr></tbody></table></div>` },
       { h: 'Warum wiegt ein American Eagle mehr als eine Unze?', html: `<p>Die Münze besteht aus 22-karätigem Gold. Silber und Kupfer machen sie härter und kratzfester, erhöhen aber das Gewicht auf 33,93 g. Für den Wert zählt nur das Feingold, also genau eine Unze. Das ist gleich viel wie beim <a href="/maple-leaf-gold-wert/">Maple Leaf</a> oder <a href="/kruegerrand-wert/">Krügerrand</a>.</p>` },
-      { h: 'Jahrgang in römischen Zahlen, Typ 1 und Typ 2', html: `<p>Die Jahrgänge 1986 bis 1991 tragen das Prägejahr in römischen Ziffern, 1986 etwa als „MCMLXXXVI“. Ab 1992 steht die Jahreszahl in arabischen Ziffern. Am Goldgehalt ändert das nichts, die frühen Jahrgänge erkennen Sie aber sofort.</p>
+      { h: 'Jahrgang in römischen Zahlen, Typ 1 und Typ 2', html: `<p>Die Jahrgänge 1986 bis 1991 tragen das Prägejahr in römischen Ziffern, 1986 etwa als „MCMLXXXVI“. Ab 1992 steht die Jahreszahl in arabischen Ziffern. So lassen sich die frühen Jahrgänge auf einen Blick erkennen.</p>
 <p>Händler unterscheiden zwei Typen. Typ 1 mit der Adlerfamilie wurde von 1986 bis Mitte 2021 geprägt, seitdem gibt es Typ 2 mit dem Adlerkopf. Die Vorderseite übernimmt in beiden Fällen das Motiv der 20-Dollar-Goldmünze „Double Eagle“ von 1907. Beim Ankauf zahlen Händler für beide Typen dasselbe.</p>` },
       { h: 'Echten American Eagle erkennen', html: `<p>Die 1-Unzen-Münze misst 32,7 mm, ist 2,87 mm dick und wiegt 33,93 g. Wer 31,1 g erwartet, hält eine echte Münze schnell für falsch. Das Mehrgewicht stammt von Silber und Kupfer in der Legierung.</p>
 <p>Anlagemünzen tragen kein Münzzeichen. Ein kleines „W“ unter der Jahreszahl steht für die Münzstätte West Point und markiert Sammlerausgaben in polierter Platte oder in der Ausführung „Burnished“. Sie kosten beim Kauf mehr und können auch beim Verkauf mehr bringen. Nicht verwechseln sollten Sie den Eagle mit dem American Buffalo, den die US Mint seit 2006 aus Feingold prägt.</p>` },
@@ -689,17 +690,17 @@ module.exports = [
     title: 'Britannia Gold: Wert heute in Euro, 1 bis 1/10 Unze',
     description: 'Was ist eine Britannia aus Gold wert? Aktueller Goldwert der britischen Anlagemünze, Unterschiede alter und neuer Jahrgänge und was Händler zahlen.',
     h1: 'Britannia Gold: Was ist die Münze heute wert?',
-    intro: 'Die Britannia ist die Anlagemünze der britischen Royal Mint. Alte und neue Jahrgänge unterscheiden sich in der Legierung – der Goldgehalt ist gleich.',
+    intro: 'Die Britannia der Royal Mint enthält pro Unzen-Münze 31,1035 g Feingold. Jahrgänge bis 2012 bestehen aus 22-karätigem Gold und wiegen 34,05 g, seit 2013 aus Feingold mit 31,1035 g Gesamtgewicht.',
     calc: { type: 'coins', preset: 'britannia' },
     sections: [
-      { h: 'Britannia: Daten und Größen', html: `<p><strong>Kurz gesagt:</strong> Eine Britannia zu 1 Unze enthält 31,1 g Feingold und ist heute rund <span data-price="goldozv">–</span> wert (reiner Goldwert).</p>
+      { h: 'Britannia: Daten und Größen', html: `<p>Eine Britannia zu 1 Unze enthält 31,1 g Feingold und ist heute rund <span data-price="goldozv">–</span> wert (reiner Goldwert).</p>
 <div class="table-wrap"><table><tbody><tr><th scope="row">Ausgabeland</th><td>Großbritannien (The Royal Mint)</td></tr><tr><th scope="row">Erstausgabe</th><td>1987</td></tr><tr><th scope="row">Nennwert (1 Unze)</th><td>100 Pfund</td></tr><tr><th scope="row">Feingehalt</th><td>999,9 seit 2013; 1987–2012: 916,7 (22 Karat)</td></tr><tr><th scope="row">Gewicht</th><td>31,1035 g (seit 2013), davor 34,05 g</td></tr><tr><th scope="row">Feingold</th><td>31,1035 g (1 Unze)</td></tr></tbody></table></div>
 <p>Die Britannia zeigt die Personifikation Großbritanniens mit Schild und Dreizack. Seit 2021 tragen neue Jahrgänge zusätzliche Sicherheitsmerkmale gegen Fälschungen.</p>
 <div class="table-wrap"><table><thead><tr><th>Ausführung</th><th class="num">Feingold</th><th class="num">Goldwert heute</th></tr></thead><tbody><tr><td>1 Unze</td><td class="num">31,10 g</td><td class="num"><span data-price="goldozv">–</span></td></tr><tr><td>1/2 Unze</td><td class="num">15,55 g</td><td class="num"><span data-price="goldq15552">–</span></td></tr><tr><td>1/4 Unze</td><td class="num">7,78 g</td><td class="num"><span data-price="goldq7776">–</span></td></tr><tr><td>1/10 Unze</td><td class="num">3,11 g</td><td class="num"><span data-price="goldq3110">–</span></td></tr></tbody></table></div>` },
-      { h: 'Alte und neue Britannia unterscheiden', html: `<p>Bis 2012 war die Britannia aus 22-karätigem Gold: 1987 bis 1989 mit Kupfer, ab 1990 mit Silber legiert. Diese Münzen wiegen 34,05 g und enthalten trotzdem genau eine Unze Gold. Seit 2013 ist die Britannia aus Feingold (999,9). Für den Goldwert ist der Jahrgang deshalb egal.</p>` },
-      { h: 'Britannia verkaufen', html: `<p>Die Münze wird nicht eingeschmolzen, sondern direkt weiterverkauft. Händler zahlen deshalb nah am Goldpreis – der Rechner oben zeigt eine realistische Spanne. Vergleichen Sie mindestens zwei Angebote am selben Tag; den Ablauf beschreibt die Seite <a href="/gold-verkaufen/">Gold verkaufen</a>.</p>` }
+      { h: 'Alte und neue Britannia unterscheiden', html: `<p>Bis 2012 war die Britannia aus 22-karätigem Gold: 1987 bis 1989 mit Kupfer, ab 1990 mit Silber legiert. Diese Münzen wiegen 34,05 g und enthalten trotzdem genau eine Unze Gold. Seit 2013 ist die Britannia aus Feingold (999,9). Für den Goldwert ist der Jahrgang egal.</p>` },
+      { h: 'Britannia verkaufen', html: `<p>Händler verkaufen die Britannia unverändert weiter und zahlen darum nah am Goldpreis. Den Ablauf eines Verkaufs beschreibt die Seite <a href="/gold-verkaufen/">Gold verkaufen</a>.</p>` }
     ],
-    faq: [['Wie viel Gold ist in einer Britannia?','Jede 1-Unzen-Britannia enthält 31,1035 g Feingold – die alten 22-karätigen Jahrgänge genauso wie die neuen aus 999,9er Gold.'],['Warum wiegen alte Britannias mehr?','Weil sie bis 2012 mit Kupfer oder Silber legiert waren. Das zusätzliche Metall erhöht das Gewicht, nicht den Goldgehalt.'],['Ist die Britannia mehrwertsteuerfrei?','Die Britannia erfüllt die Voraussetzungen für Anlagegold und ist in Deutschland beim Kauf von der Mehrwertsteuer befreit; beim Verkauf durch Privatpersonen fällt ohnehin keine an.']]
+    faq: [['Wie viel Gold ist in einer Britannia?','Jede 1-Unzen-Britannia enthält 31,1035 g Feingold, die alten 22-karätigen Jahrgänge genauso wie die neuen aus 999,9er Gold.'],['Warum wiegen alte Britannias mehr?','Weil sie bis 2012 mit Kupfer oder Silber legiert waren. Das zusätzliche Metall erhöht das Gewicht, nicht den Goldgehalt.'],['Ist die Britannia mehrwertsteuerfrei?','Ja. Die Britannia gilt als Anlagegold (§ 25c UStG), der Kauf ist umsatzsteuerfrei. Private Verkäufer zahlen beim Verkauf ebenfalls keine Umsatzsteuer.']]
   },
   {
     slug: 'kaenguru-gold-wert',
@@ -758,7 +759,7 @@ module.exports = [
     title: '20 Mark Gold Wert: Was ist eine 20-Mark-Goldmünze wert?',
     description: 'Was ist eine 20-Mark-Goldmünze aus dem Kaiserreich wert? Goldwert für 20 und 10 Mark nach aktuellem Kurs, Prägeländer und Hinweise zum Sammlerwert.',
     h1: '20 Mark Gold: Was ist eine 20-Mark-Goldmünze heute wert?',
-    intro: 'Goldmünzen zu 20 und 10 Mark stammen aus dem Deutschen Kaiserreich und sind in vielen Erbschaften zu finden. Der Rechner zeigt ihren Goldwert zum aktuellen Kurs.',
+    intro: 'Goldmünzen zu 20 und 10 Mark stammen aus dem Deutschen Kaiserreich und sind in vielen Erbschaften zu finden. Ein 20-Mark-Stück enthält 7,168 g Feingold, ein 10-Mark-Stück 3,584 g.',
     calc: { type: 'coins', preset: '20mark' },
     sections: [
       { h: '20 und 10 Mark Gold im Vergleich', html: `<p>Eine 20-Mark-Goldmünze enthält 7,168 g Feingold und ist heute rund <span data-price="goldq7168">–</span> wert. Die 10-Mark-Münze enthält halb so viel, das sind rund <span data-price="goldq3584">–</span>.</p>
@@ -806,7 +807,7 @@ module.exports = [
     title: 'Dukat Gold Wert: Was sind 1 und 4 Dukaten wert?',
     description: 'Was ist ein österreichischer Dukat wert? Goldwert für 1 und 4 Dukaten nach aktuellem Kurs und warum alle Dukaten die Jahreszahl 1915 tragen.',
     h1: 'Dukat Gold: Was ist ein österreichischer Dukat heute wert?',
-    intro: 'Österreichische Dukaten verschenkt man gern zur Taufe oder Hochzeit, entsprechend oft tauchen sie im Nachlass auf. Der Rechner zeigt den Goldwert von 1-fach- und 4-fach-Dukaten zum heutigen Kurs.',
+    intro: 'Österreichische Dukaten verschenkt man gern zur Taufe oder Hochzeit, entsprechend oft tauchen sie im Nachlass auf. Ein 1-fach-Dukat enthält 3,442 g Feingold, der 4-fach-Dukat 13,768 g.',
     calc: { type: 'coins', preset: 'dukat1' },
     sections: [
       { h: '1 und 4 Dukaten im Vergleich', html: `<p>Ein einfacher Gold-Dukat enthält 3,442 g Feingold und ist heute rund <span data-price="goldq3442">–</span> wert. Der 4-fach-Dukat mit 13,768 g kommt auf rund <span data-price="goldq13768">–</span>.</p>
@@ -830,17 +831,17 @@ module.exports = [
     title: '100 Euro Goldmünze Wert: Was ist sie heute wert?',
     description: 'Was ist eine 100-Euro-Goldmünze wert? Goldwert der deutschen 20-, 50-, 100- und 200-Euro-Goldmünzen nach aktuellem Kurs und was Händler beim Ankauf zahlen.',
     h1: '100-Euro-Goldmünze: Was ist sie heute wert?',
-    intro: 'Deutschland gibt jedes Jahr Goldmünzen zu 20, 50 und 100 Euro aus. Wählen Sie Ihre Münze und die Anzahl – der Rechner zeigt den aktuellen Goldwert.',
+    intro: 'Die 100-Euro-Goldmünze enthält 15,55 g Feingold (1/2 Unze), die 50-Euro-Münze 7,78 g, die 20-Euro-Münze 3,89 g. Der Goldwert liegt weit über dem Nennwert und folgt dem aktuellen Goldpreis.',
     calc: { type: 'coins', preset: 'goldeuro100' },
     sections: [
       { h: 'Deutsche Euro-Goldmünzen im Vergleich', html: `<div class="table-wrap"><table><thead><tr><th>Münze</th><th class="num">Feingold</th><th class="num">Goldwert heute</th></tr></thead><tbody><tr><td>200 Euro (nur 2002)</td><td class="num">31,10 g (1 Unze)</td><td class="num"><span data-price="goldozv">–</span></td></tr><tr><td>100 Euro</td><td class="num">15,55 g (1/2 Unze)</td><td class="num"><span data-price="goldq15552">–</span></td></tr><tr><td>50 Euro</td><td class="num">7,78 g (1/4 Unze)</td><td class="num"><span data-price="goldq7776">–</span></td></tr><tr><td>20 Euro</td><td class="num">3,89 g (1/8 Unze)</td><td class="num"><span data-price="goldq3888">–</span></td></tr></tbody></table></div>
 <p>Alle Münzen bestehen aus Feingold mit einem Feingehalt von 999,9 und werden im Auftrag des Bundesministeriums der Finanzen geprägt. Die erste 100-Euro-Goldmünze erschien 2002 zur Einführung des Euro. Von 2003 bis 2019 zeigte die Serie Stätten des UNESCO-Welterbes in Deutschland, seitdem folgen weitere Themenreihen. Die 200-Euro-Münze gab es nur 2002.</p>` },
-      { h: 'Ist die 100-Euro-Goldmünze nur 100 Euro wert?', html: `<p>Nein. Die Münze ist in Deutschland zwar gesetzliches Zahlungsmittel, aber nur zu ihrem Nennwert von 100 Euro. Ihr Goldwert liegt um ein Vielfaches darüber – geben Sie sie deshalb nie als Zahlungsmittel aus. Dasselbe gilt für die 20- und 50-Euro-Goldmünzen.</p>
+      { h: 'Ist die 100-Euro-Goldmünze nur 100 Euro wert?', html: `<p>Nein. Die Münze ist in Deutschland zwar gesetzliches Zahlungsmittel, aber nur zu ihrem Nennwert von 100 Euro. Ihr Goldwert liegt um ein Vielfaches darüber. Geben Sie sie nie als Zahlungsmittel aus. Dasselbe gilt für die 20- und 50-Euro-Goldmünzen.</p>
 <p>Der Ausgabepreis bei der Erstausgabe liegt über dem Goldwert, weil er Prägekosten und einen Sammleraufschlag enthält. Beim späteren Verkauf zahlen Händler meist einen Preis nah am Goldwert.</p>` },
-      { h: '100-Euro-Goldmünze verkaufen', html: `<p>Für gängige Jahrgänge zahlen Händler einen Preis nah am Goldwert. Jedes Motiv wird in den fünf deutschen Prägestätten geprägt, erkennbar am Buchstaben A, D, F, G oder J. Komplette Sätze aller fünf Prägestätten, Münzen in Originaletui mit Zertifikat und frühe Jahrgänge erzielen bei Sammlern teils mehr – fragen Sie in diesem Fall auch einen Münzhändler.</p>
+      { h: '100-Euro-Goldmünze verkaufen', html: `<p>Jedes Motiv wird in den fünf deutschen Prägestätten geprägt, erkennbar am Buchstaben A, D, F, G oder J. Komplette Sätze aller fünf Prägestätten, Münzen in Originaletui mit Zertifikat und frühe Jahrgänge erzielen bei Sammlern teils mehr. Fragen Sie in diesem Fall einen Münzhändler.</p>
 <p>Weitere Anlage- und Sammlermünzen finden Sie im <a href="/goldmuenzen-wert/">Goldmünzen-Rechner</a>, Silbermünzen wie die 10- und 20-Euro-Gedenkmünzen im <a href="/silbermuenzen-wert/">Silbermünzen-Rechner</a>.</p>` }
     ],
-    faq: [['Wie viel Gold ist in einer 100-Euro-Goldmünze?', 'Eine halbe Unze, also 15,55 g Feingold mit einem Feingehalt von 999,9.'], ['Kann ich mit der 100-Euro-Goldmünze bezahlen?', 'Ja, sie ist in Deutschland gesetzliches Zahlungsmittel, aber nur zum Nennwert von 100 Euro. Ihr Goldwert liegt um ein Vielfaches höher.'], ['Ist die 100-Euro-Goldmünze mehrwertsteuerfrei?', 'Sie gilt in der Regel als Anlagegold und ist beim Kauf mehrwertsteuerfrei. Liegt der Preis wegen eines Sammlerwerts über 180 % des Goldwerts, kann Mehrwertsteuer anfallen, meist in Form der Differenzbesteuerung. Beim Verkauf durch Privatpersonen fällt keine an.']]
+    faq: [['Wie viel Gold ist in einer 100-Euro-Goldmünze?', 'Eine halbe Unze, also 15,55 g Feingold mit einem Feingehalt von 999,9.'], ['Kann ich mit der 100-Euro-Goldmünze bezahlen?', 'Ja, sie ist in Deutschland gesetzliches Zahlungsmittel, aber nur zum Nennwert von 100 Euro. Ihr Goldwert liegt um ein Vielfaches höher.'], ['Ist die 100-Euro-Goldmünze mehrwertsteuerfrei?', 'Ja, solange der Preis nicht wegen eines Sammlerwerts über 180 % des Goldwerts liegt. Dann entfällt die Anlagegold-Befreiung nach § 25c UStG, meist greift die Differenzbesteuerung. Beim Verkauf durch Privatpersonen fällt keine Umsatzsteuer an.']]
   },
   {
     slug: 'silberrechner',
@@ -848,19 +849,19 @@ module.exports = [
     tile: 'Besteck, Schmuck, Barren',
     keywords: 'silberrechner 2.400 (KD 10) · silber wert rechner · silber berechnen (925 → /925-silber-wert/, 800 → /800-silber-wert/)',
     title: 'Silberrechner: Silber Wert berechnen mit aktuellem Kurs',
-    description: 'Silberrechner mit aktuellem Kurs: Wert von 925er Sterlingsilber, 800er Silberbesteck und Silberschmuck berechnen – mit Materialwert und Ankaufs-Richtwert.',
+    description: 'Silberrechner mit aktuellem Kurs: Wert von 925er Sterlingsilber, 800er Silberbesteck und Silberschmuck berechnen, mit Materialwert und Ankaufs-Richtwert.',
     h1: 'Silberrechner: Was ist mein Silber wert?',
-    intro: 'Silberbesteck, Schmuck oder Münzen: Geben Sie Gewicht und Feingehalt ein und sehen Sie den Silberwert nach aktuellem Kurs.',
+    intro: 'Ein Gramm 925er Silber enthält 0,925 g Feinsilber, ein Gramm 800er Besteck 0,8 g. Der Rechner setzt das Gewicht von Schmuck, Besteck und Münzen mit dem aktuellen Silberkurs in Euro um.',
     calc: { type: 'silver', preset: '925', weight: 100 },
     example: { fineness: '925', metal: 'silver', weights: '50,100,250,500,1000' },
     sections: [
       {
         h: 'Stempel 925, 835 und 800',
-        html: `<p>Die Zahl im Stempel nennt den Silberanteil in Tausendsteln: 925 (Sterlingsilber) sind 92,5 %, 835 sind 83,5 % und 800 sind 80 % reines Silber. Den aktuellen Wert je Gramm zeigt die Tabelle oben. Ausführlich je Legierung: <a href="/925-silber-wert/">925 Silber Wert</a>, <a href="/835-silber-wert/">835 Silber Wert</a> und <a href="/800-silber-wert/">800 Silber Preis</a>.</p>`
+        html: `<p>Die Zahl im Stempel nennt den Silberanteil in Tausendsteln: 925 (Sterlingsilber) sind 92,5 %, 835 sind 83,5 % und 800 sind 80 % reines Silber. Bei 1,28 € je Gramm Feinsilber (Beispiel) ist ein Gramm 925er Silber 1,18 € wert. Ausführlich je Legierung: <a href="/925-silber-wert/">925 Silber Wert</a>, <a href="/835-silber-wert/">835 Silber Wert</a> und <a href="/800-silber-wert/">800 Silber Preis</a>.</p>`
       },
       {
         h: '800 Silber und Silberbesteck',
-        html: `<p>Deutsches Silberbesteck ist häufig mit <strong>800</strong> gestempelt, oft zusammen mit Halbmond und Krone. Es enthält 80 % Silber. Für den Wert zählt das Gesamtgewicht; bei Messern sollten Sie den Griff getrennt betrachten, denn die Klinge ist meist aus Stahl und der Griff oft mit Füllmasse gefüllt. Ausführlich: <a href="/silberbesteck-wert/">Silberbesteck bewerten und verkaufen</a>. Für Münzen gibt es den Rechner für <a href="/silbermuenzen-wert/">Silbermünzen</a>.</p>`
+        html: `<p>Deutsches Silberbesteck ist häufig mit <strong>800</strong> gestempelt, oft zusammen mit Halbmond und Krone. Es enthält 80 % Silber. Für den Wert zählt das Gesamtgewicht; bei Messern betrachten Sie den Griff getrennt, denn die Klinge ist aus Stahl und der Griff mit Füllmasse gefüllt. Ausführlich: <a href="/silberbesteck-wert/">Silberbesteck bewerten und verkaufen</a>. Für Münzen gibt es den Rechner für <a href="/silbermuenzen-wert/">Silbermünzen</a>.</p>`
       },
       {
         h: 'Echtes Silber oder versilbert?',
@@ -871,7 +872,7 @@ module.exports = [
     faq: [
       ['Was bedeutet 925 auf Silber?', '925 bedeutet, dass 92,5 % des Gewichts reines Silber sind. Diese Legierung heißt Sterlingsilber.'],
       ['Was ist versilbertes Besteck wert?', 'Sehr wenig. Die Silberschicht wiegt nur wenige Gramm pro Besteckset. Viele Ankäufer nehmen versilberte Ware gar nicht an.'],
-      ['Wie viel ist 1 kg 800er Silber wert?', 'Ein Kilogramm 800er Silber enthält 800 g Feinsilber. Geben Sie 1000 g und 800er Silber in den Rechner ein, um den aktuellen Wert zu sehen.']
+      ['Wie viel ist 1 kg 800er Silber wert?', 'Ein Kilogramm 800er Silber enthält 800 g Feinsilber. Bei einem Silberpreis von 1,28 € je Gramm Feinsilber (Beispiel) sind das 1.024 €.']
     ]
   },
   {
@@ -882,15 +883,15 @@ module.exports = [
     title: '925 Silber Wert heute: Preis pro Gramm Sterlingsilber',
     description: 'Was ist 925er Silber wert? Preis pro Gramm für Sterlingsilber nach aktuellem Kurs, Rechner für Schmuck, Besteck und Münzen und Tipps zum Verkauf.',
     h1: '925 Silber Wert: Was ist Sterlingsilber heute wert?',
-    intro: 'Die meisten Silberketten, Ringe und viel modernes Besteck tragen den Stempel 925. Gewicht eingeben – der Rechner zeigt den Silberwert nach aktuellem Kurs.',
+    intro: 'Ein Gramm 925er Silber enthält 0,925 g Feinsilber. Der Stempel 925 steht auf den meisten Silberketten und Ringen und auf viel modernem Besteck. Der Rechner setzt das Gewicht mit dem aktuellen Silberkurs in Euro um.',
     calc: { type: 'silver', preset: '925', weight: 100 },
     example: { fineness: '925', metal: 'silver', weights: '10,50,100,500,1000' },
     sections: [
-      { h: '925 Silber: Preis pro Gramm', html: `<p><strong>Kurz gesagt:</strong> 1 Gramm 925er Silber ist heute rund <span data-price="silverq925">–</span> wert, 100 Gramm rund <span data-price="silverq92500">–</span> (reiner Silberwert). 925 bedeutet 92,5 % reines Silber, der Rest ist meist Kupfer. Man nennt diese Legierung Sterlingsilber.</p>` },
-      { h: 'Stempel: 925, Sterling und Löwe', html: `<p>Sterlingsilber trägt den Stempel <strong>925</strong>, oft auch <strong>Sterling</strong> oder <strong>STG</strong>. Britisches Silber zeigt einen schreitenden Löwen. Achtung bei Schmuck mit Zusatz wie „925 vergoldet“: Das Grundmetall ist trotzdem Silber, die dünne Goldschicht hat kaum Wert. Steht dagegen „versilbert“ oder „EPNS“ auf dem Stück, ist es kein massives Silber.</p>` },
+      { h: '925 Silber: Preis pro Gramm', html: `<p>1 Gramm 925er Silber ist heute rund <span data-price="silverq925">–</span> wert, 100 Gramm rund <span data-price="silverq92500">–</span> (reiner Silberwert). 925 bedeutet 92,5 % reines Silber, der Rest ist meist Kupfer. Man nennt diese Legierung Sterlingsilber.</p>` },
+      { h: 'Stempel: 925, Sterling und Löwe', html: `<p>Sterlingsilber trägt den Stempel <strong>925</strong>, oft auch <strong>Sterling</strong> oder <strong>STG</strong>. Britisches Silber zeigt einen schreitenden Löwen. Bei Schmuck mit Zusatz wie „925 vergoldet“ ist das Grundmetall trotzdem Silber, die dünne Goldschicht hat kaum Wert. Steht dagegen „versilbert“ oder „EPNS“ auf dem Stück, ist es kein massives Silber.</p>` },
       { h: '925 Silber verkaufen', html: `<p>Für Silberschmuck zahlen Ankäufer meist deutlich unter dem Materialwert, weil Verschlüsse, Steine und das Einschmelzen abgezogen werden. Lohnend wird der Verkauf vor allem bei größeren Mengen. Schwere Stücke und Besteck bewerten Sie unter <a href="/silberbesteck-wert/">Silberbesteck Wert</a>, ältere Legierungen unter <a href="/800-silber-wert/">800 Silber</a> und <a href="/835-silber-wert/">835 Silber</a>. Den Ablauf beim Ankauf erklärt <a href="/silber-verkaufen/">Silber verkaufen</a>.</p>` }
     ],
-    faq: [['Wie viel Silber ist in 925er Silber?','925er Silber besteht zu 92,5 % aus reinem Silber, also 925 Tausendstel.'],['Ist 925 Silber echtes Silber?','Ja. 925 ist der Stempel für Sterlingsilber, die übliche Legierung für Silberschmuck.'],['Warum läuft 925er Silber an?','Silber reagiert mit Schwefel aus der Luft zu dunklem Silbersulfid, der Kupferanteil beschleunigt das. Am Silberwert ändert das nichts.']]
+    faq: [['Wie viel Silber ist in 925er Silber?','925er Silber besteht zu 92,5 % aus reinem Silber, also 925 Tausendstel.'],['Ist 925 Silber echtes Silber?','Ja. 925 ist der Stempel für Sterlingsilber, die übliche Legierung für Silberschmuck.'],['Warum läuft 925er Silber an?','Silber reagiert mit Schwefel aus der Luft zu dunklem Silbersulfid, der Kupferanteil beschleunigt das.']]
   },
   {
     slug: '800-silber-wert',
@@ -900,16 +901,16 @@ module.exports = [
     title: '800 Silber Preis heute: Was ist 800er Silber pro Gramm wert?',
     description: 'Was ist 800er Silber wert? Preis pro Gramm nach aktuellem Silberkurs, Rechner für Ihr Gewicht und woran Sie 800er Silber mit Halbmond und Krone erkennen.',
     h1: '800 Silber Preis: Was ist 800er Silber heute wert?',
-    intro: '800er Silber ist die klassische Legierung für altes deutsches Tafelsilber und Silberwaren. Gewicht eingeben – der Rechner zeigt den Silberwert nach aktuellem Kurs.',
+    intro: '800er Silber besteht zu 80 % aus Silber und zu 20 % aus Kupfer. Es ist die klassische Legierung für altes deutsches Tafelsilber. Der Rechner setzt Ihr Gewicht mit dem aktuellen Silberkurs in Euro um.',
     calc: { type: 'silver', preset: '800', weight: 100 },
     example: { fineness: '800', metal: 'silver', weights: '50,100,250,500,1000' },
     sections: [
-      { h: '800 Silber: Preis pro Gramm', html: `<p><strong>Kurz gesagt:</strong> 1 Gramm 800er Silber ist heute rund <span data-price="silverq800">–</span> wert, 1 Kilogramm rund <span data-price="silverq800000">–</span> (reiner Silberwert). 800 bedeutet 80 % reines Silber, der Rest ist Kupfer.</p>
+      { h: '800 Silber: Preis pro Gramm', html: `<p>1 Gramm 800er Silber ist heute rund <span data-price="silverq800">–</span> wert, 1 Kilogramm rund <span data-price="silverq800000">–</span> (reiner Silberwert). 800 bedeutet 80 % reines Silber, der Rest ist Kupfer.</p>
 <div class="table-wrap"><table><thead><tr><th>Stempel</th><th class="num">Silberanteil</th><th class="num">Wert je Gramm heute</th></tr></thead><tbody><tr><td>800</td><td class="num">80,0 %</td><td class="num"><span data-price="silverq800">–</span></td></tr><tr><td>835</td><td class="num">83,5 %</td><td class="num"><span data-price="silverq835">–</span></td></tr><tr><td>925</td><td class="num">92,5 %</td><td class="num"><span data-price="silverq925">–</span></td></tr><tr><td>999</td><td class="num">99,9 %</td><td class="num"><span data-price="silverq999">–</span></td></tr></tbody></table></div>` },
-      { h: '800er Silber erkennen', html: `<p>Deutsche Silberwaren tragen seit 1888 oft die Zahl <strong>800</strong> zusammen mit <strong>Halbmond und Krone</strong>. Dazu kommt häufig eine Herstellermarke. Fehlt eine Zahl und stehen nur 90 oder 100 auf Besteck, ist es versilbert und hat kaum Silberwert. Vasen, Schalen und Leuchter können mit Füllmasse oder Holzsockel beschwert sein – wiegen Sie solche Teile nicht einfach komplett.</p>` },
-      { h: '800 Silber verkaufen', html: `<p>Ankäufer rechnen mit dem Silberanteil und ziehen ihre Kosten ab. Bei großen Mengen Tafelsilber lohnt es sich, mehrere Angebote einzuholen. Besteck mit hohlen Messergriffen bewerten Sie besser unter <a href="/silberbesteck-wert/">Silberbesteck Wert</a>. Den Ablauf erklärt <a href="/silber-verkaufen/">Silber verkaufen</a>; für Schmuck mit 925-Stempel gibt es <a href="/925-silber-wert/">925 Silber Wert</a>.</p>` }
+      { h: '800er Silber erkennen', html: `<p>Deutsche Silberwaren tragen seit 1888 oft die Zahl <strong>800</strong> zusammen mit <strong>Halbmond und Krone</strong>. Dazu kommt häufig eine Herstellermarke. Fehlt eine Zahl und stehen nur 90 oder 100 auf Besteck, ist es versilbert und hat kaum Silberwert. Vasen, Schalen und Leuchter können mit Füllmasse oder Holzsockel beschwert sein. Wiegen Sie solche Teile nicht komplett.</p>` },
+      { h: '800 Silber verkaufen', html: `<p>Ankäufer rechnen mit dem Silberanteil und ziehen ihre Kosten ab. Besteck mit hohlen Messergriffen bewerten Sie besser unter <a href="/silberbesteck-wert/">Silberbesteck Wert</a>. Den Ablauf erklärt <a href="/silber-verkaufen/">Silber verkaufen</a>; für Schmuck mit 925-Stempel gibt es <a href="/925-silber-wert/">925 Silber Wert</a>.</p>` }
     ],
-    faq: [['Wie viel ist 800er Silber pro Gramm wert?','Ein Gramm 800er Silber enthält 0,8 g Feinsilber. Der aktuelle Wert steht oben auf der Seite und wird mit dem Silberkurs aktualisiert.'],['Was bedeutet Halbmond und Krone?','Das Zeichen wurde in Deutschland für Silberwaren eingeführt und steht zusammen mit der Feingehaltszahl, meist 800. Es zeigt echtes Silber an.'],['Ist 800 Silber weniger wert als 925?','Pro Gramm ja, weil es nur 80 % statt 92,5 % Silber enthält.']]
+    faq: [['Wie viel ist 800er Silber pro Gramm wert?','Ein Gramm 800er Silber enthält 0,8 g Feinsilber. Bei einem Silberpreis von 1,28 € je Gramm Feinsilber (Beispiel) sind das 1,02 €.'],['Was bedeutet Halbmond und Krone?','Das Zeichen wurde in Deutschland für Silberwaren eingeführt und steht zusammen mit der Feingehaltszahl, meist 800. Es zeigt echtes Silber an.'],['Ist 800 Silber weniger wert als 925?','Pro Gramm ja, weil es nur 80 % statt 92,5 % Silber enthält.']]
   },
   {
     slug: '835-silber-wert',
@@ -917,15 +918,15 @@ module.exports = [
     inNav: false,
     keywords: '835 silber 2.900 (KD 9) · preis für 835 silber 1.000 · silber 835 1.000 · 835 silber wert · 835 gold oder silber',
     title: '835 Silber Wert heute: Preis pro Gramm für 835er Silber',
-    description: 'Was ist 835er Silber wert? Preis pro Gramm nach aktuellem Silberkurs, Rechner für Ihr Gewicht und wo der Stempel 835 vorkommt – Besteck, Schmuck und Silberwaren.',
+    description: 'Was ist 835er Silber wert? Preis pro Gramm nach aktuellem Silberkurs, Rechner für Ihr Gewicht und Fundorte des Stempels 835: Besteck, Schmuck, Silberwaren.',
     h1: '835 Silber Wert: Was ist 835er Silber heute wert?',
-    intro: 'Der Stempel 835 steht vor allem auf älterem Silberbesteck und Silberschmuck. Gewicht eingeben – der Rechner zeigt den Silberwert nach aktuellem Kurs.',
+    intro: 'Der Stempel 835 steht vor allem auf älterem Silberbesteck und Silberschmuck und bedeutet 83,5 % Silber. Der Rechner setzt Ihr Gewicht mit dem aktuellen Silberkurs in Euro um.',
     calc: { type: 'silver', preset: '835', weight: 100 },
     example: { fineness: '835', metal: 'silver', weights: '50,100,250,500,1000' },
     sections: [
-      { h: '835 Silber: Preis pro Gramm', html: `<p><strong>Kurz gesagt:</strong> 1 Gramm 835er Silber ist heute rund <span data-price="silverq835">–</span> wert, 100 Gramm rund <span data-price="silverq83500">–</span> (reiner Silberwert). 835 bedeutet 83,5 % reines Silber, der Rest ist Kupfer.</p>` },
+      { h: '835 Silber: Preis pro Gramm', html: `<p>1 Gramm 835er Silber ist heute rund <span data-price="silverq835">–</span> wert, 100 Gramm rund <span data-price="silverq83500">–</span> (reiner Silberwert). 835 bedeutet 83,5 % reines Silber, der Rest ist Kupfer.</p>` },
       { h: 'Ist 835 Gold oder Silber?', html: `<p>835 ist eine <strong>Silber</strong>-Legierung. Für Gold sind andere Stempel üblich, etwa 333, 585 oder 750. Wenn ein gelbliches Stück 835 trägt, ist es meist vergoldetes Silber. Den Wert bestimmt dann der Silberanteil. Typische Gegenstände mit 835 sind Besteck, Becher, Dosen und Schmuck, häufig aus Deutschland und den Niederlanden.</p>` },
-      { h: '835 Silber verkaufen', html: `<p>Wiegen Sie massive Teile und rechnen Sie mit dem Rechner den Silberwert aus. Ankäufer ziehen ihre Kosten ab, deshalb lohnen sich Vergleichsangebote. Für Besteck mit Messern beachten Sie die Hinweise unter <a href="/silberbesteck-wert/">Silberbesteck Wert</a>. Weitere Legierungen: <a href="/800-silber-wert/">800 Silber</a> und <a href="/925-silber-wert/">925 Silber</a>.</p>` }
+      { h: '835 Silber verkaufen', html: `<p>Wiegen Sie massive Teile und rechnen Sie mit dem Rechner den Silberwert aus. Ankäufer ziehen ihre Kosten ab. Für Besteck mit Messern beachten Sie die Hinweise unter <a href="/silberbesteck-wert/">Silberbesteck Wert</a>. Weitere Legierungen: <a href="/800-silber-wert/">800 Silber</a> und <a href="/925-silber-wert/">925 Silber</a>.</p>` }
     ],
     faq: [['Wie viel Silber ist in 835er Silber?','835er Silber enthält 83,5 % reines Silber.'],['Ist 835 echtes Silber?','Ja. 835 ist ein gängiger Feingehalt für Silberwaren und Schmuck.'],['Was ist besser, 835 oder 925?','925 enthält mehr Silber und ist pro Gramm etwas mehr wert. Für die Echtheit sind beide Stempel gleich gut.']]
   },
@@ -935,10 +936,10 @@ module.exports = [
     inNav: false,
     tile: 'Besteck bewerten und verkaufen',
     keywords: 'silberbesteck verkaufen 5.400 (KD 14) · silberbesteck wert 1.600 (KD 15)',
-    title: 'Silberbesteck Wert berechnen – und richtig verkaufen',
+    title: 'Silberbesteck Wert berechnen und richtig verkaufen',
     description: 'Was ist Silberbesteck wert? Gewicht und Stempel (800, 835, 925) eingeben, Silberwert sehen und erfahren, wie Sie Silberbesteck zum fairen Preis verkaufen.',
     h1: 'Silberbesteck verkaufen: Was ist mein Silberbesteck wert?',
-    intro: 'Geerbtes Tafelsilber liegt oft jahrelang in der Schublade. Bevor Sie Silberbesteck verkaufen, zeigt der Rechner in Sekunden, wie viel Silber darin steckt – und worauf es beim Verkauf ankommt.',
+    intro: 'Ein Kilogramm 800er Silberbesteck enthält 800 g Feinsilber, bei Besteck mit Messern weniger, weil die Klingen aus Stahl sind. Der Rechner nennt Silberwert und Ankaufs-Richtwert nach aktuellem Kurs.',
     calc: { type: 'silver', preset: '800', weight: 1000 },
     example: { fineness: '800', metal: 'silver', weights: '250,500,1000,2000,3000' },
     sections: [
@@ -959,16 +960,16 @@ module.exports = [
         html: `<ul>
 <li><strong>Erst rechnen, dann verkaufen:</strong> Mit dem Silberwert aus dem Rechner erkennen Sie, ob ein Angebot fair ist.</li>
 <li><strong>Nach Stempel sortieren:</strong> 800er, 925er und versilbertes Besteck getrennt anbieten.</li>
-<li><strong>Sammlerwert prüfen:</strong> Komplette Garnituren bekannter Hersteller oder Jugendstil-Besteck können über dem Materialwert verkauft werden – etwa über Auktionen oder Silberbesteck-Händler, die einzelne Teile nachkaufen.</li>
-<li><strong>Angebote vergleichen:</strong> Silber wird mit größeren Abschlägen angekauft als Gold. Online-Ankäufer, Scheideanstalten und Juweliere zahlen teils sehr unterschiedlich.</li>
+<li><strong>Sammlerwert prüfen:</strong> Komplette Garnituren bekannter Hersteller oder Jugendstil-Besteck können über dem Materialwert verkauft werden, etwa über Auktionen oder Silberbesteck-Händler, die einzelne Teile nachkaufen.</li>
+<li><strong>Abschläge:</strong> Silber wird mit größeren Abschlägen angekauft als Gold. Online-Ankäufer, Scheideanstalten und Juweliere zahlen teils sehr unterschiedlich.</li>
 </ul>
 <p>Für andere Silbergegenstände nutzen Sie den <a href="/silberrechner/">Silberrechner</a>, für Münzen den Rechner für <a href="/silbermuenzen-wert/">Silbermünzen</a>. Alles rund um den Silberankauf finden Sie unter <a href="/silber-verkaufen/">Silber verkaufen</a>, den Kurs unter <a href="/silberpreis-pro-gramm/">Silberpreis pro Gramm</a>.</p>`
       }
     ],
     faq: [
-      ['Was ist ein Kilo 800er Silberbesteck wert?', 'Ein Kilogramm 800er Silber enthält 800 g Feinsilber. Den aktuellen Materialwert zeigt die Tabelle oben. Bei Besteck mit Messern ist der tatsächliche Silberanteil wegen der Stahlklingen geringer.'],
+      ['Was ist ein Kilo 800er Silberbesteck wert?', 'Ein Kilogramm 800er Silber enthält 800 g Feinsilber. Bei einem Silberpreis von 1,28 € je Gramm Feinsilber (Beispiel) sind das 1.024 €. Bei Besteck mit Messern ist der tatsächliche Silberanteil wegen der Stahlklingen geringer.'],
       ['Wie erkenne ich, ob mein Besteck versilbert ist?', 'Versilbertes Besteck trägt meist die Zahl 90 oder 100 oder Herstellerangaben wie „versilbert“. Echtes Silber ist mit 800, 835 oder 925 gestempelt.'],
-      ['Lohnt es sich, Silberbesteck zu verkaufen?', 'Bei größeren Mengen massiven Silbers durchaus. Vergleichen Sie mehrere Angebote und prüfen Sie bei kompletten Markengarnituren, ob ein Verkauf als Besteck mehr bringt als der Materialwert.']
+      ['Lohnt es sich, Silberbesteck zu verkaufen?', 'Bei größeren Mengen massiven Silbers durchaus. Bei kompletten Markengarnituren prüfen Sie, ob ein Verkauf als Besteck mehr bringt als der Materialwert.']
     ]
   },
   {
@@ -977,16 +978,16 @@ module.exports = [
     inNav: false,
     tile: 'Maple Leaf, 5 DM, 10 Euro …',
     keywords: 'silbermünzen verkaufen 6.600 (KD 19) · silbermünzen wert 1.300 (KD 26) · unze silber verkaufen 210 · silbermünzen ankauf online 320',
-    title: 'Silbermünzen Wert berechnen – Silbermünzen verkaufen',
-    description: 'Was sind Ihre Silbermünzen wert? Münze wählen, Anzahl eingeben und den Silberwert sehen – für Silberunzen, 5-DM-Adler, 10-DM- und 10-Euro-Gedenkmünzen.',
+    title: 'Silbermünzen Wert berechnen und verkaufen',
+    description: 'Was sind Ihre Silbermünzen wert? Münze wählen, Anzahl eingeben und den Silberwert sehen, für Silberunzen, 5-DM-Adler, 10-DM- und 10-Euro-Gedenkmünzen.',
     h1: 'Silbermünzen Wert: Was sind meine Silbermünzen wert?',
-    intro: 'Silberunzen, alte 5-Mark-Stücke oder 10-Euro-Gedenkmünzen: Wählen Sie Ihre Münze und die Anzahl – der Rechner zeigt den Silberwert nach aktuellem Kurs.',
+    intro: 'Eine Silberunze enthält 31,1 g Feinsilber, ein 5-DM-Silberadler 7 g, eine 10-Euro-Gedenkmünze von 2002 bis 2010 16,65 g. Der Rechner nennt den Silberwert Ihrer Münzen nach aktuellem Kurs.',
     calc: { type: 'silvercoins', preset: 'maple-ag', count: 10 },
     sections: [
       {
         h: 'Anlagemünzen und Gedenkmünzen',
         html: `<p><strong>Silberunzen</strong> wie Maple Leaf, Wiener Philharmoniker oder Krügerrand Silber enthalten genau eine Feinunze Silber (31,1 g). Sie werden weltweit gehandelt und lassen sich leicht verkaufen.</p>
-<p><strong>Deutsche Gedenk- und Umlaufmünzen</strong> wie der 5-DM-Silberadler, 10-DM-, 10-Euro- und 20-Euro-Gedenkmünzen bestehen aus einer Silberlegierung (625er oder 925er). Ihr Silbergehalt ist geringer, als ihr Gewicht vermuten lässt. Achtung bei 10-Euro-Münzen ab 2011: Nur die Spiegelglanz-Ausgaben sind aus Silber, die normalen Stempelglanz-Münzen bestehen aus Kupfernickel. Euro-Gedenkmünzen sind in Deutschland gesetzliches Zahlungsmittel; bei heutigen Silberpreisen liegt der Silberwert aber über dem Nennwert.</p>`
+<p><strong>Deutsche Gedenk- und Umlaufmünzen</strong> wie der 5-DM-Silberadler, 10-DM-, 10-Euro- und 20-Euro-Gedenkmünzen bestehen aus einer Silberlegierung (625er oder 925er). Ihr Silbergehalt ist geringer, als ihr Gewicht vermuten lässt. Bei 10-Euro-Münzen ab 2011 sind nur die Spiegelglanz-Ausgaben aus Silber, die normalen Stempelglanz-Münzen bestehen aus Kupfernickel. Euro-Gedenkmünzen sind in Deutschland gesetzliches Zahlungsmittel; bei heutigen Silberpreisen liegt der Silberwert aber über dem Nennwert.</p>`
       },
       {
         h: 'Silbermünzen verkaufen',
@@ -994,7 +995,7 @@ module.exports = [
 <li><strong>Silberwert kennen:</strong> Der Rechner zeigt, was Ihre Münzen als Silber wert sind.</li>
 <li><strong>Ausgabe prüfen:</strong> Bei 10-Euro-Münzen ab 2011 zuerst klären, ob es die silberne Spiegelglanz-Ausgabe ist.</li>
 <li><strong>Sammlerwert beachten:</strong> Seltene Jahrgänge, Prägestätten oder Spiegelglanz-Ausgaben können mehr wert sein als ihr Silber.</li>
-<li><strong>Online oder vor Ort:</strong> Silberankäufer im Internet zahlen oft transparente Preise je Unze; bei kleinen Mengen lohnt sich der Weg zum Händler vor Ort.</li>
+<li><strong>Online oder vor Ort:</strong> Online-Ankäufer nennen Preise je Unze; bei kleinen Mengen lohnt sich der Weg zum Händler vor Ort.</li>
 </ul>
 <p>Eigene Seiten mit Münzdaten gibt es für <a href="/5-dm-muenzen-wert/">5 DM Münzen</a>, <a href="/10-dm-silbermuenzen-wert/">10 DM Silbermünzen</a>, <a href="/10-euro-silbermuenzen-wert/">10 Euro Silbermünzen</a>, <a href="/schilling-silbermuenzen-wert/">Schilling-Silbermünzen</a>, den <a href="/maria-theresien-taler-wert/">Maria-Theresien-Taler</a>, <a href="/maple-leaf-silber-wert/">Maple Leaf Silber</a>, <a href="/kruegerrand-silber-wert/">Krügerrand Silber</a> und <a href="/philharmoniker-silber-wert/">Wiener Philharmoniker Silber</a>. Silberbarren und den Ablauf beim Silberankauf finden Sie unter <a href="/silber-verkaufen/">Silber verkaufen</a>, den aktuellen <a href="/silberpreis-pro-gramm/">Silberpreis pro Gramm</a> auf einer eigenen Seite. Goldmünzen bewerten Sie mit dem <a href="/goldmuenzen-wert/">Goldmünzen-Rechner</a>.</p>`
       }
@@ -1002,7 +1003,7 @@ module.exports = [
     faq: [
       ['Wie viel Silber ist in einem 5-DM-Stück?', 'Der 5-DM-Silberadler (1951–1974) wiegt 11,2 g und besteht aus 625er Silber. Er enthält damit 7 g Feinsilber.'],
       ['Sind 10-Euro-Gedenkmünzen aus Silber?', 'Die Ausgaben von 2002 bis 2010 bestehen aus 925er Silber (16,65 g Feinsilber). Von 2011 bis 2015 ist nur die Spiegelglanz-Ausgabe aus 625er Silber (10 g Feinsilber), die Stempelglanz-Ausgabe aus Kupfernickel. Spätere 10-Euro-Münzen enthalten kein Silber; seit 2016 gibt es dafür 20-Euro-Gedenkmünzen aus 925er Silber.'],
-      ['Wie viel ist eine Unze Silber wert?', 'Eine Silberunze enthält 31,1 g Feinsilber. Ihr Materialwert ergibt sich aus dem aktuellen Silberpreis; der Rechner oben zeigt ihn für Maple Leaf, Philharmoniker und andere Unzen.']
+      ['Wie viel ist eine Unze Silber wert?', 'Eine Silberunze enthält 31,1 g Feinsilber. Bei einem Silberpreis von 1,28 € je Gramm (Beispiel) sind das rund 39,81 € Materialwert.']
     ]
   },
   {
@@ -1014,18 +1015,18 @@ module.exports = [
     title: 'Maple Leaf Silber Wert heute: Was ist die Silberunze wert?',
     description: 'Was ist ein Maple Leaf aus Silber wert? Silberwert der 1-Unzen-Münze nach aktuellem Kurs, Münzdaten, Echtheitsmerkmale und was Händler beim Ankauf zahlen.',
     h1: 'Maple Leaf Silber: Was ist die Silberunze heute wert?',
-    intro: 'Der Maple Leaf aus Kanada ist eine der meistverkauften Silbermünzen der Welt. Geben Sie die Anzahl ein – der Rechner zeigt den aktuellen Silberwert.',
+    intro: 'Der Silber-Maple-Leaf aus Kanada (999,9 Feinsilber, 38 mm Durchmesser) enthält eine Feinunze, also 31,10 g Silber. Der Rechner setzt die Stückzahl mit dem aktuellen Silberkurs in Euro um.',
     calc: { type: 'silvercoins', preset: 'maple-ag' },
     sections: [
       { h: 'Maple Leaf Silber: Daten im Überblick', html: `<div class="table-wrap"><table><tbody><tr><th scope="row">Ausgabeland</th><td>Kanada (Royal Canadian Mint)</td></tr><tr><th scope="row">Erstausgabe</th><td>1988</td></tr><tr><th scope="row">Nennwert</th><td>5 Kanadische Dollar</td></tr><tr><th scope="row">Feingehalt</th><td>999,9</td></tr><tr><th scope="row">Feinsilber</th><td>31,10 g (1 Unze)</td></tr><tr><th scope="row">Durchmesser</th><td>38 mm</td></tr></tbody></table></div>
-<p>Die Rückseite zeigt das Ahornblatt, das Wahrzeichen Kanadas, die Vorderseite den britischen Monarchen: ältere Jahrgänge Elizabeth II., neuere Charles III. Für den Silberwert spielt der Jahrgang bei Anlagemünzen keine Rolle.</p>
+<p>Die Rückseite zeigt das Ahornblatt, das Wahrzeichen Kanadas, die Vorderseite den britischen Monarchen: ältere Jahrgänge Elizabeth II., neuere Charles III. Beim Silberwert ist der Jahrgang bei Anlagemünzen egal.</p>
 <div class="table-wrap"><table><thead><tr><th>Menge</th><th class="num">Feinsilber</th><th class="num">Silberwert heute</th></tr></thead><tbody><tr><td>1 Münze</td><td class="num">31,10 g</td><td class="num"><span data-price="silverozv">–</span></td></tr><tr><td>25 Münzen (Tube)</td><td class="num">777,6 g</td><td class="num"><span data-price="silverq777587">–</span></td></tr><tr><td>500 Münzen (Monsterbox)</td><td class="num">15,55 kg</td><td class="num"><span data-price="silverq15551738">–</span></td></tr></tbody></table></div>` },
-      { h: 'Echten Maple Leaf erkennen', html: `<p>Seit 2014 trägt der Silber-Maple feine radiale Linien im Hintergrund und ein kleines, per Laser eingraviertes Ahornblatt als Sicherheitsmerkmal. Prüfen Sie zusätzlich Gewicht und Größe: 31,1 g bei 38 mm Durchmesser. Silber ist nicht magnetisch – haftet die Münze an einem Magneten, ist sie gefälscht.</p>
+      { h: 'Echten Maple Leaf erkennen', html: `<p>Seit 2014 trägt der Silber-Maple feine radiale Linien im Hintergrund und ein kleines, per Laser eingraviertes Ahornblatt als Sicherheitsmerkmal. Prüfen Sie zusätzlich Gewicht und Größe: 31,1 g bei 38 mm Durchmesser. Silber ist nicht magnetisch: Haftet die Münze an einem Magneten, ist sie gefälscht.</p>
 <p>Weißliche Flecken, sogenannte Milchflecken, sind bei Silber-Maples häufig. Sie entstehen bei der Herstellung und ändern nichts am Silbergehalt.</p>` },
-      { h: 'Maple Leaf Silber verkaufen', html: `<p>Händler zahlen für Silber-Maples einen Preis nah am Silberwert. Beim Kauf haben Sie allerdings mehr bezahlt: Neue Silbermünzen kosten beim Händler in der Regel 19 % Umsatzsteuer, nur Stücke aus Altbestand oder Rückkauf werden teils differenzbesteuert angeboten. Dazu kommt die Händlermarge. Beim Verkauf durch Privatpersonen fällt keine Mehrwertsteuer an. Rechnen Sie deshalb damit, dass der Ankaufspreis spürbar unter Ihrem damaligen Kaufpreis liegt, solange der Silberpreis nicht deutlich gestiegen ist.</p>
+      { h: 'Maple Leaf Silber verkaufen', html: `<p>Händler zahlen für Silber-Maples einen Preis nah am Silberwert. Beim Kauf haben Sie allerdings mehr bezahlt: Neue Silbermünzen kosten beim Händler in der Regel 19 % Umsatzsteuer, nur Stücke aus Altbestand oder Rückkauf werden teils differenzbesteuert angeboten. Dazu kommt die Händlermarge. Beim Verkauf durch Privatpersonen fällt keine Mehrwertsteuer an. Der Ankaufspreis liegt darum spürbar unter dem damaligen Kaufpreis, solange der Silberpreis nicht deutlich gestiegen ist.</p>
 <p>Andere Silbermünzen bewerten Sie mit dem <a href="/silbermuenzen-wert/">Silbermünzen-Rechner</a>, den Maple Leaf aus Gold unter <a href="/maple-leaf-gold-wert/">Maple Leaf Gold</a>. Den Ablauf beim Silberankauf erklärt <a href="/silber-verkaufen/">Silber verkaufen</a>.</p>` }
     ],
-    faq: [["Wie viel Silber ist in einem Maple Leaf?","Ein Maple Leaf aus Silber enthält eine Feinunze, also 31,10 g Feinsilber mit einem Feingehalt von 999,9."],["Warum bekomme ich beim Verkauf weniger, als ich bezahlt habe?","Im Kaufpreis steckten Mehrwertsteuer und Händlermarge. Beim Verkauf zahlt der Händler einen Preis nah am Silberwert, ohne diese Aufschläge."],["Spielt der Nennwert von 5 Dollar eine Rolle?","Nein. Der Nennwert ist symbolisch, der Silberwert liegt um ein Vielfaches darüber."]]
+    faq: [["Wie viel Silber ist in einem Maple Leaf?","Ein Maple Leaf aus Silber enthält eine Feinunze, also 31,10 g Feinsilber mit einem Feingehalt von 999,9."],["Warum bekomme ich beim Verkauf weniger, als ich bezahlt habe?","Im Kaufpreis steckten Mehrwertsteuer und Händlermarge. Beim Verkauf zahlt der Händler einen Preis nah am Silberwert, ohne diese Aufschläge."],["Ist ein Maple Leaf mehr wert als 5 Dollar?","Ja. Der Nennwert ist symbolisch, der Silberwert liegt um ein Vielfaches darüber."]]
   },
   {
     slug: 'kruegerrand-silber-wert',
@@ -1036,16 +1037,16 @@ module.exports = [
     title: 'Krügerrand Silber Wert heute: Was ist die Silberunze wert?',
     description: 'Was ist ein Krügerrand aus Silber wert? Silberwert der 1-Unzen-Münze nach aktuellem Kurs, Münzdaten, Unterschiede zum Gold-Krügerrand und Hinweise zum Verkauf.',
     h1: 'Krügerrand Silber: Was ist die Silberunze heute wert?',
-    intro: 'Den berühmten Krügerrand gibt es seit einigen Jahren auch in Silber. Geben Sie die Anzahl ein – der Rechner zeigt den aktuellen Silberwert.',
+    intro: 'Der Silber-Krügerrand erschien 2017 zum 50. Jubiläum der Goldmünze und enthält 31,10 g Feinsilber (999). Der Rechner setzt die Stückzahl mit dem aktuellen Silberkurs in Euro um.',
     calc: { type: 'silvercoins', preset: 'kruegerrand-ag' },
     sections: [
-      { h: 'Krügerrand Silber: Daten im Überblick', html: `<p><strong>Kurz gesagt:</strong> Ein Krügerrand Silber enthält 1 Unze (31,1 g) Feinsilber und ist heute rund <span data-price="silverozv">–</span> wert (reiner Silberwert).</p>
+      { h: 'Krügerrand Silber: Daten im Überblick', html: `<p>Ein Krügerrand Silber enthält 1 Unze (31,1 g) Feinsilber und ist heute rund <span data-price="silverozv">–</span> wert (reiner Silberwert).</p>
 <div class="table-wrap"><table><tbody><tr><th scope="row">Ausgabeland</th><td>Südafrika (South African Mint)</td></tr><tr><th scope="row">Erstausgabe</th><td>2017, zum 50. Jubiläum des Krügerrands</td></tr><tr><th scope="row">Nennwert</th><td>1 Rand</td></tr><tr><th scope="row">Feingehalt</th><td>999</td></tr><tr><th scope="row">Feinsilber</th><td>31,10 g (1 Unze)</td></tr><tr><th scope="row">Durchmesser</th><td>rund 38,7 mm</td></tr></tbody></table></div>
 <p>Das Motiv entspricht dem Gold-Krügerrand: Paul Kruger auf der Vorderseite, ein Springbock auf der Rückseite. Die Unterschiede zur Goldmünze: Der Silber-Krügerrand besteht aus Feinsilber (999) statt aus 22-karätigem Gold (916,7), ist mit rund 38,7 mm deutlich größer als der Gold-Krügerrand (32,77 mm) und trägt einen Nennwert von 1 Rand, die Goldmünze dagegen keinen.</p>
 <div class="table-wrap"><table><thead><tr><th>Menge</th><th class="num">Feinsilber</th><th class="num">Silberwert heute</th></tr></thead><tbody><tr><td>1 Münze</td><td class="num">31,10 g</td><td class="num"><span data-price="silverozv">–</span></td></tr><tr><td>25 Münzen (Tube)</td><td class="num">777,6 g</td><td class="num"><span data-price="silverq777587">–</span></td></tr><tr><td>500 Münzen (Monsterbox)</td><td class="num">15,55 kg</td><td class="num"><span data-price="silverq15551738">–</span></td></tr></tbody></table></div>` },
 
       { h: 'Krügerrand Silber verkaufen', html: `<p>Händler zahlen für den Silber-Krügerrand einen Preis nah am Silberwert. Beim Kauf haben Sie mehr bezahlt: Neue Silbermünzen kosten beim Händler in der Regel 19 % Umsatzsteuer, nur Stücke aus Altbestand oder Rückkauf werden teils differenzbesteuert angeboten. Dazu kommt die Händlermarge. Beim Verkauf durch Privatpersonen fällt keine Mehrwertsteuer an.</p>
-<p>Ausgaben in polierter Platte mit kleiner Auflage können einen Sammlerwert über dem Silberwert haben – lassen Sie solche Stücke vorher von einem Münzhändler bewerten. Den Gold-Krügerrand finden Sie unter <a href="/kruegerrand-wert/">Krügerrand Wert</a>, weitere Silbermünzen im <a href="/silbermuenzen-wert/">Silbermünzen-Rechner</a>.</p>` }
+<p>Ausgaben in polierter Platte mit kleiner Auflage können einen Sammlerwert über dem Silberwert haben. Lassen Sie solche Stücke vorher von einem Münzhändler bewerten. Den Gold-Krügerrand finden Sie unter <a href="/kruegerrand-wert/">Krügerrand Wert</a>, weitere Silbermünzen im <a href="/silbermuenzen-wert/">Silbermünzen-Rechner</a>.</p>` }
     ],
     faq: [["Wie viel Silber ist in einem Krügerrand Silber?","Ein Silber-Krügerrand enthält eine Feinunze, also 31,10 g Feinsilber mit einem Feingehalt von 999."],["Hat der Silber-Krügerrand einen Nennwert?","Ja, 1 Rand. Der Gold-Krügerrand hat dagegen keinen aufgeprägten Nennwert."],["Ist der Krügerrand Silber mehr wert als ein Maple Leaf?","Beim Silberwert nicht: Beide enthalten eine Unze Feinsilber. Unterschiede gibt es nur beim Kauf- und Ankaufspreis einzelner Händler."]]
   },
@@ -1056,15 +1057,15 @@ module.exports = [
     group: 'silbermuenzen',
     keywords: 'maria theresien taler 1.300 (KD 9) · maria theresien taler wert 720 · maria theresien taler silber 720 · maria theresien taler 1780',
     title: 'Maria-Theresien-Taler Wert heute: Silberwert in Euro',
-    description: 'Was ist ein Maria-Theresien-Taler wert? Silberwert nach aktuellem Kurs, Gewicht und Feingehalt, woran Sie Nachprägungen von 1780 erkennen und was Händler zahlen.',
+    description: 'Was ist ein Maria-Theresien-Taler wert? Silberwert nach aktuellem Kurs, Gewicht, Feingehalt, Nachprägungen von 1780 und was Händler zahlen.',
     h1: 'Maria-Theresien-Taler Wert: Was ist der Taler heute wert?',
-    intro: 'Fast jeder Maria-Theresien-Taler trägt die Jahreszahl 1780 – auch wenn er viel jünger ist. Anzahl wählen, der Rechner zeigt den Silberwert nach aktuellem Kurs.',
+    intro: 'Fast jeder Maria-Theresien-Taler trägt die Jahreszahl 1780, auch wenn er viel jünger ist. Er wiegt 28,0668 g und enthält 23,389 g Feinsilber (833,3/1000). Der Rechner setzt die Stückzahl mit dem Silberkurs um.',
     calc: { type: 'silvercoins', preset: 'mtt' },
     sections: [
-      { h: 'Maria-Theresien-Taler: Daten', html: `<p><strong>Kurz gesagt:</strong> Ein Maria-Theresien-Taler enthält 23,389 g Feinsilber und ist heute rund <span data-price="silverq23389">–</span> wert (reiner Silberwert).</p>
+      { h: 'Maria-Theresien-Taler: Daten', html: `<p>Ein Maria-Theresien-Taler enthält 23,389 g Feinsilber und ist heute rund <span data-price="silverq23389">–</span> wert (reiner Silberwert).</p>
 <div class="table-wrap"><table><tbody><tr><th scope="row">Ausgabeland</th><td>Österreich (heute Münze Österreich)</td></tr><tr><th scope="row">Jahreszahl</th><td>1780 (Todesjahr Maria Theresias, bei Nachprägungen beibehalten)</td></tr><tr><th scope="row">Gewicht</th><td>28,0668 g</td></tr><tr><th scope="row">Feingehalt</th><td>833,3/1000</td></tr><tr><th scope="row">Feinsilber</th><td>23,389 g</td></tr></tbody></table></div>` },
       { h: 'Original oder Nachprägung?', html: `<p>Der Taler wurde nach 1780 millionenfach nachgeprägt, vor allem als Handelsmünze für Arabien und Ostafrika. Nachprägungen sind echte Silbermünzen mit vollem Silbergehalt und werden nah am Silberwert gehandelt. Echte Stücke aus der Regierungszeit vor 1780 tragen andere Jahreszahlen und sind selten. Lassen Sie auffällige Stücke von einem Münzhändler prüfen.</p>` },
-      { h: 'Maria-Theresien-Taler verkaufen', html: `<p>Für gängige Nachprägungen zahlen Händler einen Preis in der Nähe des Silberwerts. Mehrere Angebote zu vergleichen lohnt sich. Weitere Silbermünzen bewerten Sie im <a href="/silbermuenzen-wert/">Silbermünzen-Rechner</a>; österreichische Gedenkmünzen unter <a href="/schilling-silbermuenzen-wert/">Schilling-Silbermünzen</a>.</p>` }
+      { h: 'Maria-Theresien-Taler verkaufen', html: `<p>Für gängige Nachprägungen zahlen Händler einen Preis in der Nähe des Silberwerts. Weitere Silbermünzen bewerten Sie im <a href="/silbermuenzen-wert/">Silbermünzen-Rechner</a>; österreichische Gedenkmünzen unter <a href="/schilling-silbermuenzen-wert/">Schilling-Silbermünzen</a>.</p>` }
     ],
     faq: [['Wie viel Silber hat ein Maria-Theresien-Taler?','23,389 g Feinsilber bei einem Gesamtgewicht von 28,0668 g.'],['Warum steht auf jedem Taler 1780?','1780 ist das Todesjahr Maria Theresias. Die Jahreszahl wurde bei allen späteren Prägungen beibehalten.'],['Wird der Maria-Theresien-Taler noch geprägt?','Ja, die Münze Österreich prägt ihn bis heute nach.']]
   },
@@ -1077,10 +1078,10 @@ module.exports = [
     title: '10 Euro Silbermünzen Wert: Tabelle nach Jahrgang (2002–2015)',
     description: 'Was sind 10-Euro-Silbermünzen wert? Silberwert nach Jahrgang als Tabelle, welche Ausgaben Silber enthalten und was 20-Euro-Gedenkmünzen wert sind.',
     h1: '10 Euro Silbermünzen Wert: Was ist meine Gedenkmünze wert?',
-    intro: 'Deutsche 10-Euro-Gedenkmünzen enthalten je nach Jahrgang 925er, 625er oder gar kein Silber. Ausgabe wählen – der Rechner zeigt den Silberwert.',
+    intro: 'Deutsche 10-Euro-Gedenkmünzen enthalten je nach Jahrgang 925er, 625er oder gar kein Silber: 16,65 g Feinsilber bei den Ausgaben 2002 bis 2010, keines bei den Stempelglanz-Münzen ab 2011.',
     calc: { type: 'silvercoins', preset: '10eur-925' },
     sections: [
-      { h: 'Wert nach Jahrgang', html: `<p><strong>Kurz gesagt:</strong> Eine 10-Euro-Silbermünze von 2002 bis 2010 ist heute rund <span data-price="silverq16650">–</span> wert (Silberwert), also mehr als ihr Nennwert.</p>
+      { h: 'Wert nach Jahrgang', html: `<p>Eine 10-Euro-Silbermünze von 2002 bis 2010 ist heute rund <span data-price="silverq16650">–</span> wert (Silberwert), also mehr als ihr Nennwert.</p>
 <div class="table-wrap"><table><thead><tr><th>Ausgabe</th><th>Silber</th><th class="num">Feinsilber</th><th class="num">Silberwert heute</th></tr></thead><tbody><tr><td>10 Euro 2002–2010</td><td>925er, 18 g</td><td class="num">16,65 g</td><td class="num"><span data-price="silverq16650">–</span></td></tr><tr><td>10 Euro 2011–2015, Spiegelglanz</td><td>625er, 16 g</td><td class="num">10,0 g</td><td class="num"><span data-price="silverq10000">–</span></td></tr><tr><td>10 Euro 2011–2015, Stempelglanz</td><td>kein Silber</td><td class="num">–</td><td class="num">Nennwert</td></tr><tr><td>20 Euro ab 2016</td><td>925er, 18 g</td><td class="num">16,65 g</td><td class="num"><span data-price="silverq16650">–</span></td></tr></tbody></table></div>` },
       { h: 'Silbermünze oder Kupfernickel?', html: `<p>Ab 2011 gab es die 10-Euro-Münzen in zwei Ausführungen: Spiegelglanz für Sammler aus Silber und Stempelglanz aus Kupfernickel. Seit 2016 erscheinen die Silber-Gedenkmünzen als 20-Euro-Stücke. Am Gewicht lassen sich nur die 925er-Münzen bis 2010 erkennen (18 g); Silber- und Kupfernickel-Ausgaben von 2011 bis 2015 wiegen beide 16 g. Spiegelglanz-Münzen haben eine spiegelnde Oberfläche mit mattem Motiv und wurden meist in einer Kapsel verkauft.</p>` },
       { h: 'Gedenkmünzen verkaufen oder ausgeben?', html: `<p>Euro-Gedenkmünzen sind in Deutschland gesetzliches Zahlungsmittel und können bei der Bundesbank zum Nennwert eingetauscht werden. Liegt der Silberwert über dem Nennwert, ist ein Verkauf an einen Silberankäufer meist die bessere Wahl. Weitere Münzen bewerten Sie im <a href="/silbermuenzen-wert/">Silbermünzen-Rechner</a>; ältere Stücke unter <a href="/10-dm-silbermuenzen-wert/">10 DM Silbermünzen</a>.</p>` }
@@ -1096,13 +1097,13 @@ module.exports = [
     title: '5 DM Münzen Wert: Tabelle für Silberadler und Gedenkmünzen',
     description: 'Was sind 5-DM-Münzen wert? Tabelle mit Silberwert für Silberadler und silberne Gedenkmünzen, welche Stücke kein Silber enthalten und Hinweise zu Sammlerwerten.',
     h1: '5 DM Münzen Wert: Was ist mein 5-Mark-Stück heute wert?',
-    intro: 'Silberadler und silberne Gedenkmünzen zu 5 DM liegen in vielen Schubladen. Ausgabe und Anzahl wählen – der Rechner zeigt den Silberwert nach aktuellem Kurs.',
+    intro: 'Der silberne 5-DM-Adler bis 1974 und die Gedenkmünzen bis 1979 wiegen 11,2 g und enthalten 7 g Feinsilber (625er). Spätere 5-DM-Stücke bestehen aus Kupfernickel und haben keinen Silberwert.',
     calc: { type: 'silvercoins', preset: '5dm-adler' },
     sections: [
-      { h: '5 DM Münzen: Wert-Tabelle', html: `<p><strong>Kurz gesagt:</strong> Ein silberner 5-DM-Adler oder eine 5-DM-Gedenkmünze aus Silber ist heute rund <span data-price="silverq7000">–</span> wert (Silberwert).</p>
+      { h: '5 DM Münzen: Wert-Tabelle', html: `<p>Ein silberner 5-DM-Adler oder eine 5-DM-Gedenkmünze aus Silber ist heute rund <span data-price="silverq7000">–</span> wert (Silberwert).</p>
 <div class="table-wrap"><table><thead><tr><th>Ausgabe</th><th>Silber</th><th class="num">Fein</th><th class="num">Wert heute</th></tr></thead><tbody><tr><td>5 DM Silberadler 1951–1974</td><td>625er, 11,2&nbsp;g</td><td class="num">7,0 g</td><td class="num"><span data-price="silverq7000">–</span></td></tr><tr><td>5 DM Gedenkmünzen 1952–1979</td><td>625er, 11,2&nbsp;g</td><td class="num">7,0 g</td><td class="num"><span data-price="silverq7000">–</span></td></tr><tr><td>5 DM Kursmünze ab 1975</td><td>keins</td><td class="num">–</td><td class="num">–</td></tr><tr><td>5 DM Gedenkmünzen ab 1979 (Otto Hahn)</td><td>keins</td><td class="num">–</td><td class="num">–</td></tr></tbody></table></div>` },
-      { h: 'Welche 5-DM-Münzen sind aus Silber?', html: `<p>Silber enthalten der 5-DM-Adler bis zum Jahrgang 1974 und die Gedenkmünzen bis 1979 – mit einer Ausnahme: Die Otto-Hahn-Münze von 1979 ist bereits aus Kupfernickel, ebenso alle späteren Stücke. Ein einfacher Test ist das Gewicht: Silberne Stücke wiegen 11,2 g, Kupfernickel-Münzen 10 g. Einige Jahrgänge und Prägestätten, etwa der Gedenkmünzen von 1952 und 1957, sind bei Sammlern deutlich mehr wert als ihr Silber.</p>` },
-      { h: '5 Mark aus dem Kaiserreich', html: `<p>Nicht verwechseln: Die 5-Mark-Stücke aus dem Kaiserreich (1871–1918) bestehen aus 900er Silber und enthalten 25 g Feinsilber, rund <span data-price="silverq25000">–</span> Silberwert. Wählen Sie diese Münze im Rechner aus der Liste. Weitere Silbermünzen finden Sie im <a href="/silbermuenzen-wert/">Silbermünzen-Rechner</a> und unter <a href="/10-dm-silbermuenzen-wert/">10 DM Silbermünzen</a>.</p>` }
+      { h: 'Welche 5-DM-Münzen sind aus Silber?', html: `<p>Silber enthalten der 5-DM-Adler bis zum Jahrgang 1974 und die Gedenkmünzen bis 1979. Die Otto-Hahn-Münze von 1979 ist dagegen bereits aus Kupfernickel, ebenso alle späteren Stücke. Ein Test ist das Gewicht: Silberne Stücke wiegen 11,2 g, Kupfernickel-Münzen 10 g. Einige Jahrgänge und Prägestätten, etwa der Gedenkmünzen von 1952 und 1957, sind bei Sammlern deutlich mehr wert als ihr Silber.</p>` },
+      { h: '5 Mark aus dem Kaiserreich', html: `<p>Die 5-Mark-Stücke aus dem Kaiserreich (1871–1918) sind eine andere Münze: Sie bestehen aus 900er Silber und enthalten 25 g Feinsilber, rund <span data-price="silverq25000">–</span> Silberwert. Wählen Sie diese Münze im Rechner aus der Liste. Weitere Silbermünzen finden Sie im <a href="/silbermuenzen-wert/">Silbermünzen-Rechner</a> und unter <a href="/10-dm-silbermuenzen-wert/">10 DM Silbermünzen</a>.</p>` }
     ],
     faq: [['Wie viel Silber ist in einem 5-DM-Stück?','Der 5-DM-Silberadler und die silbernen Gedenkmünzen bis 1979 enthalten je 7 g Feinsilber.'],['Sind alle 5-DM-Münzen aus Silber?','Nein. Die Kursmünze ab 1975 und die Gedenkmünzen ab der Otto-Hahn-Münze von 1979 bestehen aus Kupfernickel.'],['Kann man 5-DM-Münzen noch umtauschen?','Ja, die Bundesbank tauscht DM-Münzen zeitlich unbegrenzt zum Kurs von 1,95583 DM je Euro. Silberstücke sind beim Silberankauf meist mehr wert.']]
   },
@@ -1115,15 +1116,15 @@ module.exports = [
     title: '10 DM Silbermünzen Wert: Olympia 1972 und Gedenkmünzen',
     description: 'Was sind 10-DM-Silbermünzen wert? Silberwert für Olympia-Münzen 1972 und 10-DM-Gedenkmünzen 1987–2001 als Tabelle, nach aktuellem Silberkurs.',
     h1: '10 DM Silbermünzen Wert: Was sind Olympia- und Gedenkmünzen wert?',
-    intro: 'Alle 10-DM-Gedenkmünzen bestehen aus Silber – die Olympia-Münzen von 1972 ebenso wie die Ausgaben von 1987 bis 2001. Ausgabe wählen, der Rechner zeigt den Silberwert.',
+    intro: 'Alle 10-DM-Gedenkmünzen bestehen aus Silber, die Olympia-Münzen von 1972 ebenso wie die Ausgaben von 1987 bis 2001. Bis 1997 sind es 9,69 g Feinsilber (625er), ab 1998 14,34 g (925er).',
     calc: { type: 'silvercoins', preset: '10dm-olympia' },
     sections: [
-      { h: '10 DM Silbermünzen: Wert-Tabelle', html: `<p><strong>Kurz gesagt:</strong> Eine 10-DM-Olympiamünze von 1972 ist heute rund <span data-price="silverq9688">–</span> wert, eine 10-DM-Gedenkmünze von 1998 bis 2001 rund <span data-price="silverq14338">–</span> (Silberwert).</p>
+      { h: '10 DM Silbermünzen: Wert-Tabelle', html: `<p>Eine 10-DM-Olympiamünze von 1972 ist heute rund <span data-price="silverq9688">–</span> wert, eine 10-DM-Gedenkmünze von 1998 bis 2001 rund <span data-price="silverq14338">–</span> (Silberwert).</p>
 <div class="table-wrap"><table><thead><tr><th>Ausgabe</th><th>Silber</th><th class="num">Fein</th><th class="num">Wert heute</th></tr></thead><tbody><tr><td>Olympia 1972 (1970–1972)</td><td>625er, 15,5&nbsp;g</td><td class="num">9,69 g</td><td class="num"><span data-price="silverq9688">–</span></td></tr><tr><td>Gedenkmünzen 1987–1997</td><td>625er, 15,5&nbsp;g</td><td class="num">9,69 g</td><td class="num"><span data-price="silverq9688">–</span></td></tr><tr><td>Gedenkmünzen 1998–2001</td><td>925er, 15,5&nbsp;g</td><td class="num">14,34 g</td><td class="num"><span data-price="silverq14338">–</span></td></tr></tbody></table></div>` },
-      { h: 'Olympia-Münzen 1972', html: `<p>Zu den Olympischen Spielen in München erschienen von 1970 bis 1972 sechs Ausgaben mit fünf Motiven, jeweils in sehr hoher Auflage. Deshalb werden sie fast immer zum Silberwert gehandelt. Mehr bringen nur einzelne Fehlprägungen und Stücke in Spiegelglanz.</p>` },
-      { h: '10 DM Silbermünzen verkaufen', html: `<p>Silberankäufer rechnen mit dem Feinsilber. Bei größeren Mengen lohnt ein Vergleich mehrerer Angebote. Ältere 5-DM-Stücke bewerten Sie unter <a href="/5-dm-muenzen-wert/">5 DM Münzen Wert</a>, Euro-Gedenkmünzen unter <a href="/10-euro-silbermuenzen-wert/">10 Euro Silbermünzen</a> und alle weiteren im <a href="/silbermuenzen-wert/">Silbermünzen-Rechner</a>.</p>` }
+      { h: 'Olympia-Münzen 1972', html: `<p>Zu den Olympischen Spielen in München erschienen von 1970 bis 1972 sechs Ausgaben mit fünf Motiven, jeweils in sehr hoher Auflage. Sie werden darum fast immer zum Silberwert gehandelt. Mehr bringen nur einzelne Fehlprägungen und Stücke in Spiegelglanz.</p>` },
+      { h: '10 DM Silbermünzen verkaufen', html: `<p>Silberankäufer rechnen mit dem Feinsilber. Ältere 5-DM-Stücke bewerten Sie unter <a href="/5-dm-muenzen-wert/">5 DM Münzen Wert</a>, Euro-Gedenkmünzen unter <a href="/10-euro-silbermuenzen-wert/">10 Euro Silbermünzen</a> und alle weiteren im <a href="/silbermuenzen-wert/">Silbermünzen-Rechner</a>.</p>` }
     ],
-    faq: [['Sind alle 10-DM-Münzen aus Silber?','Ja. Alle 10-DM-Gedenkmünzen bestehen aus Silber, bis 1997 aus 625er, ab 1998 aus 925er Silber.'],['Wie viel Silber hat eine 10-DM-Olympiamünze?','9,69 g Feinsilber bei 15,5 g Gesamtgewicht.'],['Sind Olympia-Münzen von 1972 selten?','Nein. Sie wurden in sehr hohen Auflagen geprägt, deshalb zählt meist nur der Silberwert.']]
+    faq: [['Sind alle 10-DM-Münzen aus Silber?','Ja. Alle 10-DM-Gedenkmünzen bestehen aus Silber, bis 1997 aus 625er, ab 1998 aus 925er Silber.'],['Wie viel Silber hat eine 10-DM-Olympiamünze?','9,69 g Feinsilber bei 15,5 g Gesamtgewicht.'],['Sind Olympia-Münzen von 1972 selten?','Nein. Sie wurden in sehr hohen Auflagen geprägt, meist zählt nur der Silberwert.']]
   },
   {
     slug: 'schilling-silbermuenzen-wert',
@@ -1134,15 +1135,15 @@ module.exports = [
     title: 'Schilling Silbermünzen Wert: 25, 50, 100 und 500 Schilling',
     description: 'Was sind österreichische Schilling-Silbermünzen wert? Silberwert für 10, 25, 50, 100 und 500 Schilling als Tabelle nach Jahrgang und aktuellem Silberkurs.',
     h1: 'Schilling Silbermünzen Wert: Was sind 100 und 50 Schilling wert?',
-    intro: 'Österreich gab von 1955 bis 2001 zahlreiche Gedenkmünzen aus Silber aus. Nennwert und Jahrgang wählen – der Rechner zeigt den Silberwert nach aktuellem Kurs.',
+    intro: 'Österreich gab von 1955 bis 2001 zahlreiche Gedenkmünzen aus Silber aus: Eine 100-Schilling-Münze enthält je nach Jahrgang 15,36 oder 18 g Feinsilber, eine 500-Schilling-Münze 22,2 g.',
     calc: { type: 'silvercoins', preset: 's100-640' },
     sections: [
-      { h: 'Schilling-Silbermünzen: Wert-Tabelle', html: `<p><strong>Kurz gesagt:</strong> Eine 100-Schilling-Silbermünze ist je nach Jahrgang heute rund <span data-price="silverq15360">–</span> bis <span data-price="silverq18000">–</span> wert (Silberwert).</p>
+      { h: 'Schilling-Silbermünzen: Wert-Tabelle', html: `<p>Eine 100-Schilling-Silbermünze ist je nach Jahrgang heute rund <span data-price="silverq15360">–</span> bis <span data-price="silverq18000">–</span> wert (Silberwert).</p>
 <div class="table-wrap"><table><thead><tr><th>Münze</th><th>Material</th><th class="num">Feinsilber</th><th class="num">Silberwert heute</th></tr></thead><tbody><tr><td>10 Schilling 1957–1973</td><td>640er, 7,5 g</td><td class="num">4,8 g</td><td class="num"><span data-price="silverq4800">–</span></td></tr><tr><td>25 Schilling 1955–1973</td><td>800er, 13 g</td><td class="num">10,4 g</td><td class="num"><span data-price="silverq10400">–</span></td></tr><tr><td>50 Schilling 1959–1973</td><td>900er, 20 g</td><td class="num">18,0 g</td><td class="num"><span data-price="silverq18000">–</span></td></tr><tr><td>50 Schilling 1974–1978</td><td>640er, 20 g</td><td class="num">12,8 g</td><td class="num"><span data-price="silverq12800">–</span></td></tr><tr><td>100 Schilling 1974–1979</td><td>640er, 24 g</td><td class="num">15,36 g</td><td class="num"><span data-price="silverq15360">–</span></td></tr><tr><td>100 Schilling ab 1980</td><td>900er, 20 g</td><td class="num">18,0 g</td><td class="num"><span data-price="silverq18000">–</span></td></tr><tr><td>500 Schilling</td><td>925er, 24 g</td><td class="num">22,2 g</td><td class="num"><span data-price="silverq22200">–</span></td></tr></tbody></table></div>` },
       { h: 'Gedenkmünze oder Umlaufmünze?', html: `<p>Die Silbermünzen zu 25, 50, 100 und 500 Schilling sind Gedenkmünzen. Die 10-Schilling-Münze aus Silber war dagegen bis 1973 Umlaufgeld; spätere 10-Schilling-Stücke bestehen aus Kupfernickel. Gängige Gedenkmünzen werden nah am Silberwert gehandelt. Mehr bringen Stücke in Spiegelglanz mit Etui und Zertifikat oder seltene Motive.</p>` },
-      { h: 'Schilling-Münzen verkaufen', html: `<p>Die Oesterreichische Nationalbank tauscht Schilling-Münzen der letzten Serie weiterhin zum Nennwert in Euro um. Bei Silbermünzen liegt der Silberwert aber meist deutlich darüber – 100 Schilling sind umgerechnet nur rund 7,27 Euro. Ein Verkauf an einen Silberankäufer lohnt sich daher fast immer; vergleichen Sie mehrere Angebote. Den <a href="/maria-theresien-taler-wert/">Maria-Theresien-Taler</a> und weitere Münzen bewerten Sie im <a href="/silbermuenzen-wert/">Silbermünzen-Rechner</a>.</p>` }
+      { h: 'Schilling-Münzen verkaufen', html: `<p>Die Oesterreichische Nationalbank tauscht Schilling-Münzen der letzten Serie weiterhin zum Nennwert in Euro um. Bei Silbermünzen liegt der Silberwert aber meist deutlich darüber: 100 Schilling sind umgerechnet nur rund 7,27 Euro. Ein Verkauf an einen Silberankäufer lohnt sich fast immer. Den <a href="/maria-theresien-taler-wert/">Maria-Theresien-Taler</a> und weitere Münzen bewerten Sie im <a href="/silbermuenzen-wert/">Silbermünzen-Rechner</a>.</p>` }
     ],
-    faq: [['Wie viel Silber hat eine 100-Schilling-Münze?','Die Ausgaben 1974–1979 enthalten 15,36 g Feinsilber, die Ausgaben ab 1980 18 g.'],['Sind 50-Schilling-Münzen aus Silber?','Die Gedenkmünzen von 1959 bis 1978 ja. Spätere 50-Schilling-Münzen sind aus unedlem Metall.'],['Kann man Schilling-Silbermünzen noch umtauschen?','Die Oesterreichische Nationalbank tauscht Münzen der letzten Schilling-Serie zum Nennwert um. Bei Silbermünzen ist der Silberwert meist höher, deshalb lohnt eher der Verkauf.']]
+    faq: [['Wie viel Silber hat eine 100-Schilling-Münze?','Die Ausgaben 1974–1979 enthalten 15,36 g Feinsilber, die Ausgaben ab 1980 18 g.'],['Sind 50-Schilling-Münzen aus Silber?','Die Gedenkmünzen von 1959 bis 1978 ja. Spätere 50-Schilling-Münzen sind aus unedlem Metall.'],['Kann man Schilling-Silbermünzen noch umtauschen?','Die Oesterreichische Nationalbank tauscht Münzen der letzten Schilling-Serie zum Nennwert um. Bei Silbermünzen ist der Silberwert meist höher. Dann lohnt eher der Verkauf.']]
   },
   {
     slug: 'philharmoniker-silber-wert',
@@ -1153,7 +1154,7 @@ module.exports = [
     title: 'Wiener Philharmoniker Silber Wert: Was ist die Unze wert?',
     description: 'Was ist ein Wiener Philharmoniker aus Silber wert? Silberwert der 1-Unzen-Münze nach aktuellem Kurs, Münzdaten der Münze Österreich und Hinweise zum Verkauf.',
     h1: 'Wiener Philharmoniker Silber: Was ist die Unze heute wert?',
-    intro: 'Der Wiener Philharmoniker ist eine der bekanntesten Silbermünzen Europas. Geben Sie die Anzahl ein – der Rechner zeigt den aktuellen Silberwert.',
+    intro: 'Der Silber-Philharmoniker der Münze Österreich erschien 2008 und enthält 31,10 g Feinsilber (999). Der Rechner setzt die Stückzahl mit dem aktuellen Silberkurs in Euro um.',
     calc: { type: 'silvercoins', preset: 'philharmoniker-ag' },
     sections: [
       { h: 'Wiener Philharmoniker Silber: Daten im Überblick', html: `<div class="table-wrap"><table><tbody><tr><th scope="row">Ausgabeland</th><td>Österreich (Münze Österreich)</td></tr><tr><th scope="row">Erstausgabe</th><td>2008</td></tr><tr><th scope="row">Nennwert</th><td>1,50 Euro</td></tr><tr><th scope="row">Feingehalt</th><td>999</td></tr><tr><th scope="row">Feinsilber</th><td>31,10 g (1 Unze)</td></tr><tr><th scope="row">Durchmesser</th><td>37 mm</td></tr></tbody></table></div>
@@ -1171,10 +1172,10 @@ module.exports = [
     inNav: false,
     tile: 'Aktueller Silberpreis je Gramm',
     keywords: 'silberpreis pro gramm 5.400 (KD 30) · silberpreis rechner 2.900 (KD 11) · 1 kg silber preis 6.600 (KD 15) · silberpreis pro kilo 320 · silber preis pro kg 2.900 (KD 47)',
-    title: 'Silberpreis pro Gramm heute – Silberpreis-Rechner',
-    description: 'Aktueller Silberpreis pro Gramm und pro Kilo in Euro – für 800er, 835er, 925er und 999er Silber. Mit Silberpreis-Rechner und Ankaufs-Richtwert.',
+    title: 'Silberpreis pro Gramm heute: Silberpreis-Rechner',
+    description: 'Aktueller Silberpreis pro Gramm und pro Kilo in Euro, für 800er, 835er, 925er und 999er Silber. Mit Silberpreis-Rechner und Ankaufs-Richtwert.',
     h1: 'Silberpreis pro Gramm: aktueller Silberpreis für jeden Feingehalt',
-    intro: 'Der Silberpreis gilt an der Börse für reines Feinsilber. Wie viel ein Gramm Ihres Silbers wert ist, hängt vom Feingehalt ab – Tabelle und Silberpreis-Rechner rechnen es um.',
+    intro: 'Der Börsenpreis gilt für reines Feinsilber (999). Ein Gramm 925er Silber ist 92,5 % davon wert, ein Gramm 800er Silber 80 %. Tabelle und Rechner nennen den Preis je Gramm für jeden Feingehalt.',
     calc: { type: 'silver', preset: '925', weight: 1000 },
     priceTable: 'silver',
     sections: [
@@ -1189,14 +1190,14 @@ module.exports = [
       },
       {
         h: 'Warum Händler beim Verkauf mehr verlangen',
-        html: `<p>Wer Silber kauft, zahlt mehr als den Börsenpreis: Auf Silberbarren und seit 2025 auch auf neu importierte Silbermünzen fallen in Deutschland 19 % Umsatzsteuer an. Differenzbesteuert sind nur noch Stücke aus Altbestand oder Rückkauf. Dazu kommen Prägekosten und die Händlermarge. Wer Silber verkauft, erhält dagegen weniger als den Börsenpreis. Die Spalte „Ankaufs-Richtwert“ in der Tabelle zeigt dafür eine geschätzte Spanne – mehr dazu unter <a href="/silber-verkaufen/">Silber verkaufen</a>.</p>`
+        html: `<p>Wer Silber kauft, zahlt mehr als den Börsenpreis: Auf Silberbarren und seit 2025 auch auf neu importierte Silbermünzen fallen in Deutschland 19 % Umsatzsteuer an. Differenzbesteuert sind nur noch Stücke aus Altbestand oder Rückkauf. Dazu kommen Prägekosten und die Händlermarge. Wer Silber verkauft, erhält dagegen weniger als den Börsenpreis. Die Spalte „Ankaufs-Richtwert“ in der Tabelle zeigt dafür eine geschätzte Spanne. Mehr dazu unter <a href="/silber-verkaufen/">Silber verkaufen</a>.</p>`
       }
     ],
     faq: [
-      ['Wie hoch ist der Silberpreis pro Gramm?', 'Der Silberpreis pro Gramm Feinsilber ergibt sich aus dem Börsenkurs je Unze geteilt durch 31,1035. Den aktuellen Wert und die Preise für 925er und 800er Silber zeigt die Tabelle auf dieser Seite.'],
-      ['Wie viel ist 1 Gramm Silber heute wert?', 'Ein Gramm Feinsilber ist so viel wert wie der aktuelle Silberpreis pro Gramm in der Tabelle oben. Für Sterlingsilber multiplizieren Sie diesen Wert mit 0,925, für 800er Silber mit 0,8.'],
-      ['Wie viel ist 1 kg Silber wert?', 'Ein Kilogramm Feinsilber entspricht 1.000 Gramm zum aktuellen Silberpreis. Geben Sie im Silberpreis-Rechner 1000 g und 999er Silber ein, um den Betrag zu sehen.'],
-      ['Warum schwankt der Silberpreis stärker als der Goldpreis?', 'Silber wird zu einem großen Teil in der Industrie verbraucht und der Markt ist kleiner als der Goldmarkt. Deshalb reagiert der Preis oft stärker auf Konjunktur und Nachfrage. Wie sich das Verhältnis beider Preise entwickelt, zeigt die <a href="/gold-silber-ratio/">Gold-Silber-Ratio</a>.']
+      ['Wie hoch ist der Silberpreis pro Gramm?', 'Der Silberpreis pro Gramm Feinsilber ergibt sich aus dem Börsenkurs je Unze geteilt durch 31,1035. Eine Unze zu 39,81 € (Beispiel) ergibt 1,28 € je Gramm Feinsilber.'],
+      ['Wie viel ist 1 Gramm Silber heute wert?', 'Ein Gramm Feinsilber ist so viel wert wie der aktuelle Silberpreis pro Gramm. Bei 1,28 € (Beispiel) kostet ein Gramm Sterlingsilber (Faktor 0,925) 1,18 € und ein Gramm 800er Silber (Faktor 0,8) 1,02 €.'],
+      ['Wie viel ist 1 kg Silber wert?', 'Ein Kilogramm Feinsilber entspricht 1.000 Gramm zum aktuellen Silberpreis. Bei 1,28 € je Gramm (Beispiel) sind das 1.280 €.'],
+      ['Warum schwankt der Silberpreis stärker als der Goldpreis?', 'Silber wird zu einem großen Teil in der Industrie verbraucht und der Markt ist kleiner als der Goldmarkt. Der Preis reagiert oft stärker auf Konjunktur und Nachfrage. Wie sich das Verhältnis beider Preise entwickelt, zeigt die <a href="/gold-silber-ratio/">Gold-Silber-Ratio</a>.']
     ]
   },
   {
@@ -1219,12 +1220,12 @@ module.exports = [
 <tr><td>1 kg Gold</td><td class="num"><span data-price="goldw1000">–</span></td></tr>
 <tr><td>1 kg Silber</td><td class="num"><span data-price="silverw1000">–</span></td></tr>
 </tbody></table></div>
-<p>Die Ratio ist der Goldpreis geteilt durch den Silberpreis, jeweils für reines Metall in derselben Einheit. Ob Sie Unzen, Gramm oder Kilo vergleichen, spielt keine Rolle: Bei einer Ratio von 80 kostet eine Unze Gold so viel wie 80 Unzen Silber – und ein Kilo Gold so viel wie 80 Kilo Silber. Die Kurse werden stündlich aktualisiert.</p>`
+<p>Die Ratio ist der Goldpreis geteilt durch den Silberpreis, jeweils für reines Metall in derselben Einheit. Ob Sie Unzen, Gramm oder Kilo vergleichen, ändert nichts: Bei einer Ratio von 80 kostet eine Unze Gold so viel wie 80 Unzen Silber, ein Kilo Gold so viel wie 80 Kilo Silber. Die Kurse werden stündlich aktualisiert.</p>`
       },
       {
         h: 'So berechnen Sie die Gold-Silber-Ratio',
         html: `<p><strong>Gold-Silber-Ratio = Goldpreis ÷ Silberpreis</strong></p>
-<p>Beispiel: Kostet eine Feinunze Gold 3.600 € und eine Feinunze Silber 45 €, liegt die Ratio bei 3.600 ÷ 45 = 80. Die Währung spielt keine Rolle, solange beide Preise in derselben Währung und derselben Gewichtseinheit angegeben sind. Die aktuellen Einzelpreise finden Sie unter <a href="/goldpreis-pro-unze/">Goldpreis pro Unze</a> und <a href="/silberpreis-pro-gramm/">Silberpreis pro Gramm</a>.</p>`
+<p>Beispiel: Kostet eine Feinunze Gold 3.600 € und eine Feinunze Silber 45 €, liegt die Ratio bei 3.600 ÷ 45 = 80. Die Währung ist egal, solange beide Preise in derselben Währung und derselben Gewichtseinheit angegeben sind. Die aktuellen Einzelpreise finden Sie unter <a href="/goldpreis-pro-unze/">Goldpreis pro Unze</a> und <a href="/silberpreis-pro-gramm/">Silberpreis pro Gramm</a>.</p>`
       },
       {
         h: 'Historische Entwicklung der Gold-Silber-Ratio',
@@ -1235,12 +1236,12 @@ module.exports = [
 <tr><td>April 2011 (Silber nahe 50 US-Dollar)</td><td class="num">ca. 32</td></tr>
 <tr><td>März 2020 (Corona-Crash)</td><td class="num">über 120 (Rekord)</td></tr>
 </tbody></table></div>
-<p>Seit den 1970er-Jahren lag die Ratio meist zwischen etwa 40 und 100. Werte über 80 gelten deshalb als hoch, Werte unter 50 als niedrig.</p>`
+<p>Seit den 1970er-Jahren lag die Ratio meist zwischen etwa 40 und 100. Werte über 80 gelten als hoch, Werte unter 50 als niedrig.</p>`
       },
       {
         h: 'Was sagt die Gold-Silber-Ratio aus?',
-        html: `<p>Eine <strong>hohe Ratio</strong> bedeutet: Silber ist im Vergleich zu Gold günstig. Manche Anleger schichten dann einen Teil von Gold in Silber um und tauschen bei einer niedrigen Ratio wieder in Gold – so vermehren sie die Menge an Metall, ohne neues Geld einzusetzen. Eine <strong>niedrige Ratio</strong> heißt umgekehrt, dass Gold relativ günstig ist.</p>
-<p>Eine verlässliche Prognose ist die Ratio nicht: Sie kann jahrelang hoch oder niedrig bleiben. Beim Kauf von Silber fallen zudem höhere Aufschläge und in Deutschland meist 19 % Mehrwertsteuer an, Anlagegold ist dagegen umsatzsteuerfrei. Ein Tausch lohnt sich deshalb nur bei deutlichen Bewegungen. Die Kennzahl ist eine Orientierung, keine Anlageberatung.</p>`
+        html: `<p>Eine <strong>hohe Ratio</strong> bedeutet: Silber ist im Vergleich zu Gold günstig. Manche Anleger schichten dann einen Teil von Gold in Silber um und tauschen bei einer niedrigen Ratio wieder in Gold. So vermehren sie die Menge an Metall, ohne neues Geld einzusetzen. Eine <strong>niedrige Ratio</strong> heißt umgekehrt, dass Gold relativ günstig ist.</p>
+<p>Eine verlässliche Prognose ist die Ratio nicht: Sie kann jahrelang hoch oder niedrig bleiben. Beim Kauf von Silber fallen zudem höhere Aufschläge und in Deutschland meist 19 % Mehrwertsteuer an, Anlagegold ist dagegen umsatzsteuerfrei. Ein Tausch lohnt sich nur bei deutlichen Bewegungen. Die Kennzahl ist eine Orientierung, keine Anlageberatung.</p>`
       },
       {
         h: 'Was ist Ihr Gold und Silber wert?',
@@ -1250,10 +1251,10 @@ module.exports = [
     faq: [
       ['Was ist die Gold-Silber-Ratio?', 'Die Gold-Silber-Ratio ist der Goldpreis geteilt durch den Silberpreis. Sie gibt an, wie viele Unzen Silber man für eine Unze Gold bekommt.'],
       ['Wie berechnet man die Gold-Silber-Ratio?', 'Man teilt den Goldpreis durch den Silberpreis, beide in derselben Währung und Gewichtseinheit. Beispiel: 3.600 € je Unze Gold geteilt durch 45 € je Unze Silber ergibt eine Ratio von 80.'],
-      ['Wie hoch ist die Gold-Silber-Ratio aktuell?', 'Den aktuellen Wert berechnen wir stündlich aus den Live-Kursen für Gold und Silber. Sie finden ihn in der Tabelle oben auf dieser Seite.'],
+      ['Wie hoch ist die Gold-Silber-Ratio aktuell?', 'Den aktuellen Wert berechnen wir stündlich aus den Live-Kursen für Gold und Silber. Bei 3.400 € je Unze Gold und 40 € je Unze Silber (Beispiel) liegt sie bei 85. Den aktuellen Wert nennt die Tabelle oben.'],
       ['Was ist eine normale Gold-Silber-Ratio?', 'Seit den 1970er-Jahren lag die Ratio meist zwischen etwa 40 und 100. Früher war sie gesetzlich auf etwa 15 : 1 bis 15,5 : 1 festgelegt.'],
       ['Was bedeutet eine hohe Gold-Silber-Ratio?', 'Eine hohe Ratio, etwa über 80, bedeutet, dass Silber im Verhältnis zu Gold günstig ist. Eine Garantie, dass die Ratio wieder sinkt, gibt es nicht.'],
-      ['Wann war die Gold-Silber-Ratio am höchsten?', 'Im März 2020, während des Corona-Crashs, stieg die Ratio auf über 120 – der höchste Wert seit Beginn der freien Preisbildung.']
+      ['Wann war die Gold-Silber-Ratio am höchsten?', 'Im März 2020, während des Corona-Crashs, stieg die Ratio auf über 120, der höchste Wert seit Beginn der freien Preisbildung.']
     ]
   },
   {
@@ -1265,7 +1266,7 @@ module.exports = [
     title: 'Silberbarren Wert: Preise für 1 Unze bis 1 kg Silber',
     description: 'Was ist ein Silberbarren wert? Aktueller Silberwert für Barren von 1 Unze bis 1 kg, was beim Silberbarren kaufen anfällt und was Händler beim Ankauf zahlen.',
     h1: 'Silberbarren Wert: Was ist mein Silberbarren heute wert?',
-    intro: 'Wählen Sie Größe und Anzahl Ihrer Silberbarren. Der Rechner zeigt den aktuellen Silberwert und was Händler beim Ankauf ungefähr zahlen.',
+    intro: 'Ein 1-kg-Barren aus 999er Silber enthält 999 g Feinsilber. Der Rechner nennt den Silberwert für Barren von 1 Unze bis 1 kg und was Händler beim Ankauf zahlen. Beim Kauf kommen 19 % Umsatzsteuer dazu.',
     calc: { type: 'silvercoins', preset: 'bar-1kg', count: 1 },
     sections: [
       {
@@ -1279,16 +1280,16 @@ module.exports = [
 <tr><td>1 kg</td><td class="num"><span data-price="silverq999000">–</span></td></tr>
 <tr><td>5 kg</td><td class="num"><span data-price="silverq4995000">–</span></td></tr>
 </tbody></table></div>
-<p>Die Tabelle zeigt den reinen Silberwert bei 999er Feinsilber. Der Kaufpreis beim Händler liegt deutlich darüber, der Ankaufspreis etwas darunter – siehe unten.</p>`
+<p>Die Tabelle zeigt den reinen Silberwert bei 999er Feinsilber. Der Kaufpreis beim Händler liegt deutlich darüber, der Ankaufspreis etwas darunter, siehe unten.</p>`
       },
       {
         h: 'Silberbarren kaufen: Mehrwertsteuer und Aufschlag',
-        html: `<p>Anders als Anlagegold ist Silber in Deutschland nicht von der Umsatzsteuer befreit. Auf Silberbarren fallen beim Kauf <strong>19 % Mehrwertsteuer</strong> an. Dazu kommen Herstellungskosten und die Händlermarge, die bei kleinen Barren im Verhältnis höher sind als bei großen. Ein 1-Unzen-Barren kostet deshalb je Gramm spürbar mehr als ein 1-kg-Barren.</p>
-<p>Manche Händler bieten den Kauf mit Lagerung in einem <strong>Zollfreilager</strong> an. Solange das Silber dort bleibt, fällt keine Mehrwertsteuer an; wer es sich nach Deutschland liefern lässt, zahlt sie nachträglich. Achten Sie beim Kauf auf bekannte Hersteller, eingeprägtes Gewicht und Feingehalt (999) und seriöse Händler.</p>`
+        html: `<p>Anders als Anlagegold ist Silber in Deutschland nicht von der Umsatzsteuer befreit. Auf Silberbarren fallen beim Kauf <strong>19 % Mehrwertsteuer</strong> an. Dazu kommen Herstellungskosten und die Händlermarge, die bei kleinen Barren im Verhältnis höher sind als bei großen. Ein 1-Unzen-Barren kostet je Gramm spürbar mehr als ein 1-kg-Barren.</p>
+<p>Manche Händler bieten den Kauf mit Lagerung in einem <strong>Zollfreilager</strong> an. Solange das Silber dort bleibt, fällt keine Mehrwertsteuer an; wer es sich nach Deutschland liefern lässt, zahlt sie nachträglich. Achten Sie beim Kauf auf bekannte Hersteller sowie eingeprägtes Gewicht und Feingehalt (999).</p>`
       },
       {
         h: 'Silberbarren oder Silbermünzen?',
-        html: `<p>Für neu importierte <a href="/silbermuenzen-wert/">Silbermünzen</a> wie Maple Leaf oder Krügerrand gilt seit 2025 ebenfalls meist der volle Steuersatz, die günstigere Differenzbesteuerung gibt es nur noch in Ausnahmefällen. Münzen sind als gesetzliches Zahlungsmittel geprägt (der Nennwert spielt für den Preis aber keine Rolle), lassen sich leichter prüfen und in kleinen Stückzahlen verkaufen. Barren bieten bei großen Mengen den geringsten Aufschlag je Gramm. Ob Silber im Verhältnis zu Gold gerade günstig ist, zeigt die <a href="/gold-silber-ratio/">Gold-Silber-Ratio</a>.</p>`
+        html: `<p>Für neu importierte <a href="/silbermuenzen-wert/">Silbermünzen</a> wie Maple Leaf oder Krügerrand gilt seit 2025 ebenfalls in der Regel der volle Steuersatz (19 %), die Differenzbesteuerung gibt es nur für Altbestand oder Rückkauf. Münzen sind als gesetzliches Zahlungsmittel geprägt, der Nennwert hat für den Preis aber keine Bedeutung. Sie lassen sich leichter prüfen und in kleinen Stückzahlen verkaufen. Barren bieten bei großen Mengen den geringsten Aufschlag je Gramm. Ob Silber im Verhältnis zu Gold gerade günstig ist, zeigt die <a href="/gold-silber-ratio/">Gold-Silber-Ratio</a>.</p>`
       },
       {
         h: 'Was bekommen Sie beim Rückverkauf?',
@@ -1296,9 +1297,9 @@ module.exports = [
       }
     ],
     faq: [
-      ['Was ist ein 1-kg-Silberbarren wert?', 'Ein 1-kg-Barren aus 999er Silber enthält 999 g Feinsilber. Seinen aktuellen Silberwert zeigt die Tabelle oben; beim Kauf kommen 19 % Mehrwertsteuer und der Händleraufschlag dazu, beim Verkauf zahlen Händler etwas weniger als den Silberwert.'],
+      ['Was ist ein 1-kg-Silberbarren wert?', 'Ein 1-kg-Barren aus 999er Silber enthält 999 g Feinsilber. Bei 1,28 € je Gramm Feinsilber (Beispiel) sind das 1.278,72 €. Beim Kauf kommen 19 % Mehrwertsteuer und der Händleraufschlag dazu, beim Verkauf zahlen Händler etwas weniger als den Silberwert.'],
       ['Muss ich auf Silberbarren Mehrwertsteuer zahlen?', 'Ja. Beim Kauf von Silberbarren fallen in Deutschland 19 % Mehrwertsteuer an. Ausgenommen ist nur der Kauf mit Lagerung im Zollfreilager, solange das Silber dort bleibt.'],
-      ['Wie viel ist eine Unze Silber wert?', 'Eine Unze sind 31,1035 g. Ein 1-Unzen-Barren aus 999er Silber enthält rund 31,07 g Feinsilber; seinen aktuellen Wert zeigt die Tabelle auf dieser Seite.'],
+      ['Wie viel ist eine Unze Silber wert?', 'Eine Unze sind 31,1035 g. Ein 1-Unzen-Barren aus 999er Silber enthält rund 31,07 g Feinsilber. Bei 1,28 € je Gramm (Beispiel) sind das rund 39,77 €.'],
       ['Lohnen sich kleine Silberbarren?', 'Kleine Barren haben einen deutlich höheren Aufschlag je Gramm. Für größere Beträge sind 1-kg-Barren oder andere große Stückelungen meist günstiger.']
     ]
   },
@@ -1311,23 +1312,23 @@ module.exports = [
     title: 'Silber verkaufen: Silberankauf-Rechner für Barren & Münzen',
     description: 'Silber verkaufen: Was zahlt der Silberankauf für Barren, Münzen und Besteck? Mit Silberankauf-Rechner und Tipps für einen fairen Preis.',
     h1: 'Silber verkaufen: Was zahlt der Silberankauf?',
-    intro: 'Ob Silberbarren, Münzen oder Besteck: Bevor Sie Silber verkaufen, sollten Sie den Materialwert kennen. Der Rechner zeigt ihn – und was Ankäufer erfahrungsgemäß dafür zahlen.',
+    intro: 'Ankäufer zahlen für Barren aus 999er Silber einen höheren Anteil des Silberwerts als für Besteck oder Schmuck. Der Rechner nennt Materialwert und Ankaufs-Richtwert für Barren und Münzen.',
     calc: { type: 'silvercoins', preset: 'bar-1kg', count: 1 },
     sections: [
       {
         h: 'Silberbarren verkaufen',
-        html: `<p>Silberbarren aus 999er Feinsilber sind am einfachsten zu verkaufen: Gewicht und Reinheit sind eingeprägt, eine aufwendige Prüfung entfällt. Ankäufer zahlen für Barren deshalb einen höheren Anteil am Silberwert als für Besteck oder Schmuck. Barren bekannter Hersteller in gutem Zustand, idealerweise mit Zertifikat oder in der Originalverpackung, erzielen die besten Preise.</p>
-<p>Ein 1-kg-Barren enthält 999 g Feinsilber. Im Rechner oben können Sie Barren von 1 Unze bis 1 kg und gängige Silbermünzen auswählen.</p>`
+        html: `<p>Silberbarren aus 999er Feinsilber sind am einfachsten zu verkaufen: Gewicht und Reinheit sind eingeprägt, eine aufwendige Prüfung entfällt. Ankäufer zahlen für Barren einen höheren Anteil am Silberwert als für Besteck oder Schmuck. Barren bekannter Hersteller in gutem Zustand, möglichst mit Zertifikat oder in der Originalverpackung, erzielen die besten Preise.</p>
+<p>Ein 1-kg-Barren enthält 999 g Feinsilber, bei 1,28 € je Gramm (Beispiel) also 1.278,72 € Materialwert.</p>`
       },
       {
         h: 'So kalkuliert der Silberankauf',
-        html: `<p>Grundlage ist der Börsenpreis für Feinsilber. Davon ziehen Ankäufer ihre Kosten für Prüfung, Einschmelzen, Versand und ihre Marge ab. Weil Silber pro Gramm viel weniger wert ist als Gold, fallen diese Kosten stärker ins Gewicht – bei <a href="/silberbesteck-wert/">Silberbesteck</a> und Schmuck ist der Abschlag deshalb größer als bei Barren und <a href="/silbermuenzen-wert/">Silbermünzen</a>.</p>`
+        html: `<p>Grundlage ist der Börsenpreis für Feinsilber. Davon ziehen Ankäufer ihre Kosten für Prüfung, Einschmelzen, Versand und ihre Marge ab. Weil Silber pro Gramm viel weniger wert ist als Gold, fallen diese Kosten stärker ins Gewicht. Bei <a href="/silberbesteck-wert/">Silberbesteck</a> und Schmuck ist der Abschlag größer als bei Barren und <a href="/silbermuenzen-wert/">Silbermünzen</a>.</p>`
       },
       {
         h: 'Silber verkaufen: Tipps für einen fairen Preis',
         html: `<ul>
 <li><strong>Silberpreis kennen:</strong> Der aktuelle <a href="/silberpreis-pro-gramm/">Silberpreis pro Gramm</a> zeigt, wo der Materialwert liegt.</li>
-<li><strong>Sortieren:</strong> Barren, Anlagemünzen, Besteck und Schmuck getrennt anbieten – gemischte Posten werden oft niedriger bewertet.</li>
+<li><strong>Sortieren:</strong> Barren, Anlagemünzen, Besteck und Schmuck getrennt anbieten. Gemischte Posten werden oft niedriger bewertet.</li>
 <li><strong>Mehrere Angebote:</strong> Online-Ankäufer, Scheideanstalten und Münzhändler zahlen unterschiedlich. Viele veröffentlichen ihre Ankaufspreise je Kilo.</li>
 <li><strong>Steuern:</strong> Für Privatpersonen ist der Verkauf nach mehr als einem Jahr Haltedauer steuerfrei (§ 23 EStG); innerhalb eines Jahres gilt eine Freigrenze von 1.000 € für alle privaten Veräußerungsgewinne.</li>
 <li><strong>Ausweis:</strong> Ankäufer verlangen in der Regel einen Ausweis; bei Barzahlungen ab 2.000 € ist das gesetzlich vorgeschrieben.</li>
@@ -1335,7 +1336,7 @@ module.exports = [
       }
     ],
     faq: [
-      ['Was zahlt der Silberankauf für 1 kg Silber?', 'Das hängt vom Silberpreis und von der Form ab. Für Barren zahlen Ankäufer meist einen größeren Anteil am Materialwert als für Besteck. Der Rechner oben zeigt eine geschätzte Spanne für einen 1-kg-Barren.'],
+      ['Was zahlt der Silberankauf für 1 kg Silber?', 'Das hängt vom Silberpreis und von der Form ab. Für Barren zahlen Ankäufer meist einen größeren Anteil am Materialwert als für Besteck. Bei 1,28 € je Gramm Feinsilber (Beispiel) sind 999 g Feinsilber 1.278,72 € Materialwert, davon zahlen Ankäufer einen Teil.'],
       ['Wo kann ich Silber am besten verkaufen?', 'Vergleichen Sie Online-Ankäufer, Scheideanstalten und Münzhändler vor Ort. Achten Sie auf veröffentlichte Ankaufspreise, kostenlose versicherte Rücksendung und eine Prüfung des Feingehalts.'],
       ['Muss ich beim Verkauf von Silber Mehrwertsteuer zahlen?', 'Nein. Als Privatperson verkaufen Sie ohne Mehrwertsteuer. Mehrwertsteuer fällt nur beim Kauf von Silber beim Händler an.']
     ]
@@ -1349,31 +1350,31 @@ module.exports = [
     title: 'Platin & Palladium verkaufen: Wert berechnen und Ankauf',
     description: 'Platin verkaufen: Wert von Platinschmuck, Platinbarren und Palladium berechnen, Platinschmuck erkennen und den richtigen Ankäufer finden.',
     h1: 'Platin und Palladium verkaufen: Was ist mein Platin wert?',
-    intro: 'Platinschmuck, Palladium oder Barren: Wählen Sie Metall, Gewicht und Stempel – der Rechner zeigt den Materialwert nach aktuellem Kurs und was der Platinankauf erfahrungsgemäß zahlt.',
+    intro: 'Platinschmuck mit dem Stempel 950 besteht zu 95 % aus Platin: Bei 40 € je Gramm Feinplatin (Beispiel) sind das 38 € Materialwert je Gramm. Der Rechner deckt auch Palladium und Barren ab.',
     calc: { type: 'pgm', preset: 'platinum', weight: 10, fineness: '950' },
     sections: [
       {
         h: 'Platinschmuck erkennen',
         html: `<p>Den aktuellen Kurs je Gramm und je Unze finden Sie unter <a href="/platinpreis-pro-gramm/">Platinpreis pro Gramm</a>.</p>
-<p>Platinschmuck ist in Deutschland meist mit <strong>950</strong> gestempelt, oft zusammen mit <strong>Pt</strong> oder „Plat“. Er besteht also zu 95 % aus Platin. Platin ist grau-weiß, schwerer als Gold und muss im Gegensatz zu Weißgold nicht rhodiniert werden. Verwechslungsgefahr besteht mit <a href="/750-gold-wert/">Weißgold</a> – der Stempel schafft Klarheit.</p>`
+<p>Platinschmuck ist in Deutschland meist mit <strong>950</strong> gestempelt, oft zusammen mit <strong>Pt</strong> oder „Plat“. Er besteht also zu 95 % aus Platin. Platin ist grau-weiß, schwerer als Gold und muss im Gegensatz zu Weißgold nicht rhodiniert werden. Verwechslungsgefahr besteht mit <a href="/750-gold-wert/">Weißgold</a>, der Stempel klärt es.</p>`
       },
       {
         h: 'Palladium verkaufen',
-        html: `<p>Palladium gehört wie Platin zu den Platinmetallen. Palladiumschmuck trägt häufig den Stempel <strong>950</strong> oder <strong>500</strong> mit dem Zusatz <strong>Pd</strong>. Palladium steckt außerdem in vielen <a href="/zahngold-wert/">Zahngold-Legierungen</a> und in Weißgold. Wählen Sie im Rechner oben einfach „Palladium“ als Metall.</p>`
+        html: `<p>Palladium gehört wie Platin zu den Platinmetallen. Palladiumschmuck trägt häufig den Stempel <strong>950</strong> oder <strong>500</strong> mit dem Zusatz <strong>Pd</strong>. Palladium steckt außerdem in vielen <a href="/zahngold-wert/">Zahngold-Legierungen</a> und in Weißgold. Im Rechner oben wählen Sie „Palladium“ als Metall.</p>`
       },
       {
         h: 'Platin verkaufen: so gehen Sie vor',
         html: `<ul>
-<li><strong>Stempel prüfen:</strong> 950 Pt oder Pd – ohne Stempel sollte ein Ankäufer das Metall analysieren.</li>
+<li><strong>Stempel prüfen:</strong> 950 Pt oder Pd. Ohne Stempel sollte ein Ankäufer das Metall analysieren.</li>
 <li><strong>Richtigen Ankäufer wählen:</strong> Nicht jeder Goldankäufer kauft Platin und Palladium. Scheideanstalten und Edelmetallhändler sind die besten Ansprechpartner.</li>
 <li><strong>Barren und Münzen getrennt:</strong> Platinbarren und Anlagemünzen werden näher am Börsenkurs angekauft als Schmuck.</li>
-<li><strong>Angebote vergleichen:</strong> Wie Ankäufer allgemein kalkulieren, erklärt der <a href="/goldankauf-rechner/">Goldankauf-Rechner</a>.</li>
+<li><strong>Kalkulation:</strong> Wie Ankäufer allgemein kalkulieren, erklärt der <a href="/goldankauf-rechner/">Goldankauf-Rechner</a>.</li>
 </ul>`
       }
     ],
     faq: [
       ['Wer kauft Platinschmuck an?', 'Am besten Scheideanstalten und Edelmetallhändler, die Platin ausdrücklich ankaufen. Viele reine Goldankäufer nehmen Platin nicht an oder zahlen wenig dafür. Den aktuellen Preis je Gramm finden Sie unter Platinpreis pro Gramm.'],
-      ['Ist Platin mehr wert als Gold?', 'Lange Zeit war Platin teurer als Gold. Seit etwa 2015 ist es jedoch deutlich günstiger. Die Tabelle oben zeigt den aktuellen Stand.'],
+      ['Ist Platin mehr wert als Gold?', 'Lange Zeit war Platin teurer als Gold. Seit etwa 2015 ist es jedoch deutlich günstiger. Bei 40 € je Gramm Platin und 110 € je Gramm Gold (Beispiel) ist Gold rund 2,75-mal so teuer.'],
       ['Woran erkenne ich Platinschmuck?', 'Am Stempel 950, oft mit „Pt“. Platin ist grau-weiß und spürbar schwerer als ein gleich großes Schmuckstück aus Gold oder Silber.']
     ]
   },
@@ -1383,10 +1384,10 @@ module.exports = [
     inNav: false,
     tile: 'Platin je Gramm und Unze',
     keywords: 'platin preis gramm 2.400 (KD 53) · platinpreis pro gramm · platinpreis aktuell',
-    title: 'Platinpreis pro Gramm heute in Euro – aktueller Kurs',
-    description: 'Aktueller Platinpreis pro Gramm und pro Unze in Euro, dazu Werte für Platinschmuck 950 und 999 – stündlich aktualisiert.',
+    title: 'Platinpreis pro Gramm heute in Euro: aktueller Kurs',
+    description: 'Aktueller Platinpreis pro Gramm und pro Unze in Euro, dazu Werte für Platinschmuck 950 und 999, stündlich aktualisiert.',
     h1: 'Platinpreis pro Gramm: aktueller Kurs in Euro',
-    intro: 'Platin gehört wie Gold zu den Edelmetallen. Hier sehen Sie den aktuellen Preis je Gramm und je Unze in Euro.',
+    intro: 'Platin ist grau-weiß und schwerer als Gold. Die Tabelle nennt den Börsenpreis je Gramm und je Unze in Euro, stündlich aktualisiert; Platinschmuck 950 wird mit 95 % davon bewertet.',
     calc: { type: 'pgm', preset: 'platinum', only: 'platinum', weight: 1, fineness: '999' },
     priceTable: 'platinum',
     sections: [
@@ -1395,16 +1396,16 @@ module.exports = [
         html: `<div class="table-wrap"><table><thead><tr><th>Metall</th><th class="num">1 Gramm</th><th class="num">1 Feinunze</th></tr></thead><tbody>
 <tr><td>Platin</td><td class="num"><span data-price="platinum">–</span></td><td class="num"><span data-price="platinumozv">–</span></td></tr>
 </tbody></table></div>
-<p>Platin wird in der Industrie verwendet, etwa in Abgaskatalysatoren, aber auch in Schmuck und Anlagebarren. Sein Preis schwankt deshalb oft stärker als der Goldpreis. Den Kurs des verwandten Metalls finden Sie unter <a href="/palladiumpreis-pro-gramm/">Palladiumpreis pro Gramm</a>.</p>`
+<p>Ein großer Teil des Platins geht in die Industrie, etwa in Abgaskatalysatoren. Der Preis schwankt darum oft stärker als der Goldpreis. Den Kurs des verwandten Metalls finden Sie unter <a href="/palladiumpreis-pro-gramm/">Palladiumpreis pro Gramm</a>.</p>`
       },
       {
         h: 'Platinschmuck und Zahngold bewerten',
-        html: `<p>Platinschmuck ist meist mit <strong>950</strong> gestempelt, enthält also 95 % Platin. Was Ankäufer dafür zahlen, zeigt der Rechner unter <a href="/platin-verkaufen/">Platin verkaufen</a>. Auch Zahngold enthält manchmal Platin – mehr dazu beim <a href="/zahngold-wert/">Zahngold-Rechner</a>.</p>`
+        html: `<p>Platinschmuck ist meist mit <strong>950</strong> gestempelt, enthält also 95 % Platin. Was Ankäufer dafür zahlen, zeigt der Rechner unter <a href="/platin-verkaufen/">Platin verkaufen</a>. Auch Zahngold enthält manchmal Platin, mehr dazu beim <a href="/zahngold-wert/">Zahngold-Rechner</a>.</p>`
       }
     ],
     faq: [
-      ['Wie hoch ist der Platinpreis pro Gramm?', 'Den aktuellen Preis zeigt die Tabelle auf dieser Seite. Er ergibt sich aus dem Börsenkurs je Unze geteilt durch 31,1035.'],
-      ['Was ist 950er Platin wert?', '950er Platin enthält 95 % reines Platin. Sein Materialwert ist Gewicht × 0,95 × Platinpreis pro Gramm.']
+      ['Wie hoch ist der Platinpreis pro Gramm?', 'Der Preis ergibt sich aus dem Börsenkurs je Unze geteilt durch 31,1035. Bei 1.244 € je Unze (Beispiel) sind das 40 € je Gramm.'],
+      ['Was ist 950er Platin wert?', '950er Platin enthält 95 % reines Platin. Sein Materialwert ist Gewicht × 0,95 × Platinpreis pro Gramm. Bei 40 € je Gramm Feinplatin (Beispiel) sind das 38 € je Gramm.']
     ]
   },
   {
@@ -1413,15 +1414,15 @@ module.exports = [
     inNav: false,
     tile: 'Gewicht aus Volumen',
     keywords: 'gold dichte 2.900 (KD 10–22) · dichte gold 2.900 · dichte von gold 2.400 · gold gewicht berechnen',
-    title: 'Gold Dichte: 19,32 g/cm³ – Gewicht und Wert berechnen',
+    title: 'Gold Dichte: 19,32 g/cm³, Gewicht und Wert berechnen',
     description: 'Die Dichte von Gold beträgt 19,32 g/cm³. Rechner für Volumen und Gewicht, mit Dichtetabelle für 585er und 750er Gold, Silber, Platin, Palladium.',
     h1: 'Gold Dichte: Gewicht aus dem Volumen berechnen',
-    intro: 'Reines Gold wiegt 19,32 Gramm pro Kubikzentimeter. Geben Sie Volumen oder Gewicht ein – der Rechner zeigt das Gegenstück und den Materialwert.',
+    intro: 'Reines Gold wiegt 19,32 Gramm pro Kubikzentimeter, 585er Gelbgold etwa 13,3 g und Sterlingsilber etwa 10,36 g. Der Rechner rechnet Volumen in Gewicht um, auch umgekehrt, und nennt den Materialwert.',
     calc: { type: 'density', preset: 'gold999', mode: 'volume', amount: 10 },
     sections: [
       {
         h: 'Dichte von Gold und anderen Edelmetallen',
-        html: `<p><strong>Kurz gesagt:</strong> Die Dichte von reinem Gold (999) liegt bei <strong>19,32 g/cm³</strong>. Ein Würfel mit 1 cm Kantenlänge wiegt also 19,32 g, ein Liter (1.000 cm³) rund 19,3 kg.</p>
+        html: `<p>Die Dichte von reinem Gold (999) liegt bei <strong>19,32 g/cm³</strong>. Ein Würfel mit 1 cm Kantenlänge wiegt also 19,32 g, ein Liter (1.000 cm³) rund 19,3 kg.</p>
 <div class="table-wrap"><table><thead><tr><th>Material</th><th class="num">Dichte in g/cm³</th></tr></thead><tbody>
 <tr><td>Feingold 999</td><td class="num">19,32</td></tr>
 <tr><td>750er Gelbgold</td><td class="num">ca. 15,5</td></tr>
@@ -1436,7 +1437,7 @@ module.exports = [
       {
         h: 'So berechnen Sie das Gewicht von Gold',
         html: `<p><strong>Gewicht in g = Volumen in cm³ × Dichte in g/cm³</strong></p>
-<p>Beispiel: Ein Goldbarren mit 5 × 3 × 1 cm hat 15 cm³ Volumen und wiegt als Feingold 15 × 19,32 = 289,8 g. Umgekehrt braucht ein Kilogramm Feingold nur rund 51,8 cm³ – etwa so viel wie ein Würfel mit 3,7 cm Kantenlänge. Aus dem Gewicht ergibt sich der Wert: Feingewicht mal <a href="/goldpreis-pro-gramm/">Goldpreis pro Gramm</a>. Die Rechnung gilt für massive Stücke ohne Hohlräume und Steine.</p>`
+<p>Beispiel: Ein Goldbarren mit 5 × 3 × 1 cm hat 15 cm³ Volumen und wiegt als Feingold 15 × 19,32 = 289,8 g. Umgekehrt braucht ein Kilogramm Feingold nur rund 51,8 cm³, etwa so viel wie ein Würfel mit 3,7 cm Kantenlänge. Aus dem Gewicht ergibt sich der Wert: Feingewicht mal <a href="/goldpreis-pro-gramm/">Goldpreis pro Gramm</a>. Die Rechnung gilt für massive Stücke ohne Hohlräume und Steine.</p>`
       },
       {
         h: 'Gold mit der Dichte prüfen: was der Test zeigt und was nicht',
@@ -1460,12 +1461,12 @@ module.exports = [
     title: 'Unze in Gramm umrechnen: 1 Feinunze = 31,1035 g',
     description: 'Unze in Gramm und Gramm in Unze umrechnen: 1 Feinunze Gold oder Silber wiegt 31,1035 g. Rechner mit Umrechnungstabelle und dem Unterschied zur Haushaltsunze.',
     h1: 'Unze in Gramm umrechnen',
-    intro: 'Eine Feinunze Gold, Silber oder Platin wiegt 31,1035 Gramm. Menge und Einheit eingeben – der Rechner zeigt Gramm, Kilogramm und Unzen.',
+    intro: 'Eine Feinunze Gold, Silber oder Platin wiegt 31,1035 Gramm, ein Kilogramm sind 32,1507 Feinunzen. Der Rechner wandelt Unzen, Gramm und Kilogramm ineinander um.',
     calc: { type: 'unit', preset: 'oz', amount: 1 },
     sections: [
       {
         h: 'Wie viel Gramm ist eine Unze Gold?',
-        html: `<p><strong>Kurz gesagt:</strong> <strong>1 Unze Gold = 31,1035 Gramm.</strong> Gemeint ist die Feinunze (auch Troy-Unze, Kürzel oz t oder ozt). Sie gilt für alle Edelmetalle: 1 Unze Silber, Platin und Palladium wiegen ebenfalls 31,1035 g.</p>
+        html: `<p><strong>1 Unze Gold = 31,1035 Gramm.</strong> Gemeint ist die Feinunze (auch Troy-Unze, Kürzel oz t oder ozt). Sie gilt für alle Edelmetalle: 1 Unze Silber, Platin und Palladium wiegen ebenfalls 31,1035 g.</p>
 <div class="table-wrap"><table><thead><tr><th>Unzen</th><th class="num">Gramm</th></tr></thead><tbody>
 <tr><td>1/10 Unze</td><td class="num">3,11 g</td></tr>
 <tr><td>1/4 Unze</td><td class="num">7,78 g</td></tr>
@@ -1508,10 +1509,10 @@ module.exports = [
     inNav: false,
     tile: 'Palladium je Gramm und Unze',
     keywords: 'palladium preis 14.800 (Cluster 21.100, KD 20–42) · palladium preis gramm 480 · palladium gramm preis 480 · palladiumpreis aktuell',
-    title: 'Palladiumpreis pro Gramm heute in Euro – aktuell',
+    title: 'Palladiumpreis pro Gramm heute in Euro: aktuell',
     description: 'Aktueller Palladiumpreis pro Gramm und Feinunze in Euro, stündlich aktualisiert. Mit Rechner für Palladiumschmuck und Barren.',
     h1: 'Palladiumpreis pro Gramm: aktueller Kurs in Euro',
-    intro: 'Palladium ist ein Platinmetall und wird vor allem in Abgaskatalysatoren verbraucht. Hier sehen Sie den aktuellen Preis je Gramm und je Unze – und was Ihr Palladium wert ist.',
+    intro: 'Palladium ist ein Platinmetall und steckt vor allem in Abgaskatalysatoren. Die Tabelle nennt den Börsenpreis je Gramm, Kilo und Feinunze in Euro, der Rechner den Wert Ihres Palladiums.',
     calc: { type: 'pgm', preset: 'palladium', only: 'palladium', weight: 10, fineness: '950' },
     priceTable: 'palladium',
     sections: [
@@ -1528,7 +1529,7 @@ module.exports = [
       },
       {
         h: 'Wovon der Palladiumpreis abhängt',
-        html: `<p>Der größte Teil des Palladiums steckt in Abgaskatalysatoren von Benzinfahrzeugen. Der Preis hängt deshalb stark von der Autoindustrie ab, etwa von der Zahl neu gebauter Verbrenner. Gefördert wird Palladium vor allem in Russland und Südafrika, häufig als Nebenprodukt der Platin- und Nickelgewinnung. Wegen dieses kleinen, vom Angebot weniger Länder abhängigen Marktes schwankt der Preis oft stärker als der Goldpreis. Dieser Rechner zeigt nur den aktuellen Kurs, keine Prognose.</p>`
+        html: `<p>Der größte Teil des Palladiums steckt in Abgaskatalysatoren von Benzinfahrzeugen. Der Preis hängt stark von der Autoindustrie ab, etwa von der Zahl neu gebauter Verbrenner. Gefördert wird Palladium vor allem in Russland und Südafrika, häufig als Nebenprodukt der Platin- und Nickelgewinnung. Wegen dieses kleinen, vom Angebot weniger Länder abhängigen Marktes schwankt der Preis oft stärker als der Goldpreis. Dieser Rechner zeigt nur den aktuellen Kurs, keine Prognose.</p>`
       },
       {
         h: 'Palladium im Schmuck und im Zahngold',
@@ -1536,10 +1537,10 @@ module.exports = [
       }
     ],
     faq: [
-      ['Wie hoch ist der Palladiumpreis pro Gramm?', 'Den aktuellen Preis zeigt die Tabelle auf dieser Seite. Er ergibt sich aus dem Börsenkurs je Feinunze geteilt durch 31,1035.'],
-      ['Wie viel kostet eine Unze Palladium?', 'Eine Feinunze Palladium entspricht 31,1035 Gramm. Den aktuellen Betrag in Euro sehen Sie in der Zeile „1 Feinunze“ der Tabelle.'],
+      ['Wie hoch ist der Palladiumpreis pro Gramm?', 'Der Preis ergibt sich aus dem Börsenkurs je Feinunze geteilt durch 31,1035. Bei 840 € je Unze (Beispiel) sind das 27 € je Gramm.'],
+      ['Wie viel kostet eine Unze Palladium?', 'Eine Feinunze Palladium entspricht 31,1035 Gramm. Bei 27 € je Gramm (Beispiel) sind das rund 840 €.'],
       ['Wofür wird Palladium verwendet?', 'Hauptsächlich für Abgaskatalysatoren in Autos mit Benzinmotor, außerdem in der Elektronik, im Schmuck und in der Zahntechnik.'],
-      ['Was ist 950er Palladium wert?', '950er Palladium enthält 95 % reines Palladium. Der Materialwert ist Gewicht × 0,95 × Palladiumpreis pro Gramm.']
+      ['Was ist 950er Palladium wert?', '950er Palladium enthält 95 % reines Palladium. Der Materialwert ist Gewicht × 0,95 × Palladiumpreis pro Gramm. Bei 27 € je Gramm Feinpalladium (Beispiel) sind das 25,65 € je Gramm.']
     ]
   },
   {
@@ -1549,7 +1550,7 @@ module.exports = [
     tile: 'Feinunze Silber in Euro',
     keywords: 'silberpreis unze 8.100 (Cluster 25.100, KD 27–54) · 1 unze silber preis 6.600 · 1 unze silber 6.600 · silber unze preis',
     title: 'Silberpreis pro Unze heute: Feinunze Silber in Euro',
-    description: 'Was kostet eine Feinunze Silber heute? Aktueller Silberpreis pro Unze in Euro, dazu Werte für 1/10 bis 10 Unzen und 1 kg – stündlich aktualisiert.',
+    description: 'Was kostet eine Feinunze Silber heute? Aktueller Silberpreis pro Unze in Euro, dazu Werte für 1/10 bis 10 Unzen und 1 kg, stündlich aktualisiert.',
     h1: 'Silberpreis pro Unze: Was kostet eine Feinunze Silber heute?',
     intro: 'An der Börse wird Silber in Feinunzen gehandelt. Hier sehen Sie den aktuellen Silberpreis pro Unze in Euro und den Wert für andere Mengen.',
     calc: { type: 'silver', preset: '999', weight: '31,1035' },
@@ -1576,10 +1577,10 @@ module.exports = [
       }
     ],
     faq: [
-      ['Was kostet eine Unze Silber heute?', 'Den aktuellen Preis in Euro zeigt die Tabelle auf dieser Seite. Er wird aus dem internationalen Börsenkurs berechnet und stündlich aktualisiert.'],
+      ['Was kostet eine Unze Silber heute?', 'Bei einem Silberpreis von 1,28 € je Gramm (Beispiel) kostet eine Feinunze rund 39,81 €. Den aktuellen Preis zeigt die Tabelle. Er wird aus dem internationalen Börsenkurs berechnet und stündlich aktualisiert.'],
       ['Wie viel ist eine Unze Silber wert?', 'Eine Feinunze Silber ist so viel wert wie der aktuelle Silberpreis pro Unze. Beim Verkauf einer Münze oder eines Barrens zahlen Händler meist etwas weniger als diesen Börsenwert.'],
       ['Warum kostet eine Silbermünze mehr als der Silberpreis?', 'Beim Kauf kommen Prägekosten, Händlermarge und in der Regel Mehrwertsteuer zum Börsenwert des Silbers hinzu.'],
-      ['Was kostet ein Kilo Silber in Euro?', 'Ein Kilogramm Feinsilber entspricht rund 32,15 Feinunzen. Den aktuellen Wert sehen Sie in der Zeile „1 kg“ der Tabelle.']
+      ['Was kostet ein Kilo Silber in Euro?', 'Ein Kilogramm Feinsilber entspricht rund 32,15 Feinunzen. Bei 1,28 € je Gramm (Beispiel) sind das 1.280 €.']
     ]
   },
   {
@@ -1625,12 +1626,12 @@ module.exports = [
     title: 'Karat umrechnen: Gold-Karat in Feingehalt und Gramm',
     description: 'Gold-Karat in Feingehalt umrechnen (14 K = 585) und umgekehrt, mit Tabelle von 8 bis 24 Karat und Preis pro Gramm. Plus: Diamant-Karat in Gramm.',
     h1: 'Karat umrechnen: Karat und Feingehalt bei Gold',
-    intro: 'Wählen Sie Karat oder Feingehalt und geben Sie den Wert ein. Der Rechner zeigt die Umrechnung, den Goldanteil und den Materialwert je Gramm.',
+    intro: '14 Karat entsprechen 583,3/1.000 und werden als 585 gestempelt, 18 Karat sind 750. Der Rechner rechnet Karat in Feingehalt um, auch umgekehrt, und nennt den Materialwert je Gramm.',
     calc: { type: 'karat', mode: 'karat', amount: 14 },
     sections: [
       {
         h: 'Karat und Feingehalt im Vergleich',
-        html: `<p><strong>Kurz gesagt:</strong> Bei Gold zeigt Karat, wie viele von 24 Teilen reines Gold sind. Die Formel lautet <strong>Karat ÷ 24 × 1.000 = Feingehalt</strong>. 18 Karat sind also 18 ÷ 24 × 1.000 = 750. Umgekehrt gilt: Feingehalt ÷ 1.000 × 24 = Karat.</p>
+        html: `<p>Bei Gold zeigt Karat, wie viele von 24 Teilen reines Gold sind. Die Formel lautet <strong>Karat ÷ 24 × 1.000 = Feingehalt</strong>. 18 Karat sind also 18 ÷ 24 × 1.000 = 750. Umgekehrt gilt: Feingehalt ÷ 1.000 × 24 = Karat.</p>
 <div class="table-wrap"><table><thead><tr><th>Karat</th><th class="num">Feingehalt exakt</th><th class="num">üblicher Stempel</th><th class="num">Wert je Gramm</th></tr></thead><tbody>
 <tr><td>8 K</td><td class="num">333,3</td><td class="num"><a href="/333-gold-wert/">333</a></td><td class="num"><span data-price="g333">–</span></td></tr>
 <tr><td>9 K</td><td class="num">375,0</td><td class="num">375</td><td class="num"><span data-price="g375">–</span></td></tr>
@@ -1668,12 +1669,12 @@ module.exports = [
     title: 'Gold-Stempel Bedeutung: Punzen entschlüsseln (585, 750, 14K)',
     description: 'Was bedeutet der Stempel im Schmuck? 333, 585, 750, 14K, 925 oder GP eingeben: Feingehalt, Metall und Wert je Gramm sehen. Mit Punzen-Tabelle.',
     h1: 'Gold-Stempel entschlüsseln: was die Punze bedeutet',
-    intro: 'Geben Sie den Stempel so ein, wie er im Ring, in der Kette oder auf dem Anhänger steht. Der Rechner zeigt Metall, Feingehalt, Karat und den Materialwert nach aktuellem Kurs.',
+    intro: 'Der Stempel nennt den Feingehalt in Tausendsteln: 585 bedeutet 58,5 % Gold, 925 bedeutet 92,5 % Silber. Der Rechner ordnet den Stempel von Ring, Kette oder Anhänger einem Metall und Karat zu und nennt den Materialwert.',
     calc: { type: 'stamp', stamp: '585', weight: 5 },
     sections: [
       {
         h: 'Gold-Stempel: Tabelle aller üblichen Punzen',
-        html: `<p><strong>Kurz gesagt:</strong> Die Zahl im Stempel nennt den Goldanteil in Tausendsteln. 585 heißt: 585 von 1.000 Teilen sind reines Gold, also 58,5 %. Steht dort eine Karatzahl wie 14K, ist der Anteil in 24 Teilen angegeben.</p>
+        html: `<p>Die Zahl im Stempel nennt den Goldanteil in Tausendsteln. 585 heißt: 585 von 1.000 Teilen sind reines Gold, also 58,5 %. Steht dort eine Karatzahl wie 14K, ist der Anteil in 24 Teilen angegeben.</p>
 <div class="table-wrap"><table><thead><tr><th>Stempel</th><th class="num">Karat</th><th>Wo üblich</th><th class="num">Wert je Gramm</th></tr></thead><tbody>
 <tr><td><a href="/333-gold-wert/">333</a></td><td class="num">8 K</td><td>Deutschland, günstiger Schmuck</td><td class="num"><span data-price="g333">–</span></td></tr>
 <tr><td>375</td><td class="num">9 K</td><td>Großbritannien, Irland</td><td class="num"><span data-price="g375">–</span></td></tr>
@@ -1708,7 +1709,7 @@ module.exports = [
       {
         h: 'Ist ein Stempel ein Beweis für echtes Gold?',
         html: `<p>Nein. Ein Stempel ist eine Angabe des Herstellers, kein Prüfzeichen. Auch Fälschungen tragen Zahlen wie 585 oder 750. Hinweise geben einfache Tests: Gold ist nicht magnetisch, ein deutlich zu leichtes Stück kann auf einen unedlen Kern hindeuten (siehe <a href="/gold-dichte/">Gold Dichte</a>), und an abgenutzten Stellen schimmert bei vergoldetem Schmuck oft ein anderes Metall durch.</p>
-<p>Zuverlässig ist die Prüfung beim Juwelier oder Goldankäufer, etwa per Strichprobe mit Prüfsäure oder per Röntgenfluoreszenz. Diese beschädigt das Stück nicht, misst aber nur die Oberfläche. Bei hohen Werten lohnt eine zweite Prüfung. Seriöse Ankäufer prüfen meist kostenlos und vor Ihren Augen.</p>`
+<p>Zuverlässig ist die Prüfung beim Juwelier oder Goldankäufer, etwa per Strichprobe mit Prüfsäure oder per Röntgenfluoreszenz. Diese beschädigt das Stück nicht, misst aber nur die Oberfläche. Bei hohen Werten lohnt eine zweite Prüfung. Ankäufer prüfen meist kostenlos und vor Ihren Augen.</p>`
       },
       {
         h: 'Gold ohne Stempel: was tun?',
@@ -1738,7 +1739,7 @@ module.exports = [
     title: 'Gold geerbt ohne Nachweis: Wert, Finanzamt, Verkauf',
     description: 'Gold oder Schmuck geerbt, keine Rechnung? Wert ermitteln, Steuern verstehen, Herkunft belegen und sicher verkaufen. Mit Checkliste und Rechner.',
     h1: 'Gold geerbt ohne Nachweis: Wert ermitteln und sicher verkaufen',
-    intro: 'Tragen Sie die Stücke aus dem Nachlass einzeln mit Gewicht und Stempel ein. Der Rechner zeigt den Materialwert und was Ankäufer ungefähr zahlen, bevor Sie mit jemandem verhandeln.',
+    intro: 'Ein Nachlass mischt oft Stücke mit verschiedenem Stempel, etwa 333er, 585er und 750er Gold. Der Rechner addiert die Stücke nach Gewicht und Stempel und nennt Materialwert und Ankaufsspanne vor dem ersten Gespräch mit einem Ankäufer.',
     calc: { type: 'mix', rows: [['6', '585'], ['3', '333'], ['', '750']] },
     sections: [
       {
@@ -1770,7 +1771,7 @@ module.exports = [
       },
       {
         h: 'Erbengemeinschaft: Gold gerecht aufteilen',
-        html: `<p>Erben mehrere Personen gemeinsam, gehört der Schmuck allen zusammen, bis er aufgeteilt ist. Verkaufen darf ihn dann nur die Erbengemeinschaft gemeinsam. Eine einfache Liste mit Foto, Stempel, Gewicht und Rechenwert je Stück macht die Aufteilung nachvollziehbar: Einzelne Erben können Stücke behalten und mit dem Rechenwert verrechnen, wenn alle Miterben der Aufteilung zustimmen. Den Wert mehrerer Stücke rechnet der Rechner oben in einem Schritt zusammen.</p>`
+        html: `<p>Erben mehrere Personen gemeinsam, gehört der Schmuck allen zusammen, bis er aufgeteilt ist. Verkaufen darf ihn dann nur die Erbengemeinschaft gemeinsam. Eine Liste mit Foto, Stempel, Gewicht und Rechenwert je Stück macht die Aufteilung nachvollziehbar: Einzelne Erben können Stücke behalten und mit dem Rechenwert verrechnen, wenn alle Miterben der Aufteilung zustimmen. Den Wert mehrerer Stücke rechnet der Rechner oben in einem Schritt zusammen.</p>`
       }
     ],
     faq: [
@@ -1786,9 +1787,9 @@ module.exports = [
     inNav: false,
     keywords: 'goldpreis widget · goldkurs widget für website · goldpreis einbinden',
     title: 'Goldpreis-Widget und Goldrechner kostenlos einbinden',
-    description: 'Kostenloses Goldpreis-Widget und Goldrechner-Widget für Ihre Website oder Ihren Blog: aktueller Kurs in Euro, ohne Cookies und ohne Tracking. Code einfach kopieren.',
+    description: 'Kostenloses Goldpreis- und Goldrechner-Widget für Website oder Blog: aktueller Kurs in Euro, ohne Cookies und ohne Tracking. Code kopieren, fertig.',
     h1: 'Goldpreis-Widget für Ihre Website',
-    intro: 'Zeigen Sie den aktuellen Gold- und Silberpreis auf Ihrer Website – kostenlos, ohne Anmeldung, ohne Cookies und ohne Tracking.',
+    intro: 'Zeigen Sie den aktuellen Gold- und Silberpreis auf Ihrer Website: kostenlos, ohne Anmeldung, ohne Cookies und ohne Tracking.',
     sections: [
       {
         h: 'So sieht das Widget aus',
@@ -1803,7 +1804,7 @@ module.exports = [
       },
       {
         h: 'Neu: Goldrechner-Widget zum Einbinden',
-        html: `<p>Ihre Leserinnen und Leser wollen wissen, was ihr eigener Schmuck wert ist? Das Rechner-Widget rechnet Gewicht und Stempel direkt auf Ihrer Seite in den Materialwert und einen Ankaufs-Richtwert um, mit dem aktuellen Kurs. Ideal für Ratgeber zu Goldverkauf, Erbe, Schmuck und Haushaltsauflösung.</p>
+        html: `<p>Das Rechner-Widget rechnet Gewicht und Stempel direkt auf Ihrer Seite in den Materialwert und einen Ankaufs-Richtwert um, mit dem aktuellen Kurs. Es passt zu Ratgebern über Goldverkauf, Erbe, Schmuck und Haushaltsauflösung, in denen Leser den Wert ihres eigenen Schmucks wissen wollen.</p>
 <p><iframe src="https://dergoldrechner.de/widget/rechner/" title="Goldrechner" width="320" height="280" style="border:0;max-width:100%" loading="lazy"></iframe></p>
 <pre class="code"><code>&lt;iframe src="https://dergoldrechner.de/widget/rechner/" title="Goldrechner" width="320" height="280" style="border:0;max-width:100%" loading="lazy"&gt;&lt;/iframe&gt;
 &lt;p style="font-size:12px"&gt;Goldrechner von &lt;a href="https://dergoldrechner.de/"&gt;dergoldrechner.de&lt;/a&gt;&lt;/p&gt;</code></pre>
@@ -1821,7 +1822,7 @@ module.exports = [
     nav: 'Empfehlungen',
     inNav: false,
     keywords: 'linktausch · empfehlungen gold ratgeber · weiterführende seiten gold schmuck erbe',
-    title: 'Empfehlungen: Nützliche Seiten rund um Gold, Schmuck und Erbe',
+    title: 'Empfehlungen: Ratgeber rund um Gold, Schmuck und Erbe',
     description: 'Unsere Empfehlungen: unabhängige Ratgeber und Seiten rund um Altgold, geerbten Schmuck, Münzen und Edelmetalle. Ohne Werbung, ohne Ankäufer.',
     h1: 'Empfehlungen: Nützliche Seiten rund um Gold, Schmuck und Erbe',
     intro: 'Nicht jede Frage beantwortet ein Rechner. Hier stehen unabhängige Seiten, die wir Besucherinnen und Besuchern guten Gewissens weiterempfehlen.',
@@ -1867,7 +1868,7 @@ module.exports = [
       },
       {
         h: 'Annahmen zum Ankaufs-Richtwert',
-        html: `<p>Ankäufer zahlen nicht den vollen Materialwert, weil sie Prüfung, Scheidung und Marge abdecken müssen. Der Richtwert ist deshalb eine <strong>Spanne</strong>. Sie beruht auf veröffentlichten Ankaufspreisen von Händlern und ist eine Schätzung, kein belegter Marktpreis:</p>
+        html: `<p>Ankäufer zahlen nicht den vollen Materialwert, weil sie Prüfung, Scheidung und Marge abdecken müssen. Der Richtwert ist eine <strong>Spanne</strong>. Sie beruht auf veröffentlichten Ankaufspreisen von Händlern und ist eine Schätzung, kein belegter Marktpreis:</p>
 <div class="table-wrap"><table><thead><tr><th>Art</th><th class="num">Anteil am Materialwert</th></tr></thead><tbody>
 <tr><td>Goldschmuck und Altgold (333 bis 750)</td><td class="num">${band('goldMid')}</td></tr>
 <tr><td>Gold ab 900 (z. B. Feingoldschmuck)</td><td class="num">${band('goldHigh')}</td></tr>
@@ -1893,7 +1894,7 @@ module.exports = [
     ],
     faq: [
       ['Wie aktuell ist der Goldpreis auf dergoldrechner.de?', 'Der Kurs wird stündlich aktualisiert und regelmäßig mit einer zweiten, unabhängigen Quelle abgeglichen. Am Wochenende ruht der Handel, dann gilt der letzte Kurs vom Freitag.'],
-      ['Warum zeigt der Rechner eine Spanne statt eines festen Ankaufspreises?', 'Weil jeder Ankäufer anders kalkuliert. Die Spanne zeigt, was seriöse Ankäufer erfahrungsgemäß zahlen; ein verbindliches Angebot gibt es nur nach Prüfung beim Ankäufer.']
+      ['Warum zeigt der Rechner eine Spanne statt eines festen Ankaufspreises?', 'Weil jeder Ankäufer anders kalkuliert. Die Spanne beruht auf veröffentlichten Ankaufspreisen von Händlern; ein verbindliches Angebot gibt es nur nach Prüfung beim Ankäufer.']
     ]
   }
 ];
