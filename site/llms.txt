@@ -2,7 +2,7 @@
 
 > Kostenlose, unabhängige Rechner für den Wert von Altgold, Goldschmuck, Zahngold, Goldmünzen, Goldbarren, Silber, Platin und Palladium in Euro. Kurse stündlich aus dem internationalen Spotpreis, mit zweiter Quelle abgeglichen. Die Seite kauft kein Gold an und gibt keine verbindlichen Angebote ab; Ergebnisse sind unverbindliche Richtwerte. Methodik: https://dergoldrechner.de/so-rechnen-wir/
 
-Kursstand beim letzten Seitenbau (18.12.2026, 16:53, Quelle gold-api.com): Gold 109,07 € je Gramm (3.392,40 € je Feinunze), Silber 1,27 € je Gramm. Formel: Gewicht in Gramm × Feingehalt in Tausendsteln ÷ 1.000 × Grammpreis, z. B. 10 g 585er Gold = 638,05 € Materialwert. Aktuelle Werte zeigen die Rechner.
+Kursstand beim letzten Seitenbau (18.12.2026, 17:59, Quelle gold-api.com): Gold 109,57 € je Gramm (3.408,10 € je Feinunze), Silber 1,28 € je Gramm. Formel: Gewicht in Gramm × Feingehalt in Tausendsteln ÷ 1.000 × Grammpreis, z. B. 10 g 585er Gold = 641,00 € Materialwert. Aktuelle Werte zeigen die Rechner.
 
 ## Rechner und Ratgeber
 
