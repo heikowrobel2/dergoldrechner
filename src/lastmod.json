@@ -1,11 +1,11 @@
 {
  "": {
-  "hash": "a39a4b60fce258106286a7b6e8e4fa9cb7bf684f",
-  "date": "2026-12-12"
+  "hash": "24df4b29309df891a967128a6cbed9558924998c",
+  "date": "2026-12-18"
  },
  "goldpreis-pro-gramm": {
-  "hash": "2f0ec5fcd943162bce1c5c0386b07d7a9fa5e575",
-  "date": "2026-12-03"
+  "hash": "f16417db42e0001108a67d25f1553b0e8656f85d",
+  "date": "2026-12-18"
  },
  "goldpreis-pro-unze": {
   "hash": "6ca33af89f7067936850dda531ecee3b98aa4dd8",
@@ -104,8 +104,8 @@
   "date": "2026-12-03"
  },
  "silberpreis-pro-gramm": {
-  "hash": "399f0a90fbc10c675dfa14994beaeddebc5c80e2",
-  "date": "2026-12-03"
+  "hash": "757913dd9916f32926d81e9da7af24020e36ae42",
+  "date": "2026-12-18"
  },
  "silber-verkaufen": {
   "hash": "8251cdb2bd62440196c8dfced25d42f69e9e369b",
@@ -140,16 +140,16 @@
   "date": "2026-12-03"
  },
  "maple-leaf-silber-wert": {
-  "hash": "a523ba3b65d4276d6a35b67a5d52ceb1b5370775",
-  "date": "2026-12-03"
+  "hash": "60d5fc7369831509d24a864e4d1f6a2f5ad3607d",
+  "date": "2026-12-18"
  },
  "kruegerrand-silber-wert": {
-  "hash": "29a62da60d3ef7fd147d55b99b99837ead1e0ecb",
-  "date": "2026-12-03"
+  "hash": "e4ac5c5a1d58faa69300e794aa0fbfee962fc468",
+  "date": "2026-12-18"
  },
  "philharmoniker-silber-wert": {
-  "hash": "d3737127e802e62d745434cf382d3a2f906699c9",
-  "date": "2026-12-03"
+  "hash": "82c5032308988b22743cef56fa6ab8e650c96645",
+  "date": "2026-12-18"
  },
  "gold-silber-ratio": {
   "hash": "6aa1005b80e0774888cda2e992cdfaa0bc72f31d",

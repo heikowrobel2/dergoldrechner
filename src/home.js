@@ -92,7 +92,7 @@ module.exports = function homeBody(faqHtml) {
 <section class="wrap h-section h-trust">
   <div class="h-head reveal"><p class="h-kicker">Ehrlich gerechnet</p><h2>Ein Richtwert, kein Lockangebot.</h2></div>
   <div class="h-trust-grid">
-    <div class="reveal"><span class="h-stat">4×</span><h3>täglich aktueller Kurs</h3><p>Der Gold-Rechner nutzt den Börsenkurs für Feingold und Feinsilber in Euro. Unter jedem Ergebnis steht, von wann er ist.</p></div>
+    <div class="reveal"><span class="h-stat">24×</span><h3>täglich aktueller Kurs</h3><p>Der Gold-Rechner nutzt den Börsenkurs für Feingold und Feinsilber in Euro. Unter jedem Ergebnis steht, von wann er ist.</p></div>
     <div class="reveal"><span class="h-stat">2</span><h3>Werte statt einer Fantasiezahl</h3><p>Sie sehen den Materialwert und getrennt davon eine Spanne, was Ankäufer erfahrungsgemäß zahlen – samt der Annahme dahinter.</p></div>
     <div class="reveal"><span class="h-stat">0</span><h3>Cookies und Tracking</h3><p>Der Goldwert wird direkt in Ihrem Browser berechnet. Geladen wird nur der aktuelle Kurs – Ihre Eingaben werden nicht übertragen.</p></div>
   </div>
