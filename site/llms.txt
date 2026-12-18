@@ -32,8 +32,8 @@ Kursstand beim letzten Seitenbau (18.12.2026, 17:59, Quelle gold-api.com): Gold 
 - [Silberbarren](https://dergoldrechner.de/silberbarren-wert/): Was ist ein Silberbarren wert? Aktueller Silberwert für Barren von 1 Unze bis 1 kg, was beim Silberbarren kaufen anfällt und was Händler beim Ankauf zahlen.
 - [Silber verkaufen](https://dergoldrechner.de/silber-verkaufen/): Silber verkaufen: Was zahlt der Silberankauf für Barren, Münzen und Besteck? Mit Silberankauf-Rechner und Tipps für einen fairen Preis.
 - [Platin & Palladium](https://dergoldrechner.de/platin-verkaufen/): Platin verkaufen: Wert von Platinschmuck, Platinbarren und Palladium berechnen, Platinschmuck erkennen und den richtigen Ankäufer finden.
-- [Platinpreis](https://dergoldrechner.de/platinpreis-pro-gramm/): Aktueller Platinpreis pro Gramm und pro Unze in Euro, dazu Werte für Platinschmuck 950 und 999, stündlich aktualisiert.
-- [Gold Dichte](https://dergoldrechner.de/gold-dichte/): Die Dichte von Gold beträgt 19,32 g/cm³. Rechner für Volumen und Gewicht, mit Dichtetabelle für 585er und 750er Gold, Silber, Platin, Palladium.
+- [Platinpreis](https://dergoldrechner.de/platinpreis-pro-gramm/): Platinpreis aktuell in Euro: Preis pro Gramm, pro Unze und pro Kilo, stündlich aktualisiert. Mit Werten für Platinschmuck 950 und Rechner.
+- [Gold Dichte](https://dergoldrechner.de/gold-dichte/): Gold hat eine Dichte von 19,32 g/cm³ und schmilzt bei 1.064 °C. Rechner für Volumen und Gewicht, Dichtetabelle und die Antwort, ob Gold magnetisch ist.
 - [Unze in Gramm](https://dergoldrechner.de/unze-in-gramm/): Unze in Gramm und Gramm in Unze umrechnen: 1 Feinunze Gold oder Silber wiegt 31,1035 g. Rechner mit Umrechnungstabelle und dem Unterschied zur Haushaltsunze.
 - [Palladiumpreis](https://dergoldrechner.de/palladiumpreis-pro-gramm/): Aktueller Palladiumpreis pro Gramm und Feinunze in Euro, stündlich aktualisiert. Mit Rechner für Palladiumschmuck und Barren.
 - [Silberpreis pro Unze](https://dergoldrechner.de/silberpreis-pro-unze/): Was kostet eine Feinunze Silber heute? Aktueller Silberpreis pro Unze in Euro, dazu Werte für 1/10 bis 10 Unzen und 1 kg, stündlich aktualisiert.
@@ -46,7 +46,7 @@ Kursstand beim letzten Seitenbau (18.12.2026, 17:59, Quelle gold-api.com): Gold 
 
 ## Goldmünzen
 
-- [Krügerrand](https://dergoldrechner.de/kruegerrand-wert/): Krügerrand Wert heute: Goldwert einer Krügerrand-Münze mit aktuellem Goldpreis berechnen, für 1 Unze und Teilstücke, inklusive Ankaufs-Richtwert.
+- [Krügerrand](https://dergoldrechner.de/kruegerrand-wert/): Krügerrand Preis heute in Euro: Goldwert von 1 Unze und Teilstücken, was Händler beim Ankauf zahlen und wie Sie einen Krügerrand verkaufen.
 - [Maple Leaf](https://dergoldrechner.de/maple-leaf-gold-wert/): Was ist ein Maple Leaf aus Gold wert? Aktueller Goldwert für 1 Unze und Teilstücke, Daten zur kanadischen Münze und was Händler beim Ankauf zahlen.
 - [Wiener Philharmoniker](https://dergoldrechner.de/philharmoniker-gold-wert/): Was ist ein Wiener Philharmoniker aus Gold wert? Aktueller Goldwert für 1 Unze und Teilstücke, Daten zur österreichischen Münze und Ankaufspreise.
 - [American Eagle](https://dergoldrechner.de/american-eagle-gold-wert/): Was ist ein American Eagle aus Gold wert? Goldwert der 22-karätigen US-Münze nach aktuellem Kurs, Daten zu Gewicht und Legierung und Ankaufspreise.

@@ -3,6 +3,24 @@
 **Stand:** 12.11.2026 · **Quelle:** Semrush, Datenbank Deutschland (DE) · **Modus:** nur lesend, keine Exporte
 **Hinweis:** Die CPC-Werte stehen in USD (Semrush-Währungseinstellung des Kontos). Intent-Kürzel: I = informational, T = transactional, C = commercial, N = navigational.
 
+## Zuordnung Suchbegriff → Seite (Stand 18.12.2026, DataForSEO; gilt vor allen älteren Notizen unten)
+
+Regel: jeder Begriff genau eine Seite. Andere Seiten nennen ihn höchstens als Link mit passendem Ankertext.
+
+| Seite | Hauptbegriffe (Volumen DataForSEO) | abgegeben an |
+|---|---|---|
+| / | goldrechner 40.500 · gold rechner 8.100 · gold wert rechner | 585/750-Begriffe → /585-gold-wert/, /750-gold-wert/ |
+| /goldpreis-pro-gramm/ | gold gramm preis 60.500 · 1g gold preis 49.500 · 1 gramm gold 27.100 · was kostet ein gramm gold 18.100 · was kostet 1 gramm gold 12.100 · goldpreis pro gramm 9.900 · wieviel ist 1 gramm gold wert 5.400 | goldpreis 100 gramm, Kilo-Begriffe |
+| /333-gold-wert/ | 333 gold preis 14.800 · 333 gold wert 2.900 · goldpreis 333 pro gramm | |
+| /585-gold-wert/ | 585 gold preis 22.200 · goldpreis aktuell 585 rechner 9.900 · 585 gold wert 5.400 · 14k gold 1.600 · 14 karat gold wert | |
+| /750-gold-wert/ | 750 gold preis 12.100 · goldpreis 750 aktuell 3.600 · 750 gold wert 2.400 · 750 goldpreis pro gramm 1.900 · goldpreis 750 gold · 18k gold preis | |
+| /900-gold-wert/ | 900 gold preis 880 | |
+| /platinpreis-pro-gramm/ | platin preis 33.100 · platinpreis 9.900 · platinpreis aktuell 6.600 · platin preis gramm 2.400 | |
+| /kruegerrand-wert/ | krügerrand wert 18.100 · krügerrand preis 18.100 · krügerrand verkaufen 14.800 · krügerrand 1 unze 6.600 · krügerrand preis heute 4.400 | |
+| /philharmoniker-gold-wert/ | wiener philharmoniker gold 2.400 | |
+| /gold-dichte/ | gold dichte 5.400 · dichte von gold 5.400 · gold schmelzpunkt 4.400 · ist gold magnetisch 4.400 · ist silber magnetisch 2.900 · silber schmelzpunkt 1.900 | |
+| /silber-verkaufen/ | silber verkaufen 9.900 · silberankauf 8.100 · silber ankauf 8.100 · silber ankaufspreis 5.400 · silber verkaufen preis 3.600 · silberankauf preis 2.900 | |
+
 ## Bestehende Seiten (Abgleich-Basis)
 / (Goldrechner, Startseite), /goldpreis-pro-gramm/, /goldankauf-rechner/, /333-gold-wert/, /585-gold-wert/, /750-gold-wert/, /zahngold-wert/, /goldmuenzen-wert/, /kruegerrand-wert/, /silberrechner/, /silberbesteck-wert/, /silbermuenzen-wert/, /silberpreis-pro-gramm/, /silber-verkaufen/, /platin-verkaufen/
 

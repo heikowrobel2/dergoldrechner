@@ -573,34 +573,48 @@ module.exports = [
     nav: 'Krügerrand',
     inNav: false,
     group: 'muenzen',
-    tile: 'Die bekannteste Goldmünze',
-    keywords: 'krügerrand wert 22.200 (KD 27)',
-    title: 'Krügerrand Wert heute: Was ist ein Krügerrand wert?',
-    description: 'Krügerrand Wert heute: Goldwert einer Krügerrand-Münze mit aktuellem Goldpreis berechnen, für 1 Unze und Teilstücke, inklusive Ankaufs-Richtwert.',
-    h1: 'Krügerrand Wert: Was ist ein Krügerrand heute wert?',
-    intro: 'Ein Krügerrand zu einer Unze wiegt 33,93 g und enthält genau eine Feinunze, also 31,1035 g Feingold. Sein Wert folgt dem Goldpreis fast eins zu eins. Der Rechner nennt Goldwert und Ankaufs-Richtwert.',
+    tile: 'Preis, Ankauf, Teilstücke',
+    keywords: 'krügerrand wert 18.100 (KD 3) · krügerrand preis 18.100 (KD 2) · krügerrand verkaufen 14.800 (KD 3) · krügerrand 1 unze 6.600 · krügerrand preis heute 4.400 (KD 2) · krügerrand kaufen 8.100 nur als Abschnitt (DataForSEO 12/2026)',
+    title: 'Krügerrand Preis heute: Wert, Ankauf und Verkauf',
+    description: 'Krügerrand Preis heute in Euro: Goldwert von 1 Unze und Teilstücken, was Händler beim Ankauf zahlen und wie Sie einen Krügerrand verkaufen.',
+    h1: 'Krügerrand Preis und Wert: Was bringt ein Krügerrand heute?',
+    intro: 'Ein Krügerrand zu 1 Unze enthält 31,1035 g Feingold, sein Goldwert liegt heute bei {goldozv}. Händler zahlen beim Ankauf 95 bis 99 % davon.',
     calc: { type: 'coins', preset: 'kruegerrand' },
     sections: [
       {
+        h: 'Krügerrand Preis heute: Goldwert, Ankauf, Kauf',
+        html: `<div class="table-wrap"><table><thead><tr><th>Krügerrand 1 Unze</th><th class="num">heute</th></tr></thead><tbody>
+<tr><td>Goldwert (31,1035 g Feingold)</td><td class="num"><span data-price="goldozv">–</span></td></tr>
+<tr><td>Ankauf durch Händler (95–99 %)</td><td class="num"><span data-price="goldq29548">–</span> bis <span data-price="goldq30793">–</span></td></tr>
+</tbody></table></div>
+<p>Beim Kauf zahlen Sie den Goldwert plus Aufgeld. Bei der Unze ist es klein, weil der Krügerrand in großer Stückzahl geprägt und weltweit gehandelt wird. Teilstücke tragen ein höheres Aufgeld je Gramm. Als Anlagegold ist der Krügerrand in Deutschland von der Umsatzsteuer befreit (§ 25c UStG).</p>`
+      },
+      {
         h: 'Was macht den Wert eines Krügerrands aus?',
-        html: `<p>Der Krügerrand wird seit 1967 in Südafrika geprägt. Er besteht aus 22-karätigem Gold (916,7) und Kupfer, wiegt 33,93 g und enthält genau eine Feinunze Gold. Das Kupfer macht die Münze kratzfester und gibt ihr den typischen rötlichen Goldton.</p>
-<p>Händler kaufen den Krügerrand sehr nah am Goldwert an, weil er weltweit gehandelt wird. Den Kurs je Gramm finden Sie unter <a href="/goldpreis-pro-gramm/">Goldpreis pro Gramm</a>.</p>`
+        html: `<p>Der Krügerrand wird seit 1967 in Südafrika geprägt. Er besteht aus 22-karätigem Gold (916,7) und Kupfer, wiegt 33,93 g und enthält genau eine Feinunze Gold. Das Kupfer macht die Münze kratzfester und gibt ihr den rötlichen Goldton. Das Prägejahr ändert den Preis bei normalen Stücken nicht, nur Sonderausgaben in Polierter Platte erzielen Sammleraufschläge.</p>`
       },
       {
         h: 'Krügerrand-Teilstücke',
-        html: `<p>Neben der Unze gibt es den Krügerrand seit 1980 auch als 1/2, 1/4 und 1/10 Unze. Das Teilstück wählen Sie im Rechner aus der Liste.</p>
+        html: `<p>Seit 1980 gibt es den Krügerrand auch als 1/2, 1/4 und 1/10 Unze. Das Teilstück wählen Sie im Rechner aus der Liste.</p>
 <div class="table-wrap"><table><thead><tr><th>Krügerrand</th><th class="num">Gesamtgewicht</th><th class="num">Feingold</th></tr></thead><tbody><tr><td>1 Unze</td><td class="num">33,93 g</td><td class="num">31,10 g</td></tr><tr><td>1/2 Unze</td><td class="num">16,97 g</td><td class="num">15,55 g</td></tr><tr><td>1/4 Unze</td><td class="num">8,48 g</td><td class="num">7,78 g</td></tr><tr><td>1/10 Unze</td><td class="num">3,39 g</td><td class="num">3,11 g</td></tr></tbody></table></div>`
       },
       {
-        h: 'Krügerrand verkaufen',
-        html: `<p>Bieten Sie Krügerrand-Münzen getrennt von Altgold an. Gut erhaltene Münzen ohne Kratzer und in Originalverpackung erzielen eher den Höchstpreis. Weitere Münzen finden Sie im <a href="/goldmuenzen-wert/">Goldmünzen-Rechner</a>.</p>
-<p>Den Krügerrand aus Silber bewerten Sie unter <a href="/kruegerrand-silber-wert/">Krügerrand Silber</a>.</p>`
+        h: 'Krügerrand verkaufen: so gehen Sie vor',
+        html: `<ol>
+<li><strong>Ankaufspreis prüfen:</strong> Edelmetallhändler veröffentlichen ihren Krügerrand-Ankaufspreis tagesaktuell online. Liegt ein Angebot unter 95 % des Goldwerts, lohnt ein zweiter Händler.</li>
+<li><strong>Münze nicht reinigen:</strong> Kratzer drücken den Preis. Lassen Sie die Münze in Kapsel oder Folie.</li>
+<li><strong>Ausweis mitnehmen:</strong> Ab 2.000 € Barzahlung muss der Händler Sie nach dem Geldwäschegesetz identifizieren.</li>
+<li><strong>Haltedauer beachten:</strong> Nach mehr als einem Jahr Besitz ist der Gewinn privat steuerfrei (§ 23 EStG).</li>
+</ol>
+<p>Mehrere Münzarten auf einmal? Hinweise für gemischte Bestände stehen unter <a href="/muenzen-verkaufen/">Münzen verkaufen</a>. Den Krügerrand aus Silber bewerten Sie unter <a href="/kruegerrand-silber-wert/">Krügerrand Silber</a>.</p>`
       }
     ],
     faq: [
-      ['Wie viel ist ein Krügerrand heute wert?', 'Sein Goldwert entspricht dem Preis einer Feinunze Gold. Bei einem Kurs von 3.400 € je Unze (Beispiel) ist ein Krügerrand zu einer Unze 3.400 € wert, ein Krügerrand zu 1/10 Unze 340 €.'],
-      ['Wie schwer ist ein Krügerrand?', 'Ein Krügerrand zu einer Unze wiegt 33,93 g und enthält 31,1035 g Feingold.'],
-      ['Ist der Krügerrand aus reinem Gold?', 'Nein. Er besteht zu 91,67 % aus Gold und zu einem Rest aus Kupfer. Die Gesamtmenge an Feingold beträgt trotzdem genau eine Unze.']
+      ['Wie viel ist ein Krügerrand heute wert?', 'Sein Goldwert entspricht dem Preis einer Feinunze Gold. Bei 3.400 € je Unze (Beispiel) ist ein Krügerrand zu 1 Unze 3.400 € wert, ein Krügerrand zu 1/10 Unze 340 €.'],
+      ['Was zahlt ein Händler für einen Krügerrand?', 'Je nach Händler 95 bis 99 % des Goldwerts. Bei 3.400 € je Unze sind das 3.230 bis 3.366 €.'],
+      ['Wie schwer ist ein Krügerrand?', 'Ein Krügerrand zu 1 Unze wiegt 33,93 g und enthält 31,1035 g Feingold.'],
+      ['Ist der Krügerrand aus reinem Gold?', 'Nein. Er besteht zu 91,67 % aus Gold, der Rest ist Kupfer. Das Feingold summiert sich trotzdem auf genau eine Unze.'],
+      ['Muss ich beim Verkauf eines Krügerrands Steuern zahlen?', 'Nicht, wenn Sie ihn länger als ein Jahr besessen haben. Davor ist der Gewinn steuerpflichtig, sofern alle privaten Veräußerungsgewinne des Jahres 1.000 € erreichen.']
     ]
   },
   {
@@ -634,11 +648,11 @@ module.exports = [
     nav: 'Wiener Philharmoniker',
     inNav: false,
     group: 'muenzen',
-    keywords: 'philharmoniker gold wert · wiener philharmoniker goldmünze wert · philharmoniker 1 unze',
-    title: 'Wiener Philharmoniker Gold Wert: Goldwert und Ankauf',
+    keywords: 'wiener philharmoniker gold 2.400 (KD 0) · philharmoniker gold wert 20 · wiener philharmoniker goldmünze wert · philharmoniker 1 unze (DataForSEO 12/2026)',
+    title: 'Wiener Philharmoniker Gold: Preis und Wert heute',
     description: 'Was ist ein Wiener Philharmoniker aus Gold wert? Aktueller Goldwert für 1 Unze und Teilstücke, Daten zur österreichischen Münze und Ankaufspreise.',
     h1: 'Wiener Philharmoniker Gold: Was ist die Münze heute wert?',
-    intro: 'Der Wiener Philharmoniker ist in Deutschland und Österreich eine der beliebtesten Goldmünzen. Im Rechner wählen Sie Größe und Anzahl, die Teilstücke stehen als „Teilstück 1/2 Unze“ und so weiter in der Liste. Er zeigt den Goldwert zum aktuellen Kurs.',
+    intro: 'Der Wiener Philharmoniker in Gold wird seit 1989 von der Münze Österreich geprägt. Die Unze enthält 31,1035 g Feingold (999,9) und ist heute {goldozv} wert, die kleinste Ausgabe wiegt 1/25 Unze.',
     calc: { type: 'coins', preset: 'philharmoniker' },
     sections: [
       { h: 'Wiener Philharmoniker: Daten und Größen', html: `<p>Ein Wiener Philharmoniker zu 1 Unze enthält 31,1 g Feingold. Sein Goldwert liegt heute bei rund <span data-price="goldozv">–</span>.</p>
@@ -1308,8 +1322,8 @@ module.exports = [
     nav: 'Silber verkaufen',
     inNav: false,
     tile: 'Silberankauf: was wird gezahlt?',
-    keywords: 'silber verkaufen 12.100 (KD 33) · silber ankauf 3.600 (KD 8) · silberbarren verkaufen 1.900 (KD 15) · silberankauf preis 1.300 (KD 22)',
-    title: 'Silber verkaufen: Silberankauf-Rechner für Barren & Münzen',
+    keywords: 'silber verkaufen 9.900 (KD 10) · silberankauf 8.100 (KD 3) · silber ankauf 8.100 (KD 2) · silber ankaufspreis 5.400 (KD 2) · silber verkaufen preis 3.600 (KD 1) · silberankauf preis 2.900 (KD 5) · silberbarren verkaufen 1.900 (DataForSEO 12/2026)',
+    title: 'Silber verkaufen: Silberankauf-Preise und Rechner',
     description: 'Silber verkaufen: Was zahlt der Silberankauf für Barren, Münzen und Besteck? Mit Silberankauf-Rechner und Tipps für einen fairen Preis.',
     h1: 'Silber verkaufen: Was zahlt der Silberankauf?',
     intro: 'Ankäufer zahlen für Barren aus 999er Silber einen höheren Anteil des Silberwerts als für Besteck oder Schmuck. Der Rechner nennt Materialwert und Ankaufs-Richtwert für Barren und Münzen.',
@@ -1319,6 +1333,15 @@ module.exports = [
         h: 'Silberbarren verkaufen',
         html: `<p>Silberbarren aus 999er Feinsilber sind am einfachsten zu verkaufen: Gewicht und Reinheit sind eingeprägt, eine aufwendige Prüfung entfällt. Ankäufer zahlen für Barren einen höheren Anteil am Silberwert als für Besteck oder Schmuck. Barren bekannter Hersteller in gutem Zustand, möglichst mit Zertifikat oder in der Originalverpackung, erzielen die besten Preise.</p>
 <p>Ein 1-kg-Barren enthält 999 g Feinsilber, bei 1,28 € je Gramm (Beispiel) also 1.278,72 € Materialwert.</p>`
+      },
+      {
+        h: 'Silberankauf: Preise je Gramm nach Silberart',
+        html: `<div class="table-wrap"><table><thead><tr><th>Silberart</th><th class="num">Ankauf (Anteil am Feinsilberwert)</th><th class="num">Ankaufspreis je Gramm heute</th></tr></thead><tbody>
+<tr><td>Barren und Anlagemünzen (999)</td><td class="num">88–97 %</td><td class="num"><span data-price="silverq879">–</span> bis <span data-price="silverq969">–</span></td></tr>
+<tr><td>Sterlingsilber 925 (Schmuck, Besteck)</td><td class="num">55–80 %</td><td class="num"><span data-price="silverq509">–</span> bis <span data-price="silverq740">–</span></td></tr>
+<tr><td>800er Besteck</td><td class="num">55–80 %</td><td class="num"><span data-price="silverq440">–</span> bis <span data-price="silverq640">–</span></td></tr>
+</tbody></table></div>
+<p>Die Anteile sind unsere Richtwerte aus veröffentlichten Ankaufslisten (<a href="/so-rechnen-wir/">So rechnen wir</a>). Viele Silberankäufer nennen ihre Preise je Kilo Feinsilber. Rechnen Sie das Angebot mit dem Feingehalt Ihres Silbers um, bevor Sie vergleichen.</p>`
       },
       {
         h: 'So kalkuliert der Silberankauf',
@@ -1382,30 +1405,39 @@ module.exports = [
     slug: 'platinpreis-pro-gramm',
     nav: 'Platinpreis',
     inNav: false,
-    tile: 'Platin je Gramm und Unze',
-    keywords: 'platin preis gramm 2.400 (KD 53) · platinpreis pro gramm · platinpreis aktuell',
-    title: 'Platinpreis pro Gramm heute in Euro: aktueller Kurs',
-    description: 'Aktueller Platinpreis pro Gramm und pro Unze in Euro, dazu Werte für Platinschmuck 950 und 999, stündlich aktualisiert.',
-    h1: 'Platinpreis pro Gramm: aktueller Kurs in Euro',
-    intro: 'Platin ist grau-weiß und schwerer als Gold. Die Tabelle nennt den Börsenpreis je Gramm und je Unze in Euro, stündlich aktualisiert; Platinschmuck 950 wird mit 95 % davon bewertet.',
+    tile: 'Platin je Gramm, Unze, Kilo',
+    keywords: 'platin preis 33.100 (KD 13) · platinpreis 9.900 (KD 13) · platinpreis aktuell 6.600 (KD 5) · platin preis gramm 2.400 (KD 19) · platinpreis pro gramm 170 (DataForSEO 12/2026; Slug bleibt)',
+    title: 'Platinpreis aktuell: Platin Preis pro Gramm und Unze',
+    description: 'Platinpreis aktuell in Euro: Preis pro Gramm, pro Unze und pro Kilo, stündlich aktualisiert. Mit Werten für Platinschmuck 950 und Rechner.',
+    h1: 'Platinpreis aktuell: Was kostet Platin heute?',
+    intro: '1 Gramm Platin kostet heute {platinumq1000}, eine Feinunze {platinumozv}. Der Kurs wird stündlich aus dem Weltmarktpreis in Euro umgerechnet.',
     calc: { type: 'pgm', preset: 'platinum', only: 'platinum', weight: 1, fineness: '999' },
     priceTable: 'platinum',
     sections: [
       {
-        h: 'Platin je Gramm und Unze',
-        html: `<div class="table-wrap"><table><thead><tr><th>Metall</th><th class="num">1 Gramm</th><th class="num">1 Feinunze</th></tr></thead><tbody>
-<tr><td>Platin</td><td class="num"><span data-price="platinum">–</span></td><td class="num"><span data-price="platinumozv">–</span></td></tr>
+        h: 'Platinpreis heute je Gramm, Unze und Kilo',
+        html: `<div class="table-wrap"><table><thead><tr><th>Menge Platin (999,5)</th><th class="num">Börsenwert heute</th></tr></thead><tbody>
+<tr><td>1 g</td><td class="num"><span data-price="platinumq1000">–</span></td></tr>
+<tr><td>10 g</td><td class="num"><span data-price="platinumq10000">–</span></td></tr>
+<tr><td>1 Feinunze (31,1 g)</td><td class="num"><span data-price="platinumozv">–</span></td></tr>
+<tr><td>100 g</td><td class="num"><span data-price="platinumq100000">–</span></td></tr>
+<tr><td>1 kg</td><td class="num"><span data-price="platinumq1000000">–</span></td></tr>
 </tbody></table></div>
-<p>Ein großer Teil des Platins geht in die Industrie, etwa in Abgaskatalysatoren. Der Preis schwankt darum oft stärker als der Goldpreis. Den Kurs des verwandten Metalls finden Sie unter <a href="/palladiumpreis-pro-gramm/">Palladiumpreis pro Gramm</a>.</p>`
+<p>Platin wird in viel kleineren Mengen gefördert als Gold. Minen liefern jedes Jahr rund 170 bis 190 Tonnen, bei Gold sind es über 3.000 Tonnen. Etwa 70 % des Platins kommen aus Südafrika.</p>`
+      },
+      {
+        h: 'Warum der Platinpreis stärker schwankt als Gold',
+        html: `<p>Rund ein Drittel der Nachfrage kommt aus der Autoindustrie, vor allem für Katalysatoren von Dieselmotoren. Der Rest verteilt sich auf Industrie, Schmuck und Anlagebarren. Weil das Angebot an wenigen Minen hängt, wirken Streiks oder Stromausfälle in Südafrika direkt auf den Preis. Bis 2015 war Platin meist teurer als Gold, seitdem liegt es deutlich darunter. Das verwandte Metall zeigt der <a href="/palladiumpreis-pro-gramm/">Palladiumpreis</a>.</p>`
       },
       {
         h: 'Platinschmuck und Zahngold bewerten',
-        html: `<p>Platinschmuck ist meist mit <strong>950</strong> gestempelt, enthält also 95 % Platin. Was Ankäufer dafür zahlen, zeigt der Rechner unter <a href="/platin-verkaufen/">Platin verkaufen</a>. Auch Zahngold enthält manchmal Platin, mehr dazu beim <a href="/zahngold-wert/">Zahngold-Rechner</a>.</p>`
+        html: `<p>Platinschmuck ist in Europa meist mit <strong>950</strong> gestempelt, oft mit dem Zusatz Pt oder Plat. In Japan ist <strong>Pt 900</strong> üblich. Ein Ring aus 950er Platin mit 8 g enthält 7,6 g Reinplatin, heute <span data-price="platinumq7600">–</span> wert. Was Ankäufer für Platinschmuck zahlen, zeigt der Rechner unter <a href="/platin-verkaufen/">Platin verkaufen</a>. Auch Zahngold enthält manchmal Platin, mehr dazu beim <a href="/zahngold-wert/">Zahngold-Rechner</a>.</p>`
       }
     ],
     faq: [
-      ['Wie hoch ist der Platinpreis pro Gramm?', 'Der Preis ergibt sich aus dem Börsenkurs je Unze geteilt durch 31,1035. Bei 1.244 € je Unze (Beispiel) sind das 40 € je Gramm.'],
-      ['Was ist 950er Platin wert?', '950er Platin enthält 95 % reines Platin. Sein Materialwert ist Gewicht × 0,95 × Platinpreis pro Gramm. Bei 40 € je Gramm Feinplatin (Beispiel) sind das 38 € je Gramm.']
+      ['Wie hoch ist der Platinpreis aktuell?', 'Er wird an jedem Handelstag laufend neu gebildet, diese Seite übernimmt ihn stündlich. Bei rund 40 € je Gramm (Beispiel) kostet die Feinunze etwa 1.244 €.'],
+      ['Was ist 950er Platin wert?', 'Ein Gramm 950er Platin enthält 0,95 g Reinplatin. Bei 40 € je Gramm Platin sind das 38 € Materialwert.'],
+      ['Ist Platin teurer als Gold?', 'Derzeit nicht. Ein Gramm Platin kostet gut ein Drittel so viel wie ein Gramm Gold. Bis 2015 war Platin meist teurer.']
     ]
   },
   {
@@ -1413,9 +1445,9 @@ module.exports = [
     nav: 'Gold Dichte',
     inNav: false,
     tile: 'Gewicht aus Volumen',
-    keywords: 'gold dichte 2.900 (KD 10–22) · dichte gold 2.900 · dichte von gold 2.400 · gold gewicht berechnen',
-    title: 'Gold Dichte: 19,32 g/cm³, Gewicht und Wert berechnen',
-    description: 'Die Dichte von Gold beträgt 19,32 g/cm³. Rechner für Volumen und Gewicht, mit Dichtetabelle für 585er und 750er Gold, Silber, Platin, Palladium.',
+    keywords: 'gold dichte 5.400 (KD 0) · dichte von gold 5.400 · gold schmelzpunkt 4.400 (KD 3) · ist gold magnetisch 4.400 · ist silber magnetisch 2.900 · silber schmelzpunkt 1.900 · gold gewicht berechnen (DataForSEO 12/2026)',
+    title: 'Gold: Dichte 19,32 g/cm³, Schmelzpunkt, Magnetismus',
+    description: 'Gold hat eine Dichte von 19,32 g/cm³ und schmilzt bei 1.064 °C. Rechner für Volumen und Gewicht, Dichtetabelle und die Antwort, ob Gold magnetisch ist.',
     h1: 'Gold Dichte: Gewicht aus dem Volumen berechnen',
     intro: 'Reines Gold wiegt 19,32 Gramm pro Kubikzentimeter, 585er Gelbgold etwa 13,3 g und Sterlingsilber etwa 10,36 g. Der Rechner rechnet Volumen in Gewicht um, auch umgekehrt, und nennt den Materialwert.',
     calc: { type: 'density', preset: 'gold999', mode: 'volume', amount: 10 },
@@ -1442,10 +1474,22 @@ module.exports = [
       {
         h: 'Gold mit der Dichte prüfen: was der Test zeigt und was nicht',
         html: `<p>Eine Dichtemessung (Wiegen in Luft und in Wasser, das Archimedische Prinzip) kann auf Fälschungen hinweisen: Vergoldetes Messing oder Kupfer ist deutlich leichter, als es für Gold sein müsste. Beweisen kann der Test die Echtheit nicht. Wolfram hat mit 19,25 g/cm³ fast dieselbe Dichte wie Gold, und bei Schmuck stören Steine, Hohlräume und Lötstellen die Messung. Zuverlässig sind nur Prüfverfahren des Fachmanns. Was die Stempel bedeuten, entschlüsselt die Seite <a href="/gold-stempel-bedeutung/">Gold-Stempel</a>.</p>`
+      },
+      {
+        h: 'Schmelzpunkt von Gold, Silber und Platin',
+        html: `<p>Reines Gold schmilzt bei <strong>1.064 °C</strong>. Legierungen werden früher flüssig, weil Kupfer und Silber den Schmelzbereich senken: Schmuckgold schmilzt je nach Zusammensetzung etwa zwischen 800 und 1.000 °C. Feinsilber schmilzt bei 962 °C, Platin erst bei 1.768 °C.</p>
+<p>Eine Haushaltsflamme reicht für Gold nicht. Goldschmiede arbeiten mit Gasbrennern oder Induktionsöfen, Scheideanstalten mit Öfen von 1.100 bis 1.300 °C.</p>`
+      },
+      {
+        h: 'Ist Gold magnetisch?',
+        html: `<p>Nein. Gold ist diamagnetisch: Ein Magnet zieht es nicht an, es wird sogar minimal abgestoßen, was man ohne Messgerät nicht bemerkt. Silber verhält sich genauso. Platin ist schwach paramagnetisch, was mit einem Handmagneten aber nicht zu spüren ist. Haftet ein Schmuckstück am Magneten, steckt Eisen oder Nickel darin, etwa ein vergoldeter Stahlkern.</p>
+<p>Vorsicht bei der Deutung: Federn in Verschlüssen sind oft aus Stahl und reagieren, obwohl die Kette echt ist. Umgekehrt sind Messing, Kupfer und Wolfram ebenfalls nicht magnetisch. Der Magnettest entlarvt also nur grobe Fälschungen, einen Nachweis für echtes Gold liefert er nicht.</p>`
       }
     ],
     faq: [
       ['Wie hoch ist die Dichte von Gold?', 'Reines Gold hat eine Dichte von 19,32 g/cm³. Übliche Gold-Legierungen sind leichter: 750er Gelbgold wiegt etwa 15,5 g/cm³, 585er Gelbgold etwa 13,3 g/cm³.'],
+      ['Bei wie viel Grad schmilzt Gold?', 'Reines Gold schmilzt bei 1.064 °C, Schmuckgold je nach Legierung schon zwischen etwa 800 und 1.000 °C.'],
+      ['Ist Gold magnetisch?', 'Nein. Gold, Silber und Platin werden von einem Handmagneten nicht spürbar angezogen. Zieht ein Magnet ein Schmuckstück an, enthält es Eisen oder Nickel, oft nur in der Verschlussfeder.'],
       ['Wie viel wiegt ein Kubikzentimeter Gold?', 'Ein Kubikzentimeter Feingold wiegt 19,32 Gramm.'],
       ['Wie viel wiegt ein Liter Gold?', 'Ein Liter (1.000 cm³) Feingold wiegt rund 19,3 Kilogramm.'],
       ['Ist Gold schwerer als Silber und Platin?', 'Gold ist fast doppelt so dicht wie Silber (10,49 g/cm³). Platin ist mit 21,45 g/cm³ noch etwas schwerer als Gold.'],
